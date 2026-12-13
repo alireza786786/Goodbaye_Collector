@@ -56,40 +56,40 @@ sniffer:
       - 2087
       - 2096
 proxies:
-- name: FR 💥Goodbaye-01
-  type: ss
-  server: 13.36.169.59
+- name: US 💥Goodbaye-01
+  type: hysteria2
+  server: 66.94.121.46
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: FR 💥Goodbaye-02
-  type: ss
-  server: 35.181.166.81
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: IE 💥Goodbaye-03
+  password: gf1%3Agfhysteria2024
+  sni: '6'
+  skip-cert-verify: true
+- name: IE 💥Goodbaye-02
   type: ss
   server: 34.241.13.130
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: DE 💥Goodbaye-04
+- name: IE 💥Goodbaye-03
   type: ss
-  server: 18.196.125.99
+  server: 34.245.179.150
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-- name: CA 💥Goodbaye-05
+- name: IE 💥Goodbaye-04
   type: ss
-  server: 198.100.154.175
+  server: 54.194.37.36
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: NL 💥Goodbaye-05
+  type: ss
+  server: 193.29.139.234
   port: 8080
   cipher: chacha20-ietf-poly1305
-  password: 9dtksxhydjbjkg0w
+  password: 4a2rfixophdjffa8KVA4Aa
   udp: true
 - name: GB 💥Goodbaye-06
   type: ss
@@ -105,301 +105,263 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: ySGkGhr2sKHV
   udp: true
-- name: FR 💥Goodbaye-08
+- name: DE 💥Goodbaye-08
   type: ss
-  server: leviko-fr4843.shopingggg.ir
-  port: 443
+  server: 57.129.113.16
+  port: 8388
   cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
+  password: NcAXc0UZI6yQJE1p8QmOv8
   udp: true
-- name: IR 💥Goodbaye-09
+- name: NL 💥Goodbaye-09
   type: ss
-  server: iran.masterteam.ir
-  port: 1401
-  cipher: chacha20-ietf-poly1305
-  password: FPXibrrR5-fDu8kHkbAyOA_8Fb-urG0Q
-  udp: true
-- name: NL 💥Goodbaye-10
-  type: ss
-  server: 193.29.139.168
+  server: 193.29.139.212
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: QCXDxuDlTTMD7jtgHUjIoj
   udp: true
-- name: US 💥Goodbaye-11
+- name: DE 💥Goodbaye-10
   type: ss
-  server: 198.98.53.130
+  server: 136.176.66.193
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: eDfN7SODQceIOmIAbtJJtK
+  password: SWBJ2eOCrLJkAAA
   udp: true
-- name: NL 💥Goodbaye-12
-  type: ss
-  server: 193.29.139.223
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: GB 💥Goodbaye-13
-  type: ss
-  server: 82.38.31.176
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: GB 💥Goodbaye-14
+- name: GB 💥Goodbaye-11
   type: ss
   server: 82.38.31.178
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: GB 💥Goodbaye-15
-  type: ss
-  server: 82.38.31.180
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: GB 💥Goodbaye-16
-  type: ss
-  server: 82.38.31.185
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: GB 💥Goodbaye-17
-  type: ss
-  server: 82.38.31.187
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: GB 💥Goodbaye-18
-  type: ss
-  server: 82.38.31.192
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: GB 💥Goodbaye-19
+- name: GB 💥Goodbaye-12
   type: ss
   server: 82.38.31.194
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: GB 💥Goodbaye-20
+- name: GB 💥Goodbaye-13
   type: ss
-  server: 82.38.31.206
+  server: 82.38.31.202
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: GB 💥Goodbaye-21
+- name: GB 💥Goodbaye-14
+  type: ss
+  server: 82.38.31.207
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: GB 💥Goodbaye-15
   type: ss
   server: 82.38.31.212
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: GB 💥Goodbaye-22
+- name: GB 💥Goodbaye-16
   type: ss
   server: 82.38.31.213
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: GB 💥Goodbaye-23
+- name: GB 💥Goodbaye-17
   type: ss
   server: 82.38.31.214
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: GB 💥Goodbaye-24
+- name: GB 💥Goodbaye-18
   type: ss
-  server: 82.38.31.215
+  server: 82.38.31.219
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: GB 💥Goodbaye-25
+- name: DE 💥Goodbaye-19
   type: ss
-  server: 82.38.31.217
-  port: 8080
+  server: 80.253.251.2
+  port: 1080
   cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
   udp: true
-- name: GB 💥Goodbaye-26
-  type: ss
-  server: 82.38.31.220
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: FR 💥Goodbaye-27
+- name: FR 💥Goodbaye-20
   type: ss
   server: 51.77.144.182
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: mfhq1kdsuyy55inq
   udp: true
-- name: NL 💥Goodbaye-28
+- name: CH 💥Goodbaye-21
   type: ss
-  server: 193.29.139.235
+  server: 208.69.78.133
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  password: ncIkubmoDGslAA
   udp: true
-- name: GB 💥Goodbaye-29
+- name: GB 💥Goodbaye-22
   type: ss
   server: 82.38.31.157
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: GB 💥Goodbaye-30
+- name: GB 💥Goodbaye-23
+  type: ss
+  server: 82.38.31.162
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: GB 💥Goodbaye-24
   type: ss
   server: 82.38.31.35
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: GB 💥Goodbaye-31
-  type: ss
-  server: 82.38.31.61
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: GB 💥Goodbaye-32
-  type: ss
-  server: 82.38.31.66
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: GB 💥Goodbaye-33
+- name: GB 💥Goodbaye-25
   type: ss
   server: 141.98.101.178
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-- name: GB 💥Goodbaye-34
+- name: HK 💥Goodbaye-26
   type: ss
-  server: 141.98.101.179
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
+  server: 47.242.116.137
+  port: 10612
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   udp: true
-- name: GB 💥Goodbaye-35
-  type: ss
-  server: 141.98.101.181
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: GB 💥Goodbaye-36
-  type: ss
-  server: 141.98.101.182
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: US 💥Goodbaye-37
-  type: ss
-  server: 173.244.56.9
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: FR 💥Goodbaye-38
+- name: FR 💥Goodbaye-27
   type: ss
   server: 23.162.152.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US 💥Goodbaye-39
+- name: US 💥Goodbaye-28
   type: ss
-  server: 149.40.57.134
+  server: 38.22.17.139
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US 💥Goodbaye-40
+- name: US 💥Goodbaye-29
   type: ss
   server: 149.40.57.135
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: UA 💥Goodbaye-41
+- name: FR 💥Goodbaye-30
+  type: ss
+  server: 167.17.64.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: UA 💥Goodbaye-31
   type: ss
   server: 185.164.175.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: DE 💥Goodbaye-42
+- name: DE 💥Goodbaye-32
   type: ss
   server: 185.176.204.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US 💥Goodbaye-43
+- name: US 💥Goodbaye-33
   type: ss
   server: 185.215.132.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: GB 💥Goodbaye-44
+- name: US 💥Goodbaye-34
+  type: ss
+  server: 193.151.160.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: GB 💥Goodbaye-35
+  type: ss
+  server: 198.244.201.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: GB 💥Goodbaye-36
   type: ss
   server: 198.244.202.215
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: IT 💥Goodbaye-45
+- name: CH 💥Goodbaye-37
   type: ss
-  server: 202.50.253.45
+  server: 23.166.88.127
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: CH 💥Goodbaye-46
+- name: CH 💥Goodbaye-38
   type: ss
   server: 23.166.88.189
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: CH 💥Goodbaye-47
+- name: CH 💥Goodbaye-39
   type: ss
   server: 79.127.184.75
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: GB 💥Goodbaye-48
-  type: ss
-  server: leviko-gb7769.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: US 💥Goodbaye-40
+  type: trojan
+  server: 169.197.140.214
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   udp: true
-- name: US 💥Goodbaye-49
-  type: ss
-  server: 200.102.179.179
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
+  sni: courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com
+  network: tcp
+- name: US 💥Goodbaye-41
+  type: trojan
+  server: 169.197.140.245
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   udp: true
-- name: SE 💥Goodbaye-50
+  sni: www.discoverfreshgraduatejobsstartyourprofessionaljourney.com
+  network: tcp
+- name: SG 💥Goodbaye-42
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27150
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  udp: true
+  sni: www.biliimg.com
+  network: tcp
+- name: SG 💥Goodbaye-43
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27240
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  udp: true
+  sni: www.biliimg.com
+  network: tcp
+- name: SE 💥Goodbaye-44
   type: trojan
   server: xuipanel.ahbpanel.ir
   port: 21001
@@ -408,15 +370,40 @@ proxies:
   sni: aws-us-east-1.amazon.com
   network: tcp
   client-fingerprint: chrome
-- name: SG 💥Goodbaye-51
+- name: US 💥Goodbaye-45
   type: trojan
-  server: superb-perch.otter826.click
+  server: 90.98.22.143
+  port: 443
+  password: PZ21Lf0lOv43ISp3wWtpOg
+  udp: true
+  sni: office.net
+  network: tcp
+- name: US 💥Goodbaye-46
+  type: trojan
+  server: 90.98.22.173
+  port: 443
+  password: PZ21Lf0lOv43ISp3wWtpOg
+  udp: true
+  sni: office.net
+  network: tcp
+  client-fingerprint: chrome
+- name: SG 💥Goodbaye-47
+  type: trojan
+  server: 45.135.228.80
   port: 443
   password: UX82473651
   udp: true
-  sni: superb-perch.otter826.click
+  sni: faithful-lemming.otter826.click
   network: tcp
-- name: US 💥Goodbaye-52
+- name: US 💥Goodbaye-48
+  type: trojan
+  server: ipfast.kingmna.com
+  port: 443
+  password: b4TkTkxFpVHgQa6QCfAkAg
+  udp: true
+  sni: cdn.akamai.steamstatic.com
+  network: tcp
+- name: US 💥Goodbaye-49
   type: trojan
   server: sclass-c2.catcat321.com
   port: 20003
@@ -425,38 +412,21 @@ proxies:
   sni: hk.catxstar.com
   network: tcp
   client-fingerprint: chrome
-- name: IR 💥Goodbaye-53
+- name: CH 💥Goodbaye-50
   type: vless
-  server: bala.ishizaki.ir
-  port: 4443
-  uuid: 023d7c46-110f-47af-93a9-d479838b1fdf
+  server: nl03.oasisv.su
+  port: 8445
+  uuid: 009fcd4d-05c7-4f3b-8ad3-9dd27cc80cdd
   udp: true
   tls: true
-  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
   network: tcp
-  servername: aparat.com
+  servername: nl03.oasisv.su
   reality-opts:
-    public-key: yOnTlo4AiRC0ZtYg5HZ_NTXjGF5ef_9iuk6ux5nIlBg
-    short-id: 620987e824116db0
-- name: DE 💥Goodbaye-54
-  type: vless
-  server: 216.106.187.170
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: kuruish.org
-- name: NL 💥Goodbaye-55
-  type: vless
-  server: 147.45.61.144
-  port: 443
-  uuid: 04812b68-47ad-48ee-b96d-ab9127679634
-  udp: true
-  tls: true
-  network: tcp
-- name: RU 💥Goodbaye-56
+    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
+    short-id: e632bdae512b4ccc
+- name: RU 💥Goodbaye-51
   type: vless
   server: 45.132.179.81
   port: 443
@@ -470,45 +440,7 @@ proxies:
   reality-opts:
     public-key: p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw
     short-id: c167e57472d8b20e
-- name: IE 💥Goodbaye-57
-  type: vless
-  server: zibanabz.jonsonvip.ir
-  port: 3939
-  uuid: 0504538a-5bae-48f0-961c-122408c91595
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  network: tcp
-  servername: ai.android
-  reality-opts:
-    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
-    short-id: d9a2600fdecd7be2
-- name: US 💥Goodbaye-58
-  type: vless
-  server: 47.253.226.114
-  port: 443
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  network: tcp
-  servername: www.cloudflare.com
-  reality-opts:
-    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-- name: DE 💥Goodbaye-59
-  type: vless
-  server: london1.herfeishoo20.com
-  port: 443
-  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: london1.herfeishoo20.com
-- name: FI 💥Goodbaye-60
+- name: FI 💥Goodbaye-52
   type: vless
   server: 109.122.195.183
   port: 25565
@@ -521,21 +453,7 @@ proxies:
   reality-opts:
     public-key: SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo
     short-id: fdf99d671c6af0
-- name: GB 💥Goodbaye-61
-  type: vless
-  server: 94.247.142.1
-  port: 443
-  uuid: 0a5df297-511f-411f-91a4-b7c86caec831
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  servername: 1fckussrnb.2eudh6nc7l.workers.dev
-  ws-opts:
-    path: /
-    headers:
-      Host: 1fckussrnb.2eudh6nc7l.workers.dev
-- name: US 💥Goodbaye-62
+- name: US 💥Goodbaye-53
   type: vless
   server: 196.240.4.23
   port: 443
@@ -545,48 +463,33 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   servername: 0a6d793d.ferrin.uk
-- name: PL 💥Goodbaye-63
+- name: FR 💥Goodbaye-54
   type: vless
-  server: 192.144.78.193
-  port: 443
-  uuid: 0cc4d09c-1059-4699-bcae-093a355965ba
+  server: 82.24.142.18
+  port: 8443
+  uuid: 0debbafb-d40b-43ec-81e8-1d2566d714c1
+  udp: true
+  tls: true
+  client-fingerprint: edge
+  network: tcp
+  servername: fr3.umarketvpn.pro
+  reality-opts:
+    public-key: 8zhZgrZdtl38Gm0qXB8-8dQ8J3cpHNG1zzw1Yp0sfns
+    short-id: 8b7248c446f496c5
+- name: FR 💥Goodbaye-55
+  type: vless
+  server: 213.199.57.127
+  port: 2087
+  uuid: 0f82d566-1273-43c5-a73c-229997b3b4b0
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
   network: tcp
-  servername: dipper-and-mabel.mult-fandom.ru
+  servername: blog.api.www.cloudflare.com
   reality-opts:
-    public-key: Z-v1tBIQpFBfedRUOeHovEVL6Y22KmrBrDWY23cgtAI
-    short-id: 4bd5aa582ceabfdd
-- name: DE 💥Goodbaye-64
-  type: vless
-  server: 31.56.18.99
-  port: 443
-  uuid: 0ef68b29-266e-4e0a-b935-eaa02975a439
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  network: tcp
-  servername: play.cloudconsole.ru
-  reality-opts:
-    public-key: RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8
-    short-id: d16188300cd57a53
-- name: US 💥Goodbaye-65
-  type: vless
-  server: 216.86.70.155
-  port: 443
-  uuid: 12ab0c2c-40f1-4079-9cff-f104ba157a4a
-  udp: true
-  tls: true
-  client-fingerprint: firefox
-  network: tcp
-  servername: coveo.com
-  reality-opts:
-    public-key: mYVPaj6dXZbzPP9ZTPWAZxHdePQ2CpGMQyRcrmg8kxQ
-    short-id: 9e88fd64
-- name: CY 💥Goodbaye-66
+    public-key: Y8U3PhV0K8jT4PBHq-rhCA4eUtOXa1CNB9waCvZbZSc
+    short-id: '42'
+- name: CY 💥Goodbaye-56
   type: vless
   server: static.lotussec.com
   port: 443
@@ -596,20 +499,32 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   servername: static.lotussec.com
-- name: FI 💥Goodbaye-67
+- name: US 💥Goodbaye-57
   type: vless
-  server: 164.5.225.144
+  server: 3h-unitedstates1.09vpn.com
+  port: 80
+  uuid: 18cf8db1-9f86-43f7-baa0-382efb7f2dfa
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: 3h-unitedstates1.09vpn.com
+- name: US 💥Goodbaye-58
+  type: vless
+  server: 195.211.98.43
   port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
   udp: true
   tls: true
-  client-fingerprint: chrome
+  flow: xtls-rprx-vision
   network: tcp
-  servername: 55661dt.nl9.hopnode.icu
+  servername: www.cloudflare.com
   reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-- name: DE 💥Goodbaye-68
+    public-key: xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA
+    short-id: 9c56fddf237e8eaf
+- name: DE 💥Goodbaye-59
   type: vless
   server: 5.222.1.72
   port: 443
@@ -622,30 +537,32 @@ proxies:
   reality-opts:
     public-key: JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8
     short-id: 1b2a3f
-- name: DE 💥Goodbaye-69
+- name: US 💥Goodbaye-60
   type: vless
-  server: 78.46.249.178
-  port: 443
-  uuid: 1b7f90cf-1fb9-4457-892a-a4c4eef01a9b
+  server: 172.64.67.206
+  port: 2083
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
   udp: true
   tls: true
-  flow: xtls-rprx-vision
-  network: tcp
-  servername: api57.killershop.shop
-  reality-opts:
-    public-key: JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8
-    short-id: 1b2a3f
-- name: DE 💥Goodbaye-70
+  network: ws
+  servername: io2.nnnr.me
+  ws-opts:
+    path: /trade/bt/student/proxyip=proxyip.sg.cmliussss.net?ed=2560fp=chrome
+    headers:
+      Host: io2.nnnr.me
+- name: FR 💥Goodbaye-61
   type: vless
-  server: 179.254.166.3
-  port: 443
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+  server: 51.68.34.78
+  port: 20275
+  uuid: 1f6c7131-2910-4e5e-9703-e489c4da0031
   udp: true
-  tls: true
-  client-fingerprint: firefox
-  network: grpc
-  servername: graphregion.cleanfoodshop.org
-- name: FI 💥Goodbaye-71
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vless-5
+    headers:
+      Host: 51.68.34.78
+- name: FI 💥Goodbaye-62
   type: vless
   server: 77.83.247.149
   port: 443
@@ -653,12 +570,13 @@ proxies:
   udp: true
   tls: true
   flow: xtls-rprx-vision
+  client-fingerprint: chrome
   network: tcp
   servername: www.cloudflare.com
   reality-opts:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
-- name: NL 💥Goodbaye-72
+- name: NL 💥Goodbaye-63
   type: vless
   server: 178.254.168.56
   port: 443
@@ -672,60 +590,7 @@ proxies:
   reality-opts:
     public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
     short-id: 1c3e8241a8743df9
-- name: TR 💥Goodbaye-73
-  type: vless
-  server: de27.h1cloud.net
-  port: 25712
-  uuid: 23d0c971-250d-42a3-9ed0-3ca051c948ca
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  network: tcp
-  servername: efe194r.de27.h1clayd.click
-  reality-opts:
-    public-key: y84lFAST-69HCDmMjr27CoMIcWjEmRZIytOautinKzU
-    short-id: 056704f1cc79e457
-- name: US 💥Goodbaye-74
-  type: vless
-  server: 18.66.102.11
-  port: 443
-  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  servername: d1i8nexdpcy6d.cloudfront.net
-  ws-opts:
-    path: /
-    headers:
-      Host: d1i8nexdpcy6d.cloudfront.net
-- name: US 💥Goodbaye-75
-  type: vless
-  server: dgmhuqm87ko3p.cloudfront.net
-  port: 443
-  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  servername: dgmhuqm87ko3p.cloudfront.net
-  ws-opts:
-    path: /
-    headers:
-      Host: dgmhuqm87ko3p.cloudfront.net
-- name: DE 💥Goodbaye-76
-  type: vless
-  server: de9.hagrid-connected.com
-  port: 443
-  uuid: 27edfb48-0339-4158-a0d3-049878f1958c
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  network: tcp
-  servername: de9.hagrid-connected.com
-- name: SG 💥Goodbaye-77
+- name: SG 💥Goodbaye-64
   type: vless
   server: 66.90.116.78
   port: 443
@@ -739,7 +604,7 @@ proxies:
   reality-opts:
     public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
     short-id: e148f71a25c7f167
-- name: DE 💥Goodbaye-78
+- name: DE 💥Goodbaye-65
   type: vless
   server: 130.78.23.12
   port: 443
@@ -747,80 +612,79 @@ proxies:
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: tcp
   servername: de3.global-cdn.org
   reality-opts:
     public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg
     short-id: f7d0420b8ab26060
-- name: US 💥Goodbaye-79
+- name: NL 💥Goodbaye-66
   type: vless
-  server: xray2-direct-mci1-fs-ce.freesocks.work
+  server: 72.57.78.170
   port: 443
-  uuid: 3077f3a3-ac22-44d9-bcfe-883657280094
+  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
   udp: true
   tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
   network: tcp
-  servername: dl.google.com
+  servername: www.samsung.com
   reality-opts:
-    public-key: 7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI
-- name: NL 💥Goodbaye-80
+    public-key: AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y
+    short-id: fced7dc1d1f38b1e
+- name: NL 💥Goodbaye-67
   type: vless
   server: 31.77.131.6
   port: 443
   uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
   udp: true
   tls: true
-  client-fingerprint: firefox
   network: ws
   servername: nl6.mmgse.dynv6.net
   ws-opts:
     path: /e7b3f2a1
     headers:
       Host: nl6.mmgse.dynv6.net
-- name: IR 💥Goodbaye-81
+- name: US 💥Goodbaye-68
   type: vless
-  server: beta.altheora.ir
-  port: 33568
-  uuid: 34db2153-fbe9-441a-b3f1-31651902bc3e
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: aparat.com
-  reality-opts:
-    public-key: wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI
-    short-id: 913ba29b511713ad
-- name: IR 💥Goodbaye-82
-  type: vless
-  server: login.arakphone.ir
-  port: 13323
-  uuid: 34db2153-fbe9-441a-b3f1-31651902bc3e
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: farsroid.ir
-  reality-opts:
-    public-key: xYXiowxhfgwNogSMqKj_TsGB8xJ7mMcXqJPkWnxhj2o
-    short-id: a66144f6e5932875
-- name: IR 💥Goodbaye-83
-  type: vless
-  server: login.arakphone.ir
-  port: 9742
-  uuid: 34db2153-fbe9-441a-b3f1-31651902bc3e
+  server: 148.135.86.162
+  port: 10000
+  uuid: 327b1113-049e-4256-8d72-8815643dbb65
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
   network: tcp
-  servername: aparat.com
+  servername: addons.mozilla.org
   reality-opts:
-    public-key: 9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU
-    short-id: 714b998e91fb2476
-- name: IR 💥Goodbaye-84
+    public-key: DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU
+    short-id: a1b2c3d4
+- name: GB 💥Goodbaye-69
+  type: vless
+  server: 185.115.163.252
+  port: 443
+  uuid: 32c2f01f-72ee-4a76-a341-1d7f35216ba8
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: qq
+  network: tcp
+  servername: wavecove.net
+  reality-opts:
+    public-key: Ords51JNoMCICcXCPQZB1jFomc6F_NJOGaWlzwOQdSQ
+    short-id: e01dac1e58b01023
+- name: RU 💥Goodbaye-70
+  type: vless
+  server: 81.163.21.33
+  port: 9443
+  uuid: 34c54270-9f99-4b87-9a84-6967430ea396
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: edge
+  network: tcp
+  servername: wf9.sondore.com
+  reality-opts:
+    public-key: 6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY
+    short-id: 911debda80e7b51b
+- name: IR 💥Goodbaye-71
   type: vless
   server: sos.zompen.ir
   port: 2087
@@ -830,20 +694,7 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   servername: sos.zompen.ir
-- name: RU 💥Goodbaye-85
-  type: vless
-  server: 95.81.123.150
-  port: 8443
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
-  udp: true
-  tls: true
-  client-fingerprint: firefox
-  network: tcp
-  servername: make-academy.ru
-  reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-    short-id: 11fabcaec9235f38
-- name: DE 💥Goodbaye-86
+- name: DE 💥Goodbaye-72
   type: vless
   server: 31.58.182.10
   port: 443
@@ -856,7 +707,7 @@ proxies:
   reality-opts:
     public-key: m0IFq-dqKgxqezj9LVq_lgr3rhL_2BIZHM4C7Jybmwc
     short-id: 011cbb7196964a86
-- name: AE 💥Goodbaye-87
+- name: AE 💥Goodbaye-73
   type: vless
   server: 31.59.169.173
   port: 443
@@ -869,19 +720,29 @@ proxies:
   reality-opts:
     public-key: QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8
     short-id: f3893dce87b95694
-- name: NL 💥Goodbaye-88
+- name: CH 💥Goodbaye-74
   type: vless
-  server: sc-thenetherlands1.09vpn.com
-  port: 80
-  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+  server: 143.246.202.102
+  port: 8010
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
   udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: sc-thenetherlands1.09vpn.com
-- name: TR 💥Goodbaye-89
+  tls: true
+  client-fingerprint: firefox
+  network: tcp
+  servername: ch2.skskks.top
+- name: CH 💥Goodbaye-75
+  type: vless
+  server: 185.103.164.69
+  port: 8443
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  udp: true
+  tls: true
+  network: grpc
+  servername: ch3.skskks.top
+  reality-opts:
+    public-key: M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY
+    short-id: 81628ceb
+- name: TR 💥Goodbaye-76
   type: vless
   server: 188.132.174.106
   port: 443
@@ -895,7 +756,23 @@ proxies:
   reality-opts:
     public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
     short-id: 35743ad235e9b7aa
-- name: GR 💥Goodbaye-90
+- name: US 💥Goodbaye-77
+  type: vless
+  server: netplan.gostarmizban.com
+  port: 25565
+  uuid: 46a7df98-214e-4a62-b40c-f74f043777f3
+  udp: true
+  tls: false
+  network: tcp
+- name: US 💥Goodbaye-78
+  type: vless
+  server: wizard.arvanpc.shop
+  port: 25565
+  uuid: 46a7df98-214e-4a62-b40c-f74f043777f3
+  udp: true
+  tls: false
+  network: tcp
+- name: GR 💥Goodbaye-79
   type: vless
   server: 94.241.172.107
   port: 443
@@ -905,9 +782,36 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   servername: 94.241.172.107
-- name: NL 💥Goodbaye-91
+- name: NL 💥Goodbaye-80
+  type: vless
+  server: 144.31.207.112
+  port: 443
+  uuid: 489ba1e0-086a-4b3c-8e00-e4c84587205d
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: nl2.mult-fandom.ru
+  reality-opts:
+    public-key: 5qVucogFLYlZOsG8DdX3dZRTr_2llj6_1OtZ9YfoilM
+    short-id: b12ebda62333a16a
+- name: NL 💥Goodbaye-81
   type: vless
   server: 51.158.206.26
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: fuck.rkn
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: FR 💥Goodbaye-82
+  type: vless
+  server: 62.210.91.2
   port: 23576
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   udp: true
@@ -919,33 +823,29 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: NL 💥Goodbaye-92
+- name: CH 💥Goodbaye-83
   type: vless
-  server: 51.158.206.34
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  server: 132.243.174.128
+  port: 443
+  uuid: 4917cc12-f947-4f2b-b250-a76893c056be
   udp: true
   tls: true
   flow: xtls-rprx-vision
+  client-fingerprint: firefox
   network: tcp
-  servername: fuck.rkn
+  servername: www.google.com
   reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: FR 💥Goodbaye-93
+    public-key: nR-NstIy4LLdPIppEeRg6bfmRiKkWZPEpq2SwkpHoDo
+    short-id: f95dc5db701621f2
+- name: FR 💥Goodbaye-84
   type: vless
-  server: 62.210.91.2
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  server: 195.216.168.74
+  port: 8080
+  uuid: 49c8cbe7-52d0-4f82-b013-9fe5d0ffe504
   udp: true
-  tls: true
-  flow: xtls-rprx-vision
+  tls: false
   network: tcp
-  servername: fuck.rkn
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: DE 💥Goodbaye-94
+- name: DE 💥Goodbaye-85
   type: vless
   server: de1.0a0.uk
   port: 443
@@ -959,7 +859,21 @@ proxies:
   reality-opts:
     public-key: rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM
     short-id: d7f53772804d2cd0
-- name: US 💥Goodbaye-95
+- name: US 💥Goodbaye-86
+  type: vless
+  server: 177.202.79.39
+  port: 443
+  uuid: 4bb44798-b7a3-4f82-92ad-8ac811dc7f7e
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: hshdb.pashalloh.org
+  reality-opts:
+    public-key: TuehOJjWdODQ0h3rFi7h1MHENl2SeiswlauIQIkNIgg
+    short-id: da4d87fa
+- name: US 💥Goodbaye-87
   type: vless
   server: hozix.ge.takrah.xyz
   port: 22
@@ -967,7 +881,7 @@ proxies:
   udp: true
   tls: false
   network: tcp
-- name: TR 💥Goodbaye-96
+- name: TR 💥Goodbaye-88
   type: vless
   server: 144.31.130.96
   port: 443
@@ -980,7 +894,7 @@ proxies:
   reality-opts:
     public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
     short-id: 76fcb5564b425e62
-- name: NL 💥Goodbaye-97
+- name: NL 💥Goodbaye-89
   type: vless
   server: 216.57.105.110
   port: 443
@@ -993,48 +907,73 @@ proxies:
   reality-opts:
     public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
     short-id: 76fcb5564b425e62
-- name: FR 💥Goodbaye-98
+- name: CZ 💥Goodbaye-90
   type: vless
-  server: 185.156.72.173
-  port: 32631
-  uuid: 5062768f-4972-49de-ba2a-16b30f7b8a91
+  server: 46.8.103.211
+  port: 21297
+  uuid: 52dd1ff8-85c8-4a0c-ab5c-9801236a0006
+  udp: true
+  tls: false
+  network: tcp
+- name: NL 💥Goodbaye-91
+  type: vless
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+  network: tcp
+  servername: api-v2.adhara.gripe
+- name: IR 💥Goodbaye-92
+  type: vless
+  server: 86.54.42.183
+  port: 49345
+  uuid: 553479fc-6eef-463c-af8d-fb988324c4b7
+  udp: true
+  tls: false
+  network: tcp
+- name: FR 💥Goodbaye-93
+  type: vless
+  server: frq2.sublinkplas.ir
+  port: 64361
+  uuid: 5e4b186f-e3fb-479c-bd44-e49ff27b6297
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
   network: tcp
   servername: play.google.com
   reality-opts:
-    public-key: HqaQdD7buKSTfjnVRkurgqFEeP-C8q7HlXk5iMpanyY
-    short-id: 77da2204487a7e19
-- name: DE 💥Goodbaye-99
+    public-key: BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM
+    short-id: 8101b9ba16eb77c7
+- name: NL 💥Goodbaye-94
   type: vless
-  server: 35752dr.es1.hopnode.icu
-  port: 25330
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  server: nlq1.sublinkplas.ir
+  port: 12190
+  uuid: 5e4b186f-e3fb-479c-bd44-e49ff27b6297
   udp: true
   tls: true
-  flow: xtls-rprx-vision
+  client-fingerprint: firefox
   network: tcp
-  servername: 35752dr.es1.hopnode.icu
+  servername: delivery.mp.microsoft.com
   reality-opts:
-    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
-    short-id: d5ecb7f638c7d229
-- name: HK 💥Goodbaye-100
+    public-key: 33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM
+    short-id: 8101b9ba16eb77c7
+- name: IL 💥Goodbaye-95
   type: vless
-  server: 136.148.86.170
+  server: 79.182.72.1
   port: 443
-  uuid: 5cbc49cc-b18a-414c-8491-5aed339a0223
+  uuid: 63752397-93b6-4508-960e-d02af372e220
   udp: true
   tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: qq
   network: tcp
-  servername: nl2b.manulconnect.org
+  servername: 4d4f0et.ee5.safetunn.shop
   reality-opts:
-    public-key: nwx6T8kh95ooU72LBbBE70wu5u99ZJ7_aA4tLPkrOFw
-    short-id: 4d22dda1f98fd072
-- name: US 💥Goodbaye-101
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+- name: US 💥Goodbaye-96
   type: vless
   server: 185.121.179.122
   port: 443
@@ -1048,9 +987,23 @@ proxies:
   reality-opts:
     public-key: wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg
     short-id: 98753667b2406829
-- name: US 💥Goodbaye-102
+- name: SE 💥Goodbaye-97
   type: vless
-  server: 38.91.101.135
+  server: 62.93.166.155
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: SE 💥Goodbaye-98
+  type: vless
+  server: 62.93.166.168
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -1061,7 +1014,7 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: JP 💥Goodbaye-103
+- name: JP 💥Goodbaye-99
   type: vless
   server: 116.206.93.33
   port: 443
@@ -1074,19 +1027,27 @@ proxies:
   reality-opts:
     public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
     short-id: 9b395e284c122848
-- name: EE 💥Goodbaye-104
+- name: RU 💥Goodbaye-100
   type: vless
-  server: 212.87.190.1
-  port: 9443
-  uuid: 708b554d-f505-4925-82d7-0cb488e440b6
+  server: rsvnor.jz0ntuaiib.h1cloud.lol
+  port: 443
+  uuid: 687393f3-e3fb-4f25-a4d8-325697bf3d5f
   udp: true
   tls: true
+  client-fingerprint: firefox
   network: tcp
-  servername: s6xnqbaju7.mail.ru
-  reality-opts:
-    public-key: yFLxBuECh-1E4orYCdWSwVsu0CFPRyiZuGhTTq3Jkgc
-    short-id: 773766fc725cf7f2
-- name: DE 💥Goodbaye-105
+  servername: rsvnor.jz0ntuaiib.h1cloud.lol
+- name: RU 💥Goodbaye-101
+  type: vless
+  server: nd2.efv.me
+  port: 443
+  uuid: 6b6611f8-dab3-4c06-957e-3a40527ae3e3
+  udp: true
+  tls: true
+  client-fingerprint: qq
+  network: grpc
+  servername: nd2.efv.me
+- name: DE 💥Goodbaye-102
   type: vless
   server: swe4.mlbaz.ir
   port: 8880
@@ -1094,41 +1055,17 @@ proxies:
   udp: true
   tls: false
   network: tcp
-- name: US 💥Goodbaye-106
+- name: PL 💥Goodbaye-103
   type: vless
-  server: 187.55.160.179
+  server: 144.31.171.20
   port: 443
-  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
-  client-fingerprint: qq
+  client-fingerprint: chrome
   network: grpc
-  servername: alder-fen.cdn.cachefleet.com
-- name: NL 💥Goodbaye-107
-  type: vless
-  server: 103.112.70.144
-  port: 32812
-  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
-  udp: true
-  tls: true
-  network: grpc
-  servername: pl2.jetstoreapp.ru
-  reality-opts:
-    public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
-    short-id: d43a51d6b0196f97
-- name: NL 💥Goodbaye-108
-  type: vless
-  server: 103.112.70.144
-  port: 32813
-  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
-  udp: true
-  tls: true
-  network: tcp
-  servername: pl2.jetstoreapp.ru
-  reality-opts:
-    public-key: oO6y127P2jivtU9YEUR5GMnIRJEjShrv9S1RA_RNVTE
-    short-id: cd2615d39f14d919
-- name: NL 💥Goodbaye-109
+  servername: pl2.omgcloud.ru
+- name: NL 💥Goodbaye-104
   type: vless
   server: 103.112.70.144
   port: 42812
@@ -1140,45 +1077,48 @@ proxies:
   reality-opts:
     public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
     short-id: d43a51d6b0196f97
-- name: DE 💥Goodbaye-110
+- name: SG 💥Goodbaye-105
   type: vless
-  server: sanaeipanel.vudfaro.ir
-  port: 443
-  uuid: 7a87ea64-2889-4a45-a94c-10633df85b5c
+  server: sg.075661.xyz
+  port: 47776
+  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
   udp: true
   tls: true
+  flow: xtls-rprx-vision
   client-fingerprint: chrome
   network: tcp
-  servername: aparat.com
+  servername: yahoo.com
   reality-opts:
-    public-key: tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo
-    short-id: 9678f70a3852
-- name: DE 💥Goodbaye-111
+    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
+    short-id: d819a4be9016
+- name: JP 💥Goodbaye-106
   type: vless
-  server: ov-germany1.09vpn.com
-  port: 80
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-germany1.09vpn.com
-- name: NL 💥Goodbaye-112
-  type: vless
-  server: 195.123.221.36
+  server: 103.137.215.121
   port: 443
-  uuid: 81cd8b38-b317-486b-a69c-2f826a37554e
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
   udp: true
   tls: true
   flow: xtls-rprx-vision
   network: tcp
-  servername: gateway.icloud.com
+  servername: www.apple.com
   reality-opts:
-    public-key: VipZwLaadvfQx9wOY2H7YdTInaxy51QW56Bmfe2KQ24
-    short-id: 946d06b6b1377d54
-- name: RU 💥Goodbaye-113
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+- name: NL 💥Goodbaye-107
+  type: vless
+  server: nl4.nfnpx.online
+  port: 443
+  uuid: 7e38bd8f-c4b6-49c4-8b53-4efb7055dce5
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: nl4.nfnpx.online
+  reality-opts:
+    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+    short-id: 76fcb5564b425e62
+- name: RU 💥Goodbaye-108
   type: vless
   server: ntl.vmagnum.win
   port: 8443
@@ -1189,7 +1129,7 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   servername: api.adhara.gripe
-- name: DE 💥Goodbaye-114
+- name: DE 💥Goodbaye-109
   type: vless
   server: 159.195.207.238
   port: 49313
@@ -1197,7 +1137,7 @@ proxies:
   udp: true
   tls: false
   network: tcp
-- name: RU 💥Goodbaye-115
+- name: RU 💥Goodbaye-110
   type: vless
   server: 145.249.109.248
   port: 443
@@ -1211,108 +1151,68 @@ proxies:
   reality-opts:
     public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
     short-id: 29455a3a790acbd0
-- name: DE 💥Goodbaye-116
+- name: RU 💥Goodbaye-111
   type: vless
-  server: 46.203.233.70
-  port: 15785
-  uuid: 864d04fe-b664-431a-fdc4-455ded6c8938
-  udp: true
-  tls: true
-  network: tcp
-  servername: dl.google.com
-  reality-opts:
-    public-key: mRKBERszJtP2vL6peLVkAsTrnRJdbRigzUjYvb-K534
-- name: US 💥Goodbaye-117
-  type: vless
-  server: 3.148.234.166
+  server: ru-nltw1.wemakecode.ru
   port: 443
-  uuid: 870484fa-adfd-44a0-a61e-06480bff3080
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: www.sony.ee
-  reality-opts:
-    public-key: 0JmZrp-TP0Xoqa90Ht8gmxnKEHrkl9CzU_Ds9f9hjS4
-    short-id: b41f
-- name: CZ 💥Goodbaye-118
-  type: vless
-  server: 103.200.28.8
-  port: 25812
-  uuid: 893fdb90-b1a1-4235-8f0d-56aac1cfde9e
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
   udp: true
   tls: true
   client-fingerprint: firefox
-  network: grpc
-  servername: cz2.jetstoreapp.ru
-  reality-opts:
-    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
-    short-id: 8643513c64b7f35e
-- name: DE 💥Goodbaye-119
-  type: vless
-  server: 94.249.165.12
-  port: 443
-  uuid: 8a866339-8271-44c4-b882-df14f0f8a1a7
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: qq
   network: tcp
-  servername: pdf-easy.org
-  reality-opts:
-    public-key: lxTHLawg3X-xE2efHTMvRW3ADmMAs8OyW3rytqAwWVU
-    short-id: 152e1b3ac2bf885f
-- name: US 💥Goodbaye-120
+  servername: ru-nltw1.wemakecode.ru
+- name: US 💥Goodbaye-112
   type: vless
-  server: 172.67.146.30
+  server: 191.44.19.47
   port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: 3.66-02.kdns.fr
-- name: US 💥Goodbaye-121
-  type: vless
-  server: 200.165.226.254
-  port: 25570
-  uuid: 8f017030-79f8-4b7c-9762-02bc0aad07df
+  uuid: 8bd4f7e9-6354-4209-8fbf-b433795e24e7
   udp: true
   tls: true
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   network: tcp
-  servername: kookas.fi
+  servername: lark-thicket.cdn.cachefleet.com
   reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: 43dcff53849b81e6
-- name: US 💥Goodbaye-122
+    public-key: LcxpMyEhHOnoLDsGE8eY8ucHbZ2oByGihDGBnYpH_yo
+    short-id: 43e3261006bf44b2
+- name: GR 💥Goodbaye-113
   type: vless
-  server: 103.232.95.89
+  server: 85.90.197.220
   port: 443
-  uuid: 92bc3b48-60a2-4a2a-8146-9fc471cfe1f5
+  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
   udp: true
   tls: true
-  network: ws
-  servername: jkafhkak.jy.edus.lovie.me
-  ws-opts:
-    path: /pg/lzy1258-5675ea7a3f631ef6
-    headers:
-      Host: jkafhkak.jy.edus.lovie.me
-- name: DE 💥Goodbaye-123
-  type: vless
-  server: sunop.pirersina.ir
-  port: 2020
-  uuid: 9370669d-86f1-49d6-9fa6-4a6e655ea46a
-  udp: true
-  tls: true
+  flow: xtls-rprx-vision
   client-fingerprint: chrome
-  network: grpc
-  servername: gtv1.com
+  network: tcp
+  servername: www.cloudflare.com
   reality-opts:
-    public-key: SCykltD1r3UCCKD44mKoIUwXPL28dsQpW1577v5CynA
-    short-id: f989a7a54bb0a943
-- name: SE 💥Goodbaye-124
+    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
+    short-id: 94acb54627612d43
+- name: GB 💥Goodbaye-114
+  type: vless
+  server: 82.26.79.192
+  port: 20115
+  uuid: 92af69e0-1739-4149-a175-727276186064
+  udp: true
+  tls: true
+  client-fingerprint: firefox
+  network: grpc
+  servername: multilocation.voskvpn.ru
+- name: SE 💥Goodbaye-115
+  type: vless
+  server: sashvedete.xinkali.site
+  port: 443
+  uuid: 9345b461-15bb-4df7-b838-39131b97c06c
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: sashvedete.xinkali.site
+  reality-opts:
+    public-key: g1SW5jxKO4WAu9zOdeQnl2HrrBAQAdnuLeHbOeKtqD8
+- name: SE 💥Goodbaye-116
   type: vless
   server: 31.77.144.255
   port: 8444
@@ -1325,44 +1225,51 @@ proxies:
   reality-opts:
     public-key: jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ
     short-id: 635a76c25a4b1820
-- name: AL 💥Goodbaye-125
+- name: RU 💥Goodbaye-117
   type: vless
-  server: 144.31.129.48
+  server: 185.12.127.163
   port: 443
-  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
+  uuid: 97d77144-5d92-41dd-994c-c4a3004fe4f0
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
   network: tcp
-  servername: fi1.s812331.shop
+  servername: orbit884.quorven.org
   reality-opts:
-    public-key: Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE
-    short-id: e5853a24e1dcb789
-- name: PL 💥Goodbaye-126
+    public-key: 1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI
+    short-id: e6ceaacce552a2fc
+- name: RU 💥Goodbaye-118
+  type: vless
+  server: orbit884.quorven.org
+  port: 443
+  uuid: 97d77144-5d92-41dd-994c-c4a3004fe4f0
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: orbit884.quorven.org
+  reality-opts:
+    public-key: 1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI
+    short-id: e6ceaacce552a2fc
+- name: PL 💥Goodbaye-119
   type: vless
   server: 144.31.171.12
   port: 443
   uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   servername: pl2.omgcloud.ru
-- name: DE 💥Goodbaye-127
+- name: GB 💥Goodbaye-120
   type: vless
-  server: xray-vless.apps.opsily.com
-  port: 443
-  uuid: 9c4e1a7b-3f2d-4b8e-9a1c-6d5e4f3a2b10
+  server: 104.194.145.26
+  port: 35546
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
   udp: true
-  tls: true
-  network: ws
-  servername: xray-vless.apps.opsily.com
-  ws-opts:
-    path: /vless
-    headers:
-      Host: xray-vless.apps.opsily.com
-- name: DE 💥Goodbaye-128
+  tls: false
+  network: tcp
+- name: DE 💥Goodbaye-121
   type: vless
   server: 152.53.182.222
   port: 8443
@@ -1376,7 +1283,20 @@ proxies:
   reality-opts:
     public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
     short-id: 10e6b484e4ec
-- name: ES 💥Goodbaye-129
+- name: FI 💥Goodbaye-122
+  type: vless
+  server: 109.172.54.170
+  port: 8443
+  uuid: 9f195b92-1122-51ce-84de-13f339786fed
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: fi.illusion-vpn.ru
+  reality-opts:
+    public-key: 4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc
+    short-id: 36a7c1d53916950c
+- name: ES 💥Goodbaye-123
   type: vless
   server: 83.147.18.3
   port: 443
@@ -1390,53 +1310,72 @@ proxies:
   reality-opts:
     public-key: 3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA
     short-id: fd8cf7e1173f0edb
-- name: DE 💥Goodbaye-130
-  type: vless
-  server: swe4.mlbaz.ir
-  port: 8880
-  uuid: a0299431-182f-40e1-b25e-73be4ecdb233
-  udp: true
-  tls: false
-  network: tcp
-- name: US 💥Goodbaye-131
+- name: US 💥Goodbaye-124
   type: vless
   server: 142.111.17.243
   port: 443
   uuid: a0cbcae7-53b0-5972-a140-c896694207c2
   udp: true
   tls: true
-  client-fingerprint: chrome
   network: tcp
   servername: www.microsoft.com
   reality-opts:
     public-key: QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw
     short-id: 85338d3f6157600a
-- name: US 💥Goodbaye-132
+- name: DE 💥Goodbaye-125
   type: vless
-  server: 48.102.143.203
-  port: 4443
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-  udp: true
-  tls: true
-  client-fingerprint: firefox
-  network: tcp
-  servername: www.oxaeprivett.online
-  reality-opts:
-    public-key: DxSgM5rGPzP8KtabXCW6gh6TVZa6hwg3KVM_7UKoVVo
-    short-id: a1b2c3d4e5f602
-- name: US 💥Goodbaye-133
-  type: vless
-  server: demsn.welnax.ir
-  port: 2087
-  uuid: a8ddc7d3-dd39-3273-61df-a7d74d9a4e2b
+  server: 179.254.166.7
+  port: 443
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
   udp: true
   tls: true
   client-fingerprint: chrome
-  network: tcp
-  servername: demsn.welnax.ir
-- name: DE 💥Goodbaye-134
+  network: grpc
+  servername: slotsecondary.cleanfoodshop.org
+- name: DE 💥Goodbaye-126
   type: vless
-  server: 31.76.35.35
+  server: 153.52.85.142
+  port: 8443
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: www.oxaeprivett.ru
+  reality-opts:
+    public-key: 8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc
+    short-id: fbcbe39a1765a63d
+- name: JP 💥Goodbaye-127
+  type: vless
+  server: 23.175.24.78
+  port: 443
+  uuid: a725456f-d38d-40f7-933b-eb477a25731e
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  network: tcp
+  servername: www.apple.com
+  reality-opts:
+    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
+    short-id: 24a3286fe092a0c5
+- name: US 💥Goodbaye-128
+  type: vless
+  server: 48.102.219.181
+  port: 443
+  uuid: a8f26491-1297-40b8-bbec-8d2213fca049
+  udp: true
+  tls: true
+  client-fingerprint: firefox
+  network: ws
+  servername: de132.tcpnet.fun
+  ws-opts:
+    path: /shop/checkout/merge
+    headers:
+      Host: de132.tcpnet.fun
+- name: DE 💥Goodbaye-129
+  type: vless
+  server: 31.76.35.20
   port: 443
   uuid: a9326747-fcd9-466d-b451-9495457edfae
   udp: true
@@ -1444,11 +1383,11 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   network: tcp
-  servername: storage.yandexcloud.net
+  servername: de9.scalenot.com
   reality-opts:
-    public-key: 569wS1NplrATtDNPloCVs9H6kA2W05ab9KNMO7LFIhs
-    short-id: 54861d36
-- name: DE 💥Goodbaye-135
+    public-key: KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo
+    short-id: 48900d5e744ad448
+- name: DE 💥Goodbaye-130
   type: vless
   server: ultrade9.scalenot.com
   port: 443
@@ -1456,13 +1395,39 @@ proxies:
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: tcp
   servername: storage.yandexcloud.net
   reality-opts:
     public-key: 569wS1NplrATtDNPloCVs9H6kA2W05ab9KNMO7LFIhs
     short-id: 54861d36
-- name: SE 💥Goodbaye-136
+- name: NL 💥Goodbaye-131
+  type: vless
+  server: ultranl14.scalenot.com
+  port: 443
+  uuid: a9326747-fcd9-466d-b451-9495457edfae
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: ultranl14.scalenot.com
+  reality-opts:
+    public-key: KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo
+    short-id: 48900d5e744ad448
+- name: TR 💥Goodbaye-132
+  type: vless
+  server: ultratr.scalenot.com
+  port: 443
+  uuid: a9326747-fcd9-466d-b451-9495457edfae
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: ultratr.scalenot.com
+  reality-opts:
+    public-key: KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo
+    short-id: 48900d5e744ad448
+- name: SE 💥Goodbaye-133
   type: vless
   server: 136.148.213.56
   port: 443
@@ -1475,26 +1440,30 @@ proxies:
   reality-opts:
     public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
     short-id: a712c20c9ae9fc24
-- name: NL 💥Goodbaye-137
+- name: DE 💥Goodbaye-134
   type: vless
-  server: 178.214.113.6
+  server: 82.118.19.153
   port: 443
-  uuid: aa9ba3e9-4309-4b23-b5c0-b63affd62efd
+  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
   udp: true
   tls: true
+  flow: xtls-rprx-vision
   network: tcp
-  servername: edge.max-s3.chat
-- name: DE 💥Goodbaye-138
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+    short-id: 670ed9f350bd8ee0
+- name: KZ 💥Goodbaye-135
   type: vless
-  server: 179.254.166.6
-  port: 443
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  server: 196.198.111.250
+  port: 8443
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
   udp: true
   tls: true
-  client-fingerprint: firefox
-  network: grpc
-  servername: voucherportal.cleanfoodshop.org
-- name: RU 💥Goodbaye-139
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: 6b128932-v4.cervantes.org.uk
+- name: RU 💥Goodbaye-136
   type: vless
   server: 193.233.199.233
   port: 8443
@@ -1508,33 +1477,7 @@ proxies:
   reality-opts:
     public-key: G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M
     short-id: 5f72ca3cb6ccd3f7
-- name: NL 💥Goodbaye-140
-  type: vless
-  server: nl.vip.brelux.ir
-  port: 30864
-  uuid: b087c058-71dc-4645-86ef-1fee5cd9c524
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: play.google.com
-  reality-opts:
-    public-key: XpgQfqnjfAa1EWRakPjEnATjtdGqcTMVQpol3rUC_zY
-    short-id: dc98acf3942dce02
-- name: IR 💥Goodbaye-141
-  type: vless
-  server: tun.kharej.nl.brelux.ir
-  port: 8571
-  uuid: b087c058-71dc-4645-86ef-1fee5cd9c524
-  udp: true
-  tls: true
-  client-fingerprint: chrome
-  network: tcp
-  servername: play.google.com
-  reality-opts:
-    public-key: FARXIlxEQy_SO79VQnGOlAxrvE_LF7HrUsZcDTrQIEM
-    short-id: f19f0bdfa511d787
-- name: CH 💥Goodbaye-142
+- name: CH 💥Goodbaye-137
   type: vless
   server: 138.124.86.230
   port: 48115
@@ -1544,7 +1487,19 @@ proxies:
   client-fingerprint: chrome
   network: grpc
   servername: 138-124-86-230.sslip.io
-- name: BY 💥Goodbaye-143
+- name: DE 💥Goodbaye-138
+  type: vless
+  server: mojigr.fusetea.ir
+  port: 1102
+  uuid: b4d0f7dc-0820-41b9-bb72-c6877b9d20cf
+  udp: true
+  tls: true
+  network: tcp
+  servername: www.aparat.com
+  reality-opts:
+    public-key: r753xovnUQvFw0toamiB3UsmgR33o8SXswOK_HrKrmU
+    short-id: 886cff912766c2d1
+- name: BY 💥Goodbaye-139
   type: vless
   server: 178.172.227.228
   port: 14430
@@ -1556,19 +1511,33 @@ proxies:
     path: /vless
     headers:
       Host: 178.172.227.228
-- name: DE 💥Goodbaye-144
+- name: FR 💥Goodbaye-140
+  type: vless
+  server: 161.97.160.224
+  port: 443
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: passport.yandex.ru
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+- name: DE 💥Goodbaye-141
   type: vless
   server: 45.145.40.35
   port: 443
   uuid: b8eeb3e8-0049-5247-e2d1-cc1f3bb81928
   udp: true
   tls: true
+  client-fingerprint: firefox
   network: tcp
   servername: deepl.com
   reality-opts:
     public-key: 7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU
     short-id: 0b13a6123f41
-- name: SE 💥Goodbaye-145
+- name: SE 💥Goodbaye-142
   type: vless
   server: 62.182.195.45
   port: 8378
@@ -1576,9 +1545,9 @@ proxies:
   udp: true
   tls: false
   network: tcp
-- name: US 💥Goodbaye-146
+- name: US 💥Goodbaye-143
   type: vless
-  server: 199.181.197.1
+  server: 104.16.117.43
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
@@ -1587,24 +1556,23 @@ proxies:
   network: ws
   servername: site.check-looks.space
   ws-opts:
-    path: /
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: site.check-looks.space
-- name: NL 💥Goodbaye-147
+- name: US 💥Goodbaye-144
   type: vless
-  server: 45.131.4.255
+  server: 104.17.145.43
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
-  client-fingerprint: chrome
   network: ws
   servername: site.check-looks.space
   ws-opts:
-    path: /
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: site.check-looks.space
-- name: SC 💥Goodbaye-148
+- name: SC 💥Goodbaye-145
   type: vless
   server: 45.145.56.45
   port: 443
@@ -1614,21 +1582,29 @@ proxies:
   client-fingerprint: edge
   network: grpc
   servername: 45.145.56.78
-- name: RU 💥Goodbaye-149
+- name: TR 💥Goodbaye-146
   type: vless
-  server: 185.229.9.177
-  port: 49094
-  uuid: c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e
+  server: tr.subscriptionservice.ir
+  port: 8443
+  uuid: c297349a-02e0-435e-99e9-d6364cba6afd
+  udp: true
+  tls: false
+  network: tcp
+- name: AQ 💥Goodbaye-147
+  type: vless
+  server: 2.27.26.148
+  port: 443
+  uuid: c46844ba-1ee9-4592-8a40-dd220390f597
   udp: true
   tls: true
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   network: tcp
-  servername: cdn102.lowriderclub.fans
+  servername: aq-1.global-cdn.org
   reality-opts:
-    public-key: Td6o-BHBTNeIugm0r2RjtHgYFkhbRoInB1VxEQtOjyg
-    short-id: c95f
-- name: DE 💥Goodbaye-150
+    public-key: HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8
+    short-id: 90f9d05bf95cb335
+- name: DE 💥Goodbaye-148
   type: vless
   server: 83.243.86.217
   port: 8443
@@ -1642,7 +1618,7 @@ proxies:
   reality-opts:
     public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
     short-id: 3cbc3d737fb9c4af
-- name: DE 💥Goodbaye-151
+- name: DE 💥Goodbaye-149
   type: vless
   server: durov.sky-vault.top
   port: 8443
@@ -1656,7 +1632,55 @@ proxies:
   reality-opts:
     public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
     short-id: 3cbc3d737fb9c4af
-- name: BG 💥Goodbaye-152
+- name: IR 💥Goodbaye-150
+  type: vless
+  server: login.arakphone.ir
+  port: 13323
+  uuid: cacd1dcc-d209-458e-b548-73c8d26387b8
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  network: tcp
+  servername: farsroid.ir
+  reality-opts:
+    public-key: xYXiowxhfgwNogSMqKj_TsGB8xJ7mMcXqJPkWnxhj2o
+    short-id: f1702e9ba388719d
+- name: IR 💥Goodbaye-151
+  type: vless
+  server: login.arakphone.ir
+  port: 9420
+  uuid: cacd1dcc-d209-458e-b548-73c8d26387b8
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  network: tcp
+  servername: aparat.com
+  reality-opts:
+    public-key: DTa5gT2IhPihuppmXCeEOjwJ9-rukvpZvL5ocj7b0Wg
+    short-id: 7ae4a56aa135b02e
+- name: IR 💥Goodbaye-152
+  type: vless
+  server: login.arakphone.ir
+  port: 9742
+  uuid: cacd1dcc-d209-458e-b548-73c8d26387b8
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  network: tcp
+  servername: aparat.com
+  reality-opts:
+    public-key: 9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU
+    short-id: be5d601ac81c8bfa
+- name: SE 💥Goodbaye-153
+  type: vless
+  server: 62.182.195.45
+  port: 8378
+  uuid: cb81bd55-49ab-4951-8c15-8d182d677828
+  udp: true
+  tls: false
+  network: tcp
+- name: BG 💥Goodbaye-154
   type: vless
   server: 170.168.43.28
   port: 443
@@ -1669,7 +1693,7 @@ proxies:
   reality-opts:
     public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
     short-id: c8ac2d3510a3907b
-- name: TR 💥Goodbaye-153
+- name: TR 💥Goodbaye-155
   type: vless
   server: 153.56.230.6
   port: 443
@@ -1682,19 +1706,71 @@ proxies:
   reality-opts:
     public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
     short-id: bd8f712209a9c283
-- name: DE 💥Goodbaye-154
+- name: DE 💥Goodbaye-156
   type: vless
-  server: 77.221.157.45
+  server: 193.148.253.75
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   network: tcp
-  servername: 80cb66x.nl13.h1clayd.click
+  servername: f0d7aft.nl13.h1clayd.click
   reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-- name: LV 💥Goodbaye-155
+    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
+    short-id: 8956c57cb4c4f8d2
+- name: US 💥Goodbaye-157
+  type: vless
+  server: 195.206.235.74
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  network: tcp
+  servername: f0d7aft.nl13.h1clayd.click
+  reality-opts:
+    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
+    short-id: 8956c57cb4c4f8d2
+- name: US 💥Goodbaye-158
+  type: vless
+  server: 195.123.240.65
+  port: 443
+  uuid: ce18d0eb-5c71-41f9-96e5-1632e22456e4
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE
+    short-id: 19296c9f1bf9c7b1
+- name: IL 💥Goodbaye-159
+  type: vless
+  server: 79.182.64.156
+  port: 4443
+  uuid: ce43f090-5f37-4fce-a14b-aa2652514d6e
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: astrae.qaqulivp.xyz
+  reality-opts:
+    public-key: tAb95Fv96DmlXGJNYWR77EdX3UdUEgQaYzGzkXq5hGo
+- name: IR 💥Goodbaye-160
+  type: vless
+  server: web2.webbaz.pw
+  port: 2096
+  uuid: ce8697fc-7075-46c8-ba52-52b4f5d75f5d
+  udp: true
+  tls: true
+  client-fingerprint: chrome
+  network: ws
+  servername: web2.webbaz.pw
+  ws-opts:
+    path: /
+    headers:
+      Host: web2.webbaz.pw
+- name: LV 💥Goodbaye-161
   type: vless
   server: 45.38.143.210
   port: 30584
@@ -1706,32 +1782,7 @@ proxies:
   reality-opts:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
     short-id: 67ece882d65d0f1a
-- name: US 💥Goodbaye-156
-  type: vless
-  server: 135.126.12.213
-  port: 443
-  uuid: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  network: tcp
-  servername: ogbudcl.physics.rest
-  reality-opts:
-    public-key: CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE
-    short-id: bbfacb80d49c72ba
-- name: NL 💥Goodbaye-157
-  type: vless
-  server: 88.210.12.89
-  port: 2096
-  uuid: cfc856cf-f830-4f58-889c-11a7af76784e
-  udp: true
-  tls: true
-  network: tcp
-  servername: n4k8s2u3p7.kaspers.icu
-  reality-opts:
-    public-key: cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc
-    short-id: 1febc316
-- name: NL 💥Goodbaye-158
+- name: NL 💥Goodbaye-162
   type: vless
   server: 88.210.12.89
   port: 443
@@ -1744,20 +1795,21 @@ proxies:
   reality-opts:
     public-key: cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc
     short-id: 2e7feb84
-- name: GB 💥Goodbaye-159
+- name: SE 💥Goodbaye-163
   type: vless
-  server: 2.31.216.133
-  port: 2083
-  uuid: d10ea503-b527-4b00-8636-bdf5d44845af
+  server: seq2.sublinkplas.ir
+  port: 64361
+  uuid: d0f35bd0-51f6-46b1-8fc7-91b0dc64013b
   udp: true
   tls: true
   flow: xtls-rprx-vision
+  client-fingerprint: firefox
   network: tcp
-  servername: tgju.org
+  servername: play.google.com
   reality-opts:
-    public-key: 7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY
-    short-id: e17a4b39c5853660
-- name: GB 💥Goodbaye-160
+    public-key: BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM
+    short-id: aa74a7a98e86f2ed
+- name: GB 💥Goodbaye-164
   type: vless
   server: 2.31.216.133
   port: 8080
@@ -1765,10 +1817,9 @@ proxies:
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
   network: tcp
   servername: direct.tkteam-shop.com
-- name: GB 💥Goodbaye-161
+- name: GB 💥Goodbaye-165
   type: vless
   server: dr.lezzatflow.ir
   port: 8080
@@ -1778,7 +1829,34 @@ proxies:
   flow: xtls-rprx-vision
   network: tcp
   servername: direct.tkteam-shop.com
-- name: US 💥Goodbaye-162
+- name: SE 💥Goodbaye-166
+  type: vless
+  server: 136.148.219.215
+  port: 443
+  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: samtalsrum.mooo.com
+  reality-opts:
+    public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
+- name: DE 💥Goodbaye-167
+  type: vless
+  server: 31.77.10.100
+  port: 443
+  uuid: d611da94-47c1-48d5-941d-58b9d1718774
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: www.tradingview.com
+  reality-opts:
+    public-key: MN2XIVlIusdWaGwyyrGZ7Ti3jzqjDlpMmc12WcrV1nU
+    short-id: '00000000'
+- name: US 💥Goodbaye-168
   type: vless
   server: 45.144.112.55
   port: 443
@@ -1786,48 +1864,37 @@ proxies:
   udp: true
   tls: true
   flow: xtls-rprx-vision
+  client-fingerprint: chrome
   network: tcp
   servername: yahoo.com
   reality-opts:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
-- name: IE 💥Goodbaye-163
+- name: BZ 💥Goodbaye-169
   type: vless
-  server: cgrjo2.travelblogday.com
+  server: 45.135.235.255
   port: 443
-  uuid: d83dbcb8-e9c3-0001-9725-93cdb298b680
+  uuid: d9ce74bb-c0da-4865-80d3-32fedb7e2829
   udp: true
   tls: true
   client-fingerprint: firefox
-  network: tcp
-  servername: cgrjo2.travelblogday.com
-  reality-opts:
-    public-key: YMrfekDad1aGuQAsVbPZGqSMRk2Brpgwy77pPJnsYlo
-- name: RU 💥Goodbaye-164
+  network: ws
+  servername: worker3.mepepek404.workers.dev
+  ws-opts:
+    path: /NxEvrDKOG7eWhZ20
+    headers:
+      Host: worker3.mepepek404.workers.dev
+- name: US 💥Goodbaye-170
   type: vless
-  server: modern-webagency.com
+  server: jjmamad.qevmar.ir
   port: 443
-  uuid: d9d1156b-ac6b-43e4-8e3d-b8b70854ac9d
+  uuid: dba03ab6-b6d0-4872-b6a3-3ab136c15663
   udp: true
   tls: true
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: tcp
-  servername: modern-webagency.com
-- name: IE 💥Goodbaye-165
-  type: vless
-  server: zibanabz.jonsonvip.ir
-  port: 8080
-  uuid: df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  network: tcp
-  servername: ssh.webdade.com
-  reality-opts:
-    public-key: aiFPeLurQNAOYZhwdXsYwxCxBgw6qg8rt0UvdrdNPTY
-    short-id: ed516450fce897dd
-- name: NL 💥Goodbaye-166
+  servername: office.net
+- name: NL 💥Goodbaye-171
   type: vless
   server: 45.86.61.133
   port: 443
@@ -1841,7 +1908,7 @@ proxies:
   reality-opts:
     public-key: GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs
     short-id: 15affa0af66dfc79
-- name: US 💥Goodbaye-167
+- name: US 💥Goodbaye-172
   type: vless
   server: 195.206.235.114
   port: 443
@@ -1853,31 +1920,7 @@ proxies:
   reality-opts:
     public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
     short-id: 5cbfeb6eeec6c9d0
-- name: GB 💥Goodbaye-168
-  type: vless
-  server: 16.60.88.82
-  port: 22222
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  tls: false
-  network: tcp
-- name: GB 💥Goodbaye-169
-  type: vless
-  server: 16.60.88.82
-  port: 22223
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  tls: false
-  network: tcp
-- name: GB 💥Goodbaye-170
-  type: vless
-  server: 16.60.88.82
-  port: 22224
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
-  udp: true
-  tls: false
-  network: tcp
-- name: NL 💥Goodbaye-171
+- name: NL 💥Goodbaye-173
   type: vless
   server: 163.172.213.174
   port: 80
@@ -1889,19 +1932,7 @@ proxies:
     path: /vless/#Farah_VPN-65
     headers:
       Host: 163.172.213.174
-- name: NL 💥Goodbaye-172
-  type: vless
-  server: sc-thenetherlands2.09vpn.com
-  port: 80
-  uuid: e73df646-1f62-41bf-8c50-653497d603d0
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: sc-thenetherlands2.09vpn.com
-- name: NL 💥Goodbaye-173
+- name: NL 💥Goodbaye-174
   type: vless
   server: dankje-up.mycarservhpdd10.ir
   port: 57589
@@ -1913,31 +1944,7 @@ proxies:
   reality-opts:
     public-key: gBFztBOGR09-SyYVqBLB5ipwiX76taPdFPEfIKjK9jg
     short-id: 993c3d2bb93b03db
-- name: US 💥Goodbaye-174
-  type: vless
-  server: 196.240.5.28
-  port: 443
-  uuid: e9756df6-c789-416d-b264-6d94035b9e17
-  udp: true
-  tls: true
-  client-fingerprint: firefox
-  network: tcp
-  servername: e9756df6.ferrin.uk
-- name: NL 💥Goodbaye-175
-  type: vless
-  server: 80.74.24.31
-  port: 443
-  uuid: ea3aea03-9b34-4e4f-b65a-c6845db78b46
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  network: tcp
-  servername: stats.vk-portal.net
-  reality-opts:
-    public-key: 6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do
-    short-id: 3c6fc84d
-- name: US 💥Goodbaye-176
+- name: US 💥Goodbaye-175
   type: vless
   server: 179.253.160.59
   port: 8443
@@ -1951,21 +1958,44 @@ proxies:
   reality-opts:
     public-key: awCMX-oqu_IX--GT6zFN730RlDibgKpd6pRFqkZ9SGI
     short-id: bcc28fb511500088
-- name: IN 💥Goodbaye-177
+- name: US 💥Goodbaye-176
   type: vless
-  server: 65.20.69.97
+  server: pl.ascl.cc
   port: 443
-  uuid: f650c47e-1039-4706-a9cd-773b75ec958d
+  uuid: ebcf70aa-8662-4ea0-9db3-2503abde5337
   udp: true
   tls: true
   flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  servername: 188.114.97.2
+  reality-opts:
+    public-key: bBsWu06ScTr3tLH4C_UI79JoMd-WV4-XRIL-fZUcjG4
+    short-id: 3fca1964759edc55
+- name: US 💥Goodbaye-177
+  type: vless
+  server: aaaaa.02o.ccwu.cc
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  tls: true
   client-fingerprint: chrome
   network: tcp
-  servername: www.iisc.ac.in
+  servername: aaaaa.02o.ccwu.cc
+- name: JP 💥Goodbaye-178
+  type: vless
+  server: 23.175.24.62
+  port: 443
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  servername: www.apple.com
   reality-opts:
-    public-key: aP4772JA2ZngRbfk_IFwy2bufXXIMaGJHWgGxRfqL0Y
-    short-id: 8ab1d99d
-- name: CY 💥Goodbaye-178
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
+- name: CY 💥Goodbaye-179
   type: vless
   server: 45.15.165.61
   port: 443
@@ -1979,7 +2009,7 @@ proxies:
   reality-opts:
     public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
     short-id: 2d68a3ea032368b8
-- name: US 💥Goodbaye-179
+- name: US 💥Goodbaye-180
   type: vless
   server: 191.217.215.228
   port: 2096
@@ -1990,38 +2020,10 @@ proxies:
   network: ws
   servername: st3b6e5.rumedia-cdn.com
   ws-opts:
-    path: /cdn/v3/live?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    path: /cdn/v3/live
     headers:
       Host: st3b6e5.rumedia-cdn.com
-- name: RU 💥Goodbaye-180
-  type: vless
-  server: 194.55.245.93
-  port: 443
-  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  network: tcp
-  servername: lv-forward-test.chick-chirik.com
-  reality-opts:
-    public-key: OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI
-    short-id: 14cb261561314187
-- name: RU 💥Goodbaye-181
-  type: vless
-  server: lve.chick-chirik.com
-  port: 443
-  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  network: tcp
-  servername: lv-forward-test.chick-chirik.com
-  reality-opts:
-    public-key: OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI
-    short-id: 14cb261561314187
-- name: US 💥Goodbaye-182
+- name: US 💥Goodbaye-181
   type: vmess
   server: 172.245.106.236
   port: 52080
@@ -2031,7 +2033,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: GB 💥Goodbaye-183
+- name: GB 💥Goodbaye-182
   type: vmess
   server: uk01a.anyco.vip
   port: 443
@@ -2046,21 +2048,7 @@ proxies:
     headers:
       Host: www.bing.com
   servername: uk01a.anyco.vip
-- name: US 💥Goodbaye-184
-  type: vmess
-  server: 104.21.3.99
-  port: 443
-  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  ws-opts:
-    path: /truth
-    headers:
-      Host: www.windowsmsidownloads.com
-- name: AT 💥Goodbaye-185
+- name: AT 💥Goodbaye-183
   type: vmess
   server: leviko-at5939.shopingggg.ir
   port: 1270
@@ -2070,7 +2058,18 @@ proxies:
   tls: true
   network: tcp
   udp: true
-- name: SG 💥Goodbaye-186
+- name: JP 💥Goodbaye-184
+  type: vmess
+  server: usexku1-g01.jp01-nn-vm0.entry.fr0528.art
+  port: 21581
+  uuid: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
+  alterId: 1
+  cipher: auto
+  tls: true
+  network: tcp
+  udp: true
+  servername: usexku1-g01.jp01-nn-vm0.entry.fr0528.art
+- name: SG 💥Goodbaye-185
   type: vmess
   server: 8.222.172.146
   port: 54327
@@ -2084,71 +2083,45 @@ proxies:
     path: /pages
     headers:
       Host: ''
-- name: US 💥Goodbaye-187
+- name: US 💥Goodbaye-186
   type: vmess
-  server: 167.88.63.47
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 188.114.96.2
+  port: 443
+  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
   alterId: 0
   cipher: auto
   tls: true
-  network: tcp
+  network: ws
   udp: true
-  servername: xmfhlpy.com
-- name: FR 💥Goodbaye-188
+  ws-opts:
+    path: /truth
+    headers:
+      Host: www.windowsmsidownloads.com
+- name: PL 💥Goodbaye-187
   type: vmess
-  server: 46.105.222.157
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: s7.serv00.com
+  port: 31206
+  uuid: d65d01ab-8021-4753-b77e-1c7c0f044e6f
   alterId: 0
   cipher: auto
-  tls: true
-  network: tcp
+  tls: false
+  network: ws
   udp: true
-  servername: xmfhlpy.com
-- name: SE 💥Goodbaye-189
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ''
+- name: IR 💥Goodbaye-188
   type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: US 💥Goodbaye-190
-  type: vmess
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 62.60.217.179
+  port: 8888
+  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
   alterId: 0
   cipher: auto
   tls: false
   network: tcp
   udp: true
-- name: US 💥Goodbaye-191
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: aes-128-gcm
-  tls: false
-  network: tcp
-  udp: true
-- name: US 💥Goodbaye-192
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-  servername: down-cdn.dingtalk.com
-- name: DE 💥Goodbaye-193
+- name: DE 💥Goodbaye-189
   type: vmess
   server: 91.99.72.205
   port: 285
@@ -2159,36 +2132,32 @@ proxies:
   network: tcp
   udp: true
   servername: asus-rogstrix.simproonline.biz.tr
-- name: US 💥Goodbaye-194
+- name: FR 💥Goodbaye-190
   type: vmess
-  server: 104.21.15.251
-  port: 443
-  uuid: ba1116e2-8c2f-4e3d-8e50-c954360cf970
+  server: 91.134.35.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   tls: true
-  network: ws
+  network: tcp
   udp: true
-  ws-opts:
-    path: /truth
-    headers:
-      Host: www.windowssearchtools.com
-  servername: www.windowssearchtools.com
-- name: US 💥Goodbaye-195
+  servername: xmfhlpy.com
+- name: SG 💥Goodbaye-191
   type: vmess
-  server: 129.146.77.248
-  port: 39495
-  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  server: 13.140.68.94
+  port: 80
+  uuid: 32adde06-2036-416a-de77-2665d5205883
   alterId: 0
   cipher: auto
   tls: false
   network: ws
   udp: true
   ws-opts:
-    path: /cctv13.m3u8
+    path: /@nkka404
     headers:
       Host: ''
-- name: KR 💥Goodbaye-196
+- name: KR 💥Goodbaye-192
   type: vmess
   server: 132.145.80.230
   port: 80
@@ -2202,18 +2171,7 @@ proxies:
     path: /cctv13.m3u8
     headers:
       Host: ''
-- name: CA 💥Goodbaye-197
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: tcp
-  udp: true
-  servername: v2raynplus-v2raynplus-v2raynplus
-- name: AT 💥Goodbaye-198
+- name: AT 💥Goodbaye-193
   type: vmess
   server: 154.47.19.225
   port: 1270
@@ -2224,7 +2182,7 @@ proxies:
   network: tcp
   udp: true
   servername: xmfhlpy.com
-- name: TR 💥Goodbaye-199
+- name: TR 💥Goodbaye-194
   type: vmess
   server: 155.103.70.195
   port: 26779
@@ -2234,79 +2192,34 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: HK 💥Goodbaye-200
+- name: US 💥Goodbaye-195
   type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: 156.245.232.239
-- name: CA 💥Goodbaye-201
-  type: vmess
-  server: 158.51.123.34
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-  servername: avgobeat.org
-- name: US 💥Goodbaye-202
-  type: vmess
-  server: 162.251.62.31
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
   network: tcp
   udp: true
-  servername: xmfhlpy.com
-- name: US 💥Goodbaye-203
+- name: US 💥Goodbaye-196
   type: vmess
-  server: 169.197.141.159
+  server: 172.67.156.121
   port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
+  uuid: e70a5b70-f63c-4450-af8b-94990cdf80c0
   alterId: 0
   cipher: auto
   tls: true
   network: ws
   udp: true
   ws-opts:
-    path: /linkvws
+    path: /truth
     headers:
-      Host: ''
-  servername: avgobeat.org
-- name: US 💥Goodbaye-204
+      Host: www.gptcloudai.com
+  servername: www.gptcloudai.com
+- name: US 💥Goodbaye-197
   type: vmess
   server: 172.67.153.127
-  port: 443
-  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: ws
-  udp: true
-  ws-opts:
-    path: /truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
-    headers:
-      Host: www.windowsmsidownloads.com
-  servername: www.windowsmsidownloads.com
-- name: US 💥Goodbaye-205
-  type: vmess
-  server: 188.114.96.1
   port: 443
   uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
   alterId: 0
@@ -2319,22 +2232,17 @@ proxies:
     headers:
       Host: www.windowsmsidownloads.com
   servername: www.windowsmsidownloads.com
-- name: DE 💥Goodbaye-206
+- name: CA 💥Goodbaye-198
   type: vmess
-  server: 216.106.187.137
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-  tls: true
-  network: ws
+  tls: false
+  network: tcp
   udp: true
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-  servername: avgobeat.org
-- name: US 💥Goodbaye-207
+- name: US 💥Goodbaye-199
   type: vmess
   server: 38.91.107.49
   port: 18000
@@ -2344,7 +2252,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: US 💥Goodbaye-208
+- name: US 💥Goodbaye-200
   type: vmess
   server: 38.110.1.246
   port: 18000
@@ -2354,32 +2262,7 @@ proxies:
   tls: false
   network: tcp
   udp: true
-- name: US 💥Goodbaye-209
-  type: vmess
-  server: 38.22.17.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  network: tcp
-  udp: true
-  servername: xmfhlpy.com
-- name: KZ 💥Goodbaye-210
-  type: vmess
-  server: 3h-kazakhstan1.09vpn.com
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  tls: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: US 💥Goodbaye-211
+- name: US 💥Goodbaye-201
   type: vmess
   server: www.windowssearchtools.com
   port: 443
@@ -2392,13 +2275,24 @@ proxies:
   ws-opts:
     path: /truth
     headers:
-      Host: ''
+      Host: www.windowssearchtools.com
   servername: www.windowssearchtools.com
-- name: IR 💥Goodbaye-212
+- name: DE 💥Goodbaye-202
   type: vmess
-  server: dashboard.nixzmarket.top
-  port: 16803
-  uuid: f38559d6-5417-4be4-813d-2feff25cf09c
+  server: geforce-rtx.simproonline.biz.tr
+  port: 285
+  uuid: 3622fa34-2468-4335-be66-5befc20ddee0
+  alterId: 0
+  cipher: auto
+  tls: true
+  network: tcp
+  udp: true
+  servername: asus-rogstrix.simproonline.biz.tr
+- name: TR 💥Goodbaye-203
+  type: vmess
+  server: shieldheart.safezone.cv
+  port: 7030
+  uuid: Telegram_MojiVPN
   alterId: 0
   cipher: auto
   tls: false
@@ -2410,433 +2304,415 @@ proxy-groups:
   proxies:
   - 💥 Best Ping 🚀
   - DIRECT
-  - FR 💥Goodbaye-01
-  - FR 💥Goodbaye-02
+  - US 💥Goodbaye-01
+  - IE 💥Goodbaye-02
   - IE 💥Goodbaye-03
-  - DE 💥Goodbaye-04
-  - CA 💥Goodbaye-05
+  - IE 💥Goodbaye-04
+  - NL 💥Goodbaye-05
   - GB 💥Goodbaye-06
   - FR 💥Goodbaye-07
-  - FR 💥Goodbaye-08
-  - IR 💥Goodbaye-09
-  - NL 💥Goodbaye-10
-  - US 💥Goodbaye-11
-  - NL 💥Goodbaye-12
+  - DE 💥Goodbaye-08
+  - NL 💥Goodbaye-09
+  - DE 💥Goodbaye-10
+  - GB 💥Goodbaye-11
+  - GB 💥Goodbaye-12
   - GB 💥Goodbaye-13
   - GB 💥Goodbaye-14
   - GB 💥Goodbaye-15
   - GB 💥Goodbaye-16
   - GB 💥Goodbaye-17
   - GB 💥Goodbaye-18
-  - GB 💥Goodbaye-19
-  - GB 💥Goodbaye-20
-  - GB 💥Goodbaye-21
+  - DE 💥Goodbaye-19
+  - FR 💥Goodbaye-20
+  - CH 💥Goodbaye-21
   - GB 💥Goodbaye-22
   - GB 💥Goodbaye-23
   - GB 💥Goodbaye-24
   - GB 💥Goodbaye-25
-  - GB 💥Goodbaye-26
+  - HK 💥Goodbaye-26
   - FR 💥Goodbaye-27
-  - NL 💥Goodbaye-28
-  - GB 💥Goodbaye-29
-  - GB 💥Goodbaye-30
-  - GB 💥Goodbaye-31
-  - GB 💥Goodbaye-32
-  - GB 💥Goodbaye-33
-  - GB 💥Goodbaye-34
+  - US 💥Goodbaye-28
+  - US 💥Goodbaye-29
+  - FR 💥Goodbaye-30
+  - UA 💥Goodbaye-31
+  - DE 💥Goodbaye-32
+  - US 💥Goodbaye-33
+  - US 💥Goodbaye-34
   - GB 💥Goodbaye-35
   - GB 💥Goodbaye-36
-  - US 💥Goodbaye-37
-  - FR 💥Goodbaye-38
-  - US 💥Goodbaye-39
+  - CH 💥Goodbaye-37
+  - CH 💥Goodbaye-38
+  - CH 💥Goodbaye-39
   - US 💥Goodbaye-40
-  - UA 💥Goodbaye-41
-  - DE 💥Goodbaye-42
-  - US 💥Goodbaye-43
-  - GB 💥Goodbaye-44
-  - IT 💥Goodbaye-45
-  - CH 💥Goodbaye-46
-  - CH 💥Goodbaye-47
-  - GB 💥Goodbaye-48
+  - US 💥Goodbaye-41
+  - SG 💥Goodbaye-42
+  - SG 💥Goodbaye-43
+  - SE 💥Goodbaye-44
+  - US 💥Goodbaye-45
+  - US 💥Goodbaye-46
+  - SG 💥Goodbaye-47
+  - US 💥Goodbaye-48
   - US 💥Goodbaye-49
-  - SE 💥Goodbaye-50
-  - SG 💥Goodbaye-51
-  - US 💥Goodbaye-52
-  - IR 💥Goodbaye-53
-  - DE 💥Goodbaye-54
-  - NL 💥Goodbaye-55
-  - RU 💥Goodbaye-56
-  - IE 💥Goodbaye-57
+  - CH 💥Goodbaye-50
+  - RU 💥Goodbaye-51
+  - FI 💥Goodbaye-52
+  - US 💥Goodbaye-53
+  - FR 💥Goodbaye-54
+  - FR 💥Goodbaye-55
+  - CY 💥Goodbaye-56
+  - US 💥Goodbaye-57
   - US 💥Goodbaye-58
   - DE 💥Goodbaye-59
-  - FI 💥Goodbaye-60
-  - GB 💥Goodbaye-61
-  - US 💥Goodbaye-62
-  - PL 💥Goodbaye-63
-  - DE 💥Goodbaye-64
-  - US 💥Goodbaye-65
-  - CY 💥Goodbaye-66
-  - FI 💥Goodbaye-67
-  - DE 💥Goodbaye-68
-  - DE 💥Goodbaye-69
-  - DE 💥Goodbaye-70
-  - FI 💥Goodbaye-71
-  - NL 💥Goodbaye-72
-  - TR 💥Goodbaye-73
-  - US 💥Goodbaye-74
-  - US 💥Goodbaye-75
-  - DE 💥Goodbaye-76
-  - SG 💥Goodbaye-77
-  - DE 💥Goodbaye-78
-  - US 💥Goodbaye-79
+  - US 💥Goodbaye-60
+  - FR 💥Goodbaye-61
+  - FI 💥Goodbaye-62
+  - NL 💥Goodbaye-63
+  - SG 💥Goodbaye-64
+  - DE 💥Goodbaye-65
+  - NL 💥Goodbaye-66
+  - NL 💥Goodbaye-67
+  - US 💥Goodbaye-68
+  - GB 💥Goodbaye-69
+  - RU 💥Goodbaye-70
+  - IR 💥Goodbaye-71
+  - DE 💥Goodbaye-72
+  - AE 💥Goodbaye-73
+  - CH 💥Goodbaye-74
+  - CH 💥Goodbaye-75
+  - TR 💥Goodbaye-76
+  - US 💥Goodbaye-77
+  - US 💥Goodbaye-78
+  - GR 💥Goodbaye-79
   - NL 💥Goodbaye-80
-  - IR 💥Goodbaye-81
-  - IR 💥Goodbaye-82
-  - IR 💥Goodbaye-83
-  - IR 💥Goodbaye-84
-  - RU 💥Goodbaye-85
-  - DE 💥Goodbaye-86
-  - AE 💥Goodbaye-87
-  - NL 💥Goodbaye-88
-  - TR 💥Goodbaye-89
-  - GR 💥Goodbaye-90
+  - NL 💥Goodbaye-81
+  - FR 💥Goodbaye-82
+  - CH 💥Goodbaye-83
+  - FR 💥Goodbaye-84
+  - DE 💥Goodbaye-85
+  - US 💥Goodbaye-86
+  - US 💥Goodbaye-87
+  - TR 💥Goodbaye-88
+  - NL 💥Goodbaye-89
+  - CZ 💥Goodbaye-90
   - NL 💥Goodbaye-91
-  - NL 💥Goodbaye-92
+  - IR 💥Goodbaye-92
   - FR 💥Goodbaye-93
-  - DE 💥Goodbaye-94
-  - US 💥Goodbaye-95
-  - TR 💥Goodbaye-96
-  - NL 💥Goodbaye-97
-  - FR 💥Goodbaye-98
-  - DE 💥Goodbaye-99
-  - HK 💥Goodbaye-100
-  - US 💥Goodbaye-101
-  - US 💥Goodbaye-102
-  - JP 💥Goodbaye-103
-  - EE 💥Goodbaye-104
-  - DE 💥Goodbaye-105
-  - US 💥Goodbaye-106
+  - NL 💥Goodbaye-94
+  - IL 💥Goodbaye-95
+  - US 💥Goodbaye-96
+  - SE 💥Goodbaye-97
+  - SE 💥Goodbaye-98
+  - JP 💥Goodbaye-99
+  - RU 💥Goodbaye-100
+  - RU 💥Goodbaye-101
+  - DE 💥Goodbaye-102
+  - PL 💥Goodbaye-103
+  - NL 💥Goodbaye-104
+  - SG 💥Goodbaye-105
+  - JP 💥Goodbaye-106
   - NL 💥Goodbaye-107
-  - NL 💥Goodbaye-108
-  - NL 💥Goodbaye-109
-  - DE 💥Goodbaye-110
-  - DE 💥Goodbaye-111
-  - NL 💥Goodbaye-112
-  - RU 💥Goodbaye-113
-  - DE 💥Goodbaye-114
-  - RU 💥Goodbaye-115
-  - DE 💥Goodbaye-116
-  - US 💥Goodbaye-117
-  - CZ 💥Goodbaye-118
-  - DE 💥Goodbaye-119
-  - US 💥Goodbaye-120
-  - US 💥Goodbaye-121
-  - US 💥Goodbaye-122
-  - DE 💥Goodbaye-123
-  - SE 💥Goodbaye-124
-  - AL 💥Goodbaye-125
-  - PL 💥Goodbaye-126
-  - DE 💥Goodbaye-127
-  - DE 💥Goodbaye-128
-  - ES 💥Goodbaye-129
+  - RU 💥Goodbaye-108
+  - DE 💥Goodbaye-109
+  - RU 💥Goodbaye-110
+  - RU 💥Goodbaye-111
+  - US 💥Goodbaye-112
+  - GR 💥Goodbaye-113
+  - GB 💥Goodbaye-114
+  - SE 💥Goodbaye-115
+  - SE 💥Goodbaye-116
+  - RU 💥Goodbaye-117
+  - RU 💥Goodbaye-118
+  - PL 💥Goodbaye-119
+  - GB 💥Goodbaye-120
+  - DE 💥Goodbaye-121
+  - FI 💥Goodbaye-122
+  - ES 💥Goodbaye-123
+  - US 💥Goodbaye-124
+  - DE 💥Goodbaye-125
+  - DE 💥Goodbaye-126
+  - JP 💥Goodbaye-127
+  - US 💥Goodbaye-128
+  - DE 💥Goodbaye-129
   - DE 💥Goodbaye-130
-  - US 💥Goodbaye-131
-  - US 💥Goodbaye-132
-  - US 💥Goodbaye-133
+  - NL 💥Goodbaye-131
+  - TR 💥Goodbaye-132
+  - SE 💥Goodbaye-133
   - DE 💥Goodbaye-134
-  - DE 💥Goodbaye-135
-  - SE 💥Goodbaye-136
-  - NL 💥Goodbaye-137
+  - KZ 💥Goodbaye-135
+  - RU 💥Goodbaye-136
+  - CH 💥Goodbaye-137
   - DE 💥Goodbaye-138
-  - RU 💥Goodbaye-139
-  - NL 💥Goodbaye-140
-  - IR 💥Goodbaye-141
-  - CH 💥Goodbaye-142
-  - BY 💥Goodbaye-143
-  - DE 💥Goodbaye-144
-  - SE 💥Goodbaye-145
-  - US 💥Goodbaye-146
-  - NL 💥Goodbaye-147
-  - SC 💥Goodbaye-148
-  - RU 💥Goodbaye-149
-  - DE 💥Goodbaye-150
-  - DE 💥Goodbaye-151
-  - BG 💥Goodbaye-152
-  - TR 💥Goodbaye-153
-  - DE 💥Goodbaye-154
-  - LV 💥Goodbaye-155
-  - US 💥Goodbaye-156
-  - NL 💥Goodbaye-157
-  - NL 💥Goodbaye-158
-  - GB 💥Goodbaye-159
-  - GB 💥Goodbaye-160
-  - GB 💥Goodbaye-161
-  - US 💥Goodbaye-162
-  - IE 💥Goodbaye-163
-  - RU 💥Goodbaye-164
-  - IE 💥Goodbaye-165
-  - NL 💥Goodbaye-166
-  - US 💥Goodbaye-167
-  - GB 💥Goodbaye-168
-  - GB 💥Goodbaye-169
-  - GB 💥Goodbaye-170
+  - BY 💥Goodbaye-139
+  - FR 💥Goodbaye-140
+  - DE 💥Goodbaye-141
+  - SE 💥Goodbaye-142
+  - US 💥Goodbaye-143
+  - US 💥Goodbaye-144
+  - SC 💥Goodbaye-145
+  - TR 💥Goodbaye-146
+  - AQ 💥Goodbaye-147
+  - DE 💥Goodbaye-148
+  - DE 💥Goodbaye-149
+  - IR 💥Goodbaye-150
+  - IR 💥Goodbaye-151
+  - IR 💥Goodbaye-152
+  - SE 💥Goodbaye-153
+  - BG 💥Goodbaye-154
+  - TR 💥Goodbaye-155
+  - DE 💥Goodbaye-156
+  - US 💥Goodbaye-157
+  - US 💥Goodbaye-158
+  - IL 💥Goodbaye-159
+  - IR 💥Goodbaye-160
+  - LV 💥Goodbaye-161
+  - NL 💥Goodbaye-162
+  - SE 💥Goodbaye-163
+  - GB 💥Goodbaye-164
+  - GB 💥Goodbaye-165
+  - SE 💥Goodbaye-166
+  - DE 💥Goodbaye-167
+  - US 💥Goodbaye-168
+  - BZ 💥Goodbaye-169
+  - US 💥Goodbaye-170
   - NL 💥Goodbaye-171
-  - NL 💥Goodbaye-172
+  - US 💥Goodbaye-172
   - NL 💥Goodbaye-173
-  - US 💥Goodbaye-174
-  - NL 💥Goodbaye-175
+  - NL 💥Goodbaye-174
+  - US 💥Goodbaye-175
   - US 💥Goodbaye-176
-  - IN 💥Goodbaye-177
-  - CY 💥Goodbaye-178
-  - US 💥Goodbaye-179
-  - RU 💥Goodbaye-180
-  - RU 💥Goodbaye-181
-  - US 💥Goodbaye-182
-  - GB 💥Goodbaye-183
-  - US 💥Goodbaye-184
-  - AT 💥Goodbaye-185
-  - SG 💥Goodbaye-186
-  - US 💥Goodbaye-187
-  - FR 💥Goodbaye-188
-  - SE 💥Goodbaye-189
-  - US 💥Goodbaye-190
-  - US 💥Goodbaye-191
-  - US 💥Goodbaye-192
-  - DE 💥Goodbaye-193
-  - US 💥Goodbaye-194
+  - US 💥Goodbaye-177
+  - JP 💥Goodbaye-178
+  - CY 💥Goodbaye-179
+  - US 💥Goodbaye-180
+  - US 💥Goodbaye-181
+  - GB 💥Goodbaye-182
+  - AT 💥Goodbaye-183
+  - JP 💥Goodbaye-184
+  - SG 💥Goodbaye-185
+  - US 💥Goodbaye-186
+  - PL 💥Goodbaye-187
+  - IR 💥Goodbaye-188
+  - DE 💥Goodbaye-189
+  - FR 💥Goodbaye-190
+  - SG 💥Goodbaye-191
+  - KR 💥Goodbaye-192
+  - AT 💥Goodbaye-193
+  - TR 💥Goodbaye-194
   - US 💥Goodbaye-195
-  - KR 💥Goodbaye-196
-  - CA 💥Goodbaye-197
-  - AT 💥Goodbaye-198
-  - TR 💥Goodbaye-199
-  - HK 💥Goodbaye-200
-  - CA 💥Goodbaye-201
-  - US 💥Goodbaye-202
-  - US 💥Goodbaye-203
-  - US 💥Goodbaye-204
-  - US 💥Goodbaye-205
-  - DE 💥Goodbaye-206
-  - US 💥Goodbaye-207
-  - US 💥Goodbaye-208
-  - US 💥Goodbaye-209
-  - KZ 💥Goodbaye-210
-  - US 💥Goodbaye-211
-  - IR 💥Goodbaye-212
+  - US 💥Goodbaye-196
+  - US 💥Goodbaye-197
+  - CA 💥Goodbaye-198
+  - US 💥Goodbaye-199
+  - US 💥Goodbaye-200
+  - US 💥Goodbaye-201
+  - DE 💥Goodbaye-202
+  - TR 💥Goodbaye-203
 - name: 💥 Best Ping 🚀
   type: url-test
   proxies:
-  - FR 💥Goodbaye-01
-  - FR 💥Goodbaye-02
+  - US 💥Goodbaye-01
+  - IE 💥Goodbaye-02
   - IE 💥Goodbaye-03
-  - DE 💥Goodbaye-04
-  - CA 💥Goodbaye-05
+  - IE 💥Goodbaye-04
+  - NL 💥Goodbaye-05
   - GB 💥Goodbaye-06
   - FR 💥Goodbaye-07
-  - FR 💥Goodbaye-08
-  - IR 💥Goodbaye-09
-  - NL 💥Goodbaye-10
-  - US 💥Goodbaye-11
-  - NL 💥Goodbaye-12
+  - DE 💥Goodbaye-08
+  - NL 💥Goodbaye-09
+  - DE 💥Goodbaye-10
+  - GB 💥Goodbaye-11
+  - GB 💥Goodbaye-12
   - GB 💥Goodbaye-13
   - GB 💥Goodbaye-14
   - GB 💥Goodbaye-15
   - GB 💥Goodbaye-16
   - GB 💥Goodbaye-17
   - GB 💥Goodbaye-18
-  - GB 💥Goodbaye-19
-  - GB 💥Goodbaye-20
-  - GB 💥Goodbaye-21
+  - DE 💥Goodbaye-19
+  - FR 💥Goodbaye-20
+  - CH 💥Goodbaye-21
   - GB 💥Goodbaye-22
   - GB 💥Goodbaye-23
   - GB 💥Goodbaye-24
   - GB 💥Goodbaye-25
-  - GB 💥Goodbaye-26
+  - HK 💥Goodbaye-26
   - FR 💥Goodbaye-27
-  - NL 💥Goodbaye-28
-  - GB 💥Goodbaye-29
-  - GB 💥Goodbaye-30
-  - GB 💥Goodbaye-31
-  - GB 💥Goodbaye-32
-  - GB 💥Goodbaye-33
-  - GB 💥Goodbaye-34
+  - US 💥Goodbaye-28
+  - US 💥Goodbaye-29
+  - FR 💥Goodbaye-30
+  - UA 💥Goodbaye-31
+  - DE 💥Goodbaye-32
+  - US 💥Goodbaye-33
+  - US 💥Goodbaye-34
   - GB 💥Goodbaye-35
   - GB 💥Goodbaye-36
-  - US 💥Goodbaye-37
-  - FR 💥Goodbaye-38
-  - US 💥Goodbaye-39
+  - CH 💥Goodbaye-37
+  - CH 💥Goodbaye-38
+  - CH 💥Goodbaye-39
   - US 💥Goodbaye-40
-  - UA 💥Goodbaye-41
-  - DE 💥Goodbaye-42
-  - US 💥Goodbaye-43
-  - GB 💥Goodbaye-44
-  - IT 💥Goodbaye-45
-  - CH 💥Goodbaye-46
-  - CH 💥Goodbaye-47
-  - GB 💥Goodbaye-48
+  - US 💥Goodbaye-41
+  - SG 💥Goodbaye-42
+  - SG 💥Goodbaye-43
+  - SE 💥Goodbaye-44
+  - US 💥Goodbaye-45
+  - US 💥Goodbaye-46
+  - SG 💥Goodbaye-47
+  - US 💥Goodbaye-48
   - US 💥Goodbaye-49
-  - SE 💥Goodbaye-50
-  - SG 💥Goodbaye-51
-  - US 💥Goodbaye-52
-  - IR 💥Goodbaye-53
-  - DE 💥Goodbaye-54
-  - NL 💥Goodbaye-55
-  - RU 💥Goodbaye-56
-  - IE 💥Goodbaye-57
+  - CH 💥Goodbaye-50
+  - RU 💥Goodbaye-51
+  - FI 💥Goodbaye-52
+  - US 💥Goodbaye-53
+  - FR 💥Goodbaye-54
+  - FR 💥Goodbaye-55
+  - CY 💥Goodbaye-56
+  - US 💥Goodbaye-57
   - US 💥Goodbaye-58
   - DE 💥Goodbaye-59
-  - FI 💥Goodbaye-60
-  - GB 💥Goodbaye-61
-  - US 💥Goodbaye-62
-  - PL 💥Goodbaye-63
-  - DE 💥Goodbaye-64
-  - US 💥Goodbaye-65
-  - CY 💥Goodbaye-66
-  - FI 💥Goodbaye-67
-  - DE 💥Goodbaye-68
-  - DE 💥Goodbaye-69
-  - DE 💥Goodbaye-70
-  - FI 💥Goodbaye-71
-  - NL 💥Goodbaye-72
-  - TR 💥Goodbaye-73
-  - US 💥Goodbaye-74
-  - US 💥Goodbaye-75
-  - DE 💥Goodbaye-76
-  - SG 💥Goodbaye-77
-  - DE 💥Goodbaye-78
-  - US 💥Goodbaye-79
+  - US 💥Goodbaye-60
+  - FR 💥Goodbaye-61
+  - FI 💥Goodbaye-62
+  - NL 💥Goodbaye-63
+  - SG 💥Goodbaye-64
+  - DE 💥Goodbaye-65
+  - NL 💥Goodbaye-66
+  - NL 💥Goodbaye-67
+  - US 💥Goodbaye-68
+  - GB 💥Goodbaye-69
+  - RU 💥Goodbaye-70
+  - IR 💥Goodbaye-71
+  - DE 💥Goodbaye-72
+  - AE 💥Goodbaye-73
+  - CH 💥Goodbaye-74
+  - CH 💥Goodbaye-75
+  - TR 💥Goodbaye-76
+  - US 💥Goodbaye-77
+  - US 💥Goodbaye-78
+  - GR 💥Goodbaye-79
   - NL 💥Goodbaye-80
-  - IR 💥Goodbaye-81
-  - IR 💥Goodbaye-82
-  - IR 💥Goodbaye-83
-  - IR 💥Goodbaye-84
-  - RU 💥Goodbaye-85
-  - DE 💥Goodbaye-86
-  - AE 💥Goodbaye-87
-  - NL 💥Goodbaye-88
-  - TR 💥Goodbaye-89
-  - GR 💥Goodbaye-90
+  - NL 💥Goodbaye-81
+  - FR 💥Goodbaye-82
+  - CH 💥Goodbaye-83
+  - FR 💥Goodbaye-84
+  - DE 💥Goodbaye-85
+  - US 💥Goodbaye-86
+  - US 💥Goodbaye-87
+  - TR 💥Goodbaye-88
+  - NL 💥Goodbaye-89
+  - CZ 💥Goodbaye-90
   - NL 💥Goodbaye-91
-  - NL 💥Goodbaye-92
+  - IR 💥Goodbaye-92
   - FR 💥Goodbaye-93
-  - DE 💥Goodbaye-94
-  - US 💥Goodbaye-95
-  - TR 💥Goodbaye-96
-  - NL 💥Goodbaye-97
-  - FR 💥Goodbaye-98
-  - DE 💥Goodbaye-99
-  - HK 💥Goodbaye-100
-  - US 💥Goodbaye-101
-  - US 💥Goodbaye-102
-  - JP 💥Goodbaye-103
-  - EE 💥Goodbaye-104
-  - DE 💥Goodbaye-105
-  - US 💥Goodbaye-106
+  - NL 💥Goodbaye-94
+  - IL 💥Goodbaye-95
+  - US 💥Goodbaye-96
+  - SE 💥Goodbaye-97
+  - SE 💥Goodbaye-98
+  - JP 💥Goodbaye-99
+  - RU 💥Goodbaye-100
+  - RU 💥Goodbaye-101
+  - DE 💥Goodbaye-102
+  - PL 💥Goodbaye-103
+  - NL 💥Goodbaye-104
+  - SG 💥Goodbaye-105
+  - JP 💥Goodbaye-106
   - NL 💥Goodbaye-107
-  - NL 💥Goodbaye-108
-  - NL 💥Goodbaye-109
-  - DE 💥Goodbaye-110
-  - DE 💥Goodbaye-111
-  - NL 💥Goodbaye-112
-  - RU 💥Goodbaye-113
-  - DE 💥Goodbaye-114
-  - RU 💥Goodbaye-115
-  - DE 💥Goodbaye-116
-  - US 💥Goodbaye-117
-  - CZ 💥Goodbaye-118
-  - DE 💥Goodbaye-119
-  - US 💥Goodbaye-120
-  - US 💥Goodbaye-121
-  - US 💥Goodbaye-122
-  - DE 💥Goodbaye-123
-  - SE 💥Goodbaye-124
-  - AL 💥Goodbaye-125
-  - PL 💥Goodbaye-126
-  - DE 💥Goodbaye-127
-  - DE 💥Goodbaye-128
-  - ES 💥Goodbaye-129
+  - RU 💥Goodbaye-108
+  - DE 💥Goodbaye-109
+  - RU 💥Goodbaye-110
+  - RU 💥Goodbaye-111
+  - US 💥Goodbaye-112
+  - GR 💥Goodbaye-113
+  - GB 💥Goodbaye-114
+  - SE 💥Goodbaye-115
+  - SE 💥Goodbaye-116
+  - RU 💥Goodbaye-117
+  - RU 💥Goodbaye-118
+  - PL 💥Goodbaye-119
+  - GB 💥Goodbaye-120
+  - DE 💥Goodbaye-121
+  - FI 💥Goodbaye-122
+  - ES 💥Goodbaye-123
+  - US 💥Goodbaye-124
+  - DE 💥Goodbaye-125
+  - DE 💥Goodbaye-126
+  - JP 💥Goodbaye-127
+  - US 💥Goodbaye-128
+  - DE 💥Goodbaye-129
   - DE 💥Goodbaye-130
-  - US 💥Goodbaye-131
-  - US 💥Goodbaye-132
-  - US 💥Goodbaye-133
+  - NL 💥Goodbaye-131
+  - TR 💥Goodbaye-132
+  - SE 💥Goodbaye-133
   - DE 💥Goodbaye-134
-  - DE 💥Goodbaye-135
-  - SE 💥Goodbaye-136
-  - NL 💥Goodbaye-137
+  - KZ 💥Goodbaye-135
+  - RU 💥Goodbaye-136
+  - CH 💥Goodbaye-137
   - DE 💥Goodbaye-138
-  - RU 💥Goodbaye-139
-  - NL 💥Goodbaye-140
-  - IR 💥Goodbaye-141
-  - CH 💥Goodbaye-142
-  - BY 💥Goodbaye-143
-  - DE 💥Goodbaye-144
-  - SE 💥Goodbaye-145
-  - US 💥Goodbaye-146
-  - NL 💥Goodbaye-147
-  - SC 💥Goodbaye-148
-  - RU 💥Goodbaye-149
-  - DE 💥Goodbaye-150
-  - DE 💥Goodbaye-151
-  - BG 💥Goodbaye-152
-  - TR 💥Goodbaye-153
-  - DE 💥Goodbaye-154
-  - LV 💥Goodbaye-155
-  - US 💥Goodbaye-156
-  - NL 💥Goodbaye-157
-  - NL 💥Goodbaye-158
-  - GB 💥Goodbaye-159
-  - GB 💥Goodbaye-160
-  - GB 💥Goodbaye-161
-  - US 💥Goodbaye-162
-  - IE 💥Goodbaye-163
-  - RU 💥Goodbaye-164
-  - IE 💥Goodbaye-165
-  - NL 💥Goodbaye-166
-  - US 💥Goodbaye-167
-  - GB 💥Goodbaye-168
-  - GB 💥Goodbaye-169
-  - GB 💥Goodbaye-170
+  - BY 💥Goodbaye-139
+  - FR 💥Goodbaye-140
+  - DE 💥Goodbaye-141
+  - SE 💥Goodbaye-142
+  - US 💥Goodbaye-143
+  - US 💥Goodbaye-144
+  - SC 💥Goodbaye-145
+  - TR 💥Goodbaye-146
+  - AQ 💥Goodbaye-147
+  - DE 💥Goodbaye-148
+  - DE 💥Goodbaye-149
+  - IR 💥Goodbaye-150
+  - IR 💥Goodbaye-151
+  - IR 💥Goodbaye-152
+  - SE 💥Goodbaye-153
+  - BG 💥Goodbaye-154
+  - TR 💥Goodbaye-155
+  - DE 💥Goodbaye-156
+  - US 💥Goodbaye-157
+  - US 💥Goodbaye-158
+  - IL 💥Goodbaye-159
+  - IR 💥Goodbaye-160
+  - LV 💥Goodbaye-161
+  - NL 💥Goodbaye-162
+  - SE 💥Goodbaye-163
+  - GB 💥Goodbaye-164
+  - GB 💥Goodbaye-165
+  - SE 💥Goodbaye-166
+  - DE 💥Goodbaye-167
+  - US 💥Goodbaye-168
+  - BZ 💥Goodbaye-169
+  - US 💥Goodbaye-170
   - NL 💥Goodbaye-171
-  - NL 💥Goodbaye-172
+  - US 💥Goodbaye-172
   - NL 💥Goodbaye-173
-  - US 💥Goodbaye-174
-  - NL 💥Goodbaye-175
+  - NL 💥Goodbaye-174
+  - US 💥Goodbaye-175
   - US 💥Goodbaye-176
-  - IN 💥Goodbaye-177
-  - CY 💥Goodbaye-178
-  - US 💥Goodbaye-179
-  - RU 💥Goodbaye-180
-  - RU 💥Goodbaye-181
-  - US 💥Goodbaye-182
-  - GB 💥Goodbaye-183
-  - US 💥Goodbaye-184
-  - AT 💥Goodbaye-185
-  - SG 💥Goodbaye-186
-  - US 💥Goodbaye-187
-  - FR 💥Goodbaye-188
-  - SE 💥Goodbaye-189
-  - US 💥Goodbaye-190
-  - US 💥Goodbaye-191
-  - US 💥Goodbaye-192
-  - DE 💥Goodbaye-193
-  - US 💥Goodbaye-194
+  - US 💥Goodbaye-177
+  - JP 💥Goodbaye-178
+  - CY 💥Goodbaye-179
+  - US 💥Goodbaye-180
+  - US 💥Goodbaye-181
+  - GB 💥Goodbaye-182
+  - AT 💥Goodbaye-183
+  - JP 💥Goodbaye-184
+  - SG 💥Goodbaye-185
+  - US 💥Goodbaye-186
+  - PL 💥Goodbaye-187
+  - IR 💥Goodbaye-188
+  - DE 💥Goodbaye-189
+  - FR 💥Goodbaye-190
+  - SG 💥Goodbaye-191
+  - KR 💥Goodbaye-192
+  - AT 💥Goodbaye-193
+  - TR 💥Goodbaye-194
   - US 💥Goodbaye-195
-  - KR 💥Goodbaye-196
-  - CA 💥Goodbaye-197
-  - AT 💥Goodbaye-198
-  - TR 💥Goodbaye-199
-  - HK 💥Goodbaye-200
-  - CA 💥Goodbaye-201
-  - US 💥Goodbaye-202
-  - US 💥Goodbaye-203
-  - US 💥Goodbaye-204
-  - US 💥Goodbaye-205
-  - DE 💥Goodbaye-206
-  - US 💥Goodbaye-207
-  - US 💥Goodbaye-208
-  - US 💥Goodbaye-209
-  - KZ 💥Goodbaye-210
-  - US 💥Goodbaye-211
-  - IR 💥Goodbaye-212
+  - US 💥Goodbaye-196
+  - US 💥Goodbaye-197
+  - CA 💥Goodbaye-198
+  - US 💥Goodbaye-199
+  - US 💥Goodbaye-200
+  - US 💥Goodbaye-201
+  - DE 💥Goodbaye-202
+  - TR 💥Goodbaye-203
   url: https://www.gstatic.com/generate_204
   interval: 30
   tolerance: 50
