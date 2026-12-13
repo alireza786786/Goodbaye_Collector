@@ -50,52 +50,40 @@
             "tag": "dns-out"
         },
         {
-            "type": "hysteria2",
-            "tag": "US 💥Goodbaye-01",
-            "server": "66.94.121.46",
-            "server_port": 443,
-            "password": "gf1%3Agfhysteria2024",
-            "tls": {
-                "enabled": true,
-                "server_name": "6",
-                "insecure": true
-            }
-        },
-        {
             "type": "shadowsocks",
-            "tag": "IE 💥Goodbaye-02",
-            "server": "34.241.13.130",
+            "tag": "FR 💥Goodbaye-01",
+            "server": "13.37.225.213",
             "server_port": 443,
             "method": "2022-blake3-chacha20-poly1305",
-            "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+            "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
         },
         {
             "type": "shadowsocks",
-            "tag": "IE 💥Goodbaye-03",
-            "server": "34.245.179.150",
+            "tag": "FR 💥Goodbaye-02",
+            "server": "15.237.142.154",
             "server_port": 443,
             "method": "2022-blake3-chacha20-poly1305",
-            "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+            "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
         },
         {
             "type": "shadowsocks",
-            "tag": "IE 💥Goodbaye-04",
-            "server": "54.194.37.36",
-            "server_port": 443,
-            "method": "2022-blake3-chacha20-poly1305",
-            "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-        },
-        {
-            "type": "shadowsocks",
-            "tag": "NL 💥Goodbaye-05",
-            "server": "193.29.139.234",
+            "tag": "CA 💥Goodbaye-03",
+            "server": "198.100.154.175",
             "server_port": 8080,
             "method": "chacha20-ietf-poly1305",
-            "password": "4a2rfixophdjffa8KVA4Aa"
+            "password": "9dtksxhydjbjkg0w"
         },
         {
             "type": "shadowsocks",
-            "tag": "GB 💥Goodbaye-06",
+            "tag": "DE 💥Goodbaye-04",
+            "server": "51.38.127.93",
+            "server_port": 8080,
+            "method": "chacha20-ietf-poly1305",
+            "password": "2bys77ppnat6w2yg"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "GB 💥Goodbaye-05",
             "server": "57.129.138.142",
             "server_port": 8080,
             "method": "chacha20-ietf-poly1305",
@@ -103,7 +91,7 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "FR 💥Goodbaye-07",
+            "tag": "FR 💥Goodbaye-06",
             "server": "23.162.152.245",
             "server_port": 443,
             "method": "chacha20-ietf-poly1305",
@@ -111,19 +99,27 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "DE 💥Goodbaye-08",
+            "tag": "CY 💥Goodbaye-07",
+            "server": "185.156.109.75",
+            "server_port": 2066,
+            "method": "chacha20-ietf-poly1305",
+            "password": "BmtKblZmd-eauC1m6qHP5A"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "NL 💥Goodbaye-08",
+            "server": "108.181.122.170",
+            "server_port": 443,
+            "method": "chacha20-ietf-poly1305",
+            "password": "CJmTCCx7Ltud"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "DE 💥Goodbaye-09",
             "server": "57.129.113.16",
             "server_port": 8388,
             "method": "chacha20-ietf-poly1305",
             "password": "NcAXc0UZI6yQJE1p8QmOv8"
-        },
-        {
-            "type": "shadowsocks",
-            "tag": "NL 💥Goodbaye-09",
-            "server": "193.29.139.212",
-            "server_port": 8080,
-            "method": "chacha20-ietf-poly1305",
-            "password": "QCXDxuDlTTMD7jtgHUjIoj"
         },
         {
             "type": "shadowsocks",
@@ -135,16 +131,16 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "GB 💥Goodbaye-11",
-            "server": "82.38.31.178",
-            "server_port": 8080,
+            "tag": "TR 💥Goodbaye-11",
+            "server": "tr.subscriptionservice.ir",
+            "server_port": 2089,
             "method": "chacha20-ietf-poly1305",
-            "password": "k1dBOmOB4oqi7Ump37a1bQ"
+            "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
         },
         {
             "type": "shadowsocks",
             "tag": "GB 💥Goodbaye-12",
-            "server": "82.38.31.194",
+            "server": "82.38.31.184",
             "server_port": 8080,
             "method": "chacha20-ietf-poly1305",
             "password": "k1dBOmOB4oqi7Ump37a1bQ"
@@ -152,7 +148,7 @@
         {
             "type": "shadowsocks",
             "tag": "GB 💥Goodbaye-13",
-            "server": "82.38.31.202",
+            "server": "82.38.31.187",
             "server_port": 8080,
             "method": "chacha20-ietf-poly1305",
             "password": "k1dBOmOB4oqi7Ump37a1bQ"
@@ -160,7 +156,7 @@
         {
             "type": "shadowsocks",
             "tag": "GB 💥Goodbaye-14",
-            "server": "82.38.31.207",
+            "server": "82.38.31.191",
             "server_port": 8080,
             "method": "chacha20-ietf-poly1305",
             "password": "k1dBOmOB4oqi7Ump37a1bQ"
@@ -168,7 +164,7 @@
         {
             "type": "shadowsocks",
             "tag": "GB 💥Goodbaye-15",
-            "server": "82.38.31.212",
+            "server": "82.38.31.194",
             "server_port": 8080,
             "method": "chacha20-ietf-poly1305",
             "password": "k1dBOmOB4oqi7Ump37a1bQ"
@@ -176,7 +172,7 @@
         {
             "type": "shadowsocks",
             "tag": "GB 💥Goodbaye-16",
-            "server": "82.38.31.213",
+            "server": "82.38.31.195",
             "server_port": 8080,
             "method": "chacha20-ietf-poly1305",
             "password": "k1dBOmOB4oqi7Ump37a1bQ"
@@ -184,7 +180,7 @@
         {
             "type": "shadowsocks",
             "tag": "GB 💥Goodbaye-17",
-            "server": "82.38.31.214",
+            "server": "82.38.31.201",
             "server_port": 8080,
             "method": "chacha20-ietf-poly1305",
             "password": "k1dBOmOB4oqi7Ump37a1bQ"
@@ -192,22 +188,62 @@
         {
             "type": "shadowsocks",
             "tag": "GB 💥Goodbaye-18",
-            "server": "82.38.31.219",
+            "server": "82.38.31.202",
             "server_port": 8080,
             "method": "chacha20-ietf-poly1305",
             "password": "k1dBOmOB4oqi7Ump37a1bQ"
         },
         {
             "type": "shadowsocks",
-            "tag": "DE 💥Goodbaye-19",
-            "server": "80.253.251.2",
-            "server_port": 1080,
+            "tag": "GB 💥Goodbaye-19",
+            "server": "82.38.31.204",
+            "server_port": 8080,
             "method": "chacha20-ietf-poly1305",
-            "password": "lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_"
+            "password": "k1dBOmOB4oqi7Ump37a1bQ"
         },
         {
             "type": "shadowsocks",
-            "tag": "FR 💥Goodbaye-20",
+            "tag": "GB 💥Goodbaye-20",
+            "server": "82.38.31.205",
+            "server_port": 8080,
+            "method": "chacha20-ietf-poly1305",
+            "password": "k1dBOmOB4oqi7Ump37a1bQ"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "GB 💥Goodbaye-21",
+            "server": "82.38.31.208",
+            "server_port": 8080,
+            "method": "chacha20-ietf-poly1305",
+            "password": "k1dBOmOB4oqi7Ump37a1bQ"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "GB 💥Goodbaye-22",
+            "server": "82.38.31.212",
+            "server_port": 8080,
+            "method": "chacha20-ietf-poly1305",
+            "password": "k1dBOmOB4oqi7Ump37a1bQ"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "GB 💥Goodbaye-23",
+            "server": "82.38.31.213",
+            "server_port": 8080,
+            "method": "chacha20-ietf-poly1305",
+            "password": "k1dBOmOB4oqi7Ump37a1bQ"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "GB 💥Goodbaye-24",
+            "server": "82.38.31.214",
+            "server_port": 8080,
+            "method": "chacha20-ietf-poly1305",
+            "password": "k1dBOmOB4oqi7Ump37a1bQ"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "FR 💥Goodbaye-25",
             "server": "51.77.144.182",
             "server_port": 8080,
             "method": "chacha20-ietf-poly1305",
@@ -215,15 +251,23 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "CH 💥Goodbaye-21",
-            "server": "208.69.78.133",
+            "tag": "GB 💥Goodbaye-26",
+            "server": "66.163.117.245",
             "server_port": 443,
             "method": "chacha20-ietf-poly1305",
-            "password": "ncIkubmoDGslAA"
+            "password": "n87cM0Lv7Y3T"
         },
         {
             "type": "shadowsocks",
-            "tag": "GB 💥Goodbaye-22",
+            "tag": "NL 💥Goodbaye-27",
+            "server": "193.29.139.235",
+            "server_port": 443,
+            "method": "chacha20-ietf-poly1305",
+            "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "GB 💥Goodbaye-28",
             "server": "82.38.31.157",
             "server_port": 8080,
             "method": "chacha20-ietf-poly1305",
@@ -231,15 +275,15 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "GB 💥Goodbaye-23",
-            "server": "82.38.31.162",
+            "tag": "GB 💥Goodbaye-29",
+            "server": "82.38.31.165",
             "server_port": 443,
             "method": "chacha20-ietf-poly1305",
             "password": "oZIoA69Q8yhcQV8ka3Pa3A"
         },
         {
             "type": "shadowsocks",
-            "tag": "GB 💥Goodbaye-24",
+            "tag": "GB 💥Goodbaye-30",
             "server": "82.38.31.35",
             "server_port": 8080,
             "method": "chacha20-ietf-poly1305",
@@ -247,7 +291,39 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "GB 💥Goodbaye-25",
+            "tag": "GB 💥Goodbaye-31",
+            "server": "82.38.31.46",
+            "server_port": 8080,
+            "method": "chacha20-ietf-poly1305",
+            "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "GB 💥Goodbaye-32",
+            "server": "82.38.31.61",
+            "server_port": 8080,
+            "method": "chacha20-ietf-poly1305",
+            "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "GB 💥Goodbaye-33",
+            "server": "82.38.31.66",
+            "server_port": 8080,
+            "method": "chacha20-ietf-poly1305",
+            "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "ZA 💥Goodbaye-34",
+            "server": "40.123.248.115",
+            "server_port": 443,
+            "method": "chacha20-ietf-poly1305",
+            "password": "qcRuFErgdTSItBYN"
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "GB 💥Goodbaye-35",
             "server": "141.98.101.178",
             "server_port": 443,
             "method": "aes-128-gcm",
@@ -255,31 +331,39 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "HK 💥Goodbaye-26",
-            "server": "47.242.116.137",
-            "server_port": 10612,
-            "method": "aes-256-gcm",
-            "password": "DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8="
+            "tag": "GB 💥Goodbaye-36",
+            "server": "141.98.101.182",
+            "server_port": 443,
+            "method": "aes-128-gcm",
+            "password": "shadowsocks"
         },
         {
             "type": "shadowsocks",
-            "tag": "FR 💥Goodbaye-27",
-            "server": "23.162.152.22",
+            "tag": "IR 💥Goodbaye-37",
+            "server": "272727-uwbsbshsusu-2880000000.kafsh-topakin.ir",
+            "server_port": 48768,
+            "method": "aes-128-gcm",
+            "password": "yjKmIwJt3VlTKkMZ1h3uCRPqw20rfiva1xFYBzJdhN8="
+        },
+        {
+            "type": "shadowsocks",
+            "tag": "SG 💥Goodbaye-38",
+            "server": "149.88.107.74",
             "server_port": 19999,
             "method": "aes-256-gcm",
             "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
         },
         {
             "type": "shadowsocks",
-            "tag": "US 💥Goodbaye-28",
-            "server": "38.22.17.139",
+            "tag": "US 💥Goodbaye-39",
+            "server": "149.40.57.134",
             "server_port": 19999,
             "method": "aes-256-gcm",
             "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
         },
         {
             "type": "shadowsocks",
-            "tag": "US 💥Goodbaye-29",
+            "tag": "US 💥Goodbaye-40",
             "server": "149.40.57.135",
             "server_port": 19999,
             "method": "aes-256-gcm",
@@ -287,15 +371,7 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "FR 💥Goodbaye-30",
-            "server": "167.17.64.22",
-            "server_port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-        },
-        {
-            "type": "shadowsocks",
-            "tag": "UA 💥Goodbaye-31",
+            "tag": "UA 💥Goodbaye-41",
             "server": "185.164.175.81",
             "server_port": 19999,
             "method": "aes-256-gcm",
@@ -303,7 +379,7 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "DE 💥Goodbaye-32",
+            "tag": "DE 💥Goodbaye-42",
             "server": "185.176.204.18",
             "server_port": 19999,
             "method": "aes-256-gcm",
@@ -311,7 +387,7 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "US 💥Goodbaye-33",
+            "tag": "US 💥Goodbaye-43",
             "server": "185.215.132.18",
             "server_port": 19999,
             "method": "aes-256-gcm",
@@ -319,23 +395,7 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "US 💥Goodbaye-34",
-            "server": "193.151.160.9",
-            "server_port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-        },
-        {
-            "type": "shadowsocks",
-            "tag": "GB 💥Goodbaye-35",
-            "server": "198.244.201.129",
-            "server_port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-        },
-        {
-            "type": "shadowsocks",
-            "tag": "GB 💥Goodbaye-36",
+            "tag": "GB 💥Goodbaye-44",
             "server": "198.244.202.215",
             "server_port": 19999,
             "method": "aes-256-gcm",
@@ -343,15 +403,7 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "CH 💥Goodbaye-37",
-            "server": "23.166.88.127",
-            "server_port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-        },
-        {
-            "type": "shadowsocks",
-            "tag": "CH 💥Goodbaye-38",
+            "tag": "CH 💥Goodbaye-45",
             "server": "23.166.88.189",
             "server_port": 19999,
             "method": "aes-256-gcm",
@@ -359,48 +411,23 @@
         },
         {
             "type": "shadowsocks",
-            "tag": "CH 💥Goodbaye-39",
-            "server": "79.127.184.75",
+            "tag": "CH 💥Goodbaye-46",
+            "server": "leviko-ch3479.shopingggg.ir",
             "server_port": 19999,
             "method": "aes-256-gcm",
             "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
         },
         {
-            "type": "trojan",
-            "tag": "US 💥Goodbaye-40",
-            "server": "169.197.140.214",
-            "server_port": 443,
-            "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
-            "tls": {
-                "enabled": true,
-                "server_name": "courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com"
-            }
+            "type": "shadowsocks",
+            "tag": "IT 💥Goodbaye-47",
+            "server": "57.131.27.21",
+            "server_port": 8388,
+            "method": "aes-256-gcm",
+            "password": "itzvpn@321"
         },
         {
             "type": "trojan",
-            "tag": "US 💥Goodbaye-41",
-            "server": "169.197.140.245",
-            "server_port": 443,
-            "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.discoverfreshgraduatejobsstartyourprofessionaljourney.com"
-            }
-        },
-        {
-            "type": "trojan",
-            "tag": "SG 💥Goodbaye-42",
-            "server": "f01.fzvip1.com",
-            "server_port": 27150,
-            "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.biliimg.com"
-            }
-        },
-        {
-            "type": "trojan",
-            "tag": "SG 💥Goodbaye-43",
+            "tag": "SG 💥Goodbaye-48",
             "server": "f01.fzvip1.com",
             "server_port": 27240,
             "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
@@ -411,29 +438,18 @@
         },
         {
             "type": "trojan",
-            "tag": "SE 💥Goodbaye-44",
-            "server": "xuipanel.ahbpanel.ir",
-            "server_port": 21001,
-            "password": "DYoBmr7B2oYVnRqqGgj059BP%2BqvqHSzAEUVYrSzkAjY%3D",
+            "tag": "FR 💥Goodbaye-49",
+            "server": "panel.jeprost.ir",
+            "server_port": 2097,
+            "password": "39414ab36abb48c9b8e09a90ba7f1317",
             "tls": {
                 "enabled": true,
-                "server_name": "aws-us-east-1.amazon.com"
+                "server_name": "dl.google.com"
             }
         },
         {
             "type": "trojan",
-            "tag": "US 💥Goodbaye-45",
-            "server": "90.98.22.143",
-            "server_port": 443,
-            "password": "PZ21Lf0lOv43ISp3wWtpOg",
-            "tls": {
-                "enabled": true,
-                "server_name": "office.net"
-            }
-        },
-        {
-            "type": "trojan",
-            "tag": "US 💥Goodbaye-46",
+            "tag": "US 💥Goodbaye-50",
             "server": "90.98.22.173",
             "server_port": 443,
             "password": "PZ21Lf0lOv43ISp3wWtpOg",
@@ -444,18 +460,18 @@
         },
         {
             "type": "trojan",
-            "tag": "SG 💥Goodbaye-47",
-            "server": "45.135.228.80",
+            "tag": "JP 💥Goodbaye-51",
+            "server": "logical-kodiak.otter826.click",
             "server_port": 443,
             "password": "UX82473651",
             "tls": {
                 "enabled": true,
-                "server_name": "faithful-lemming.otter826.click"
+                "server_name": null
             }
         },
         {
             "type": "trojan",
-            "tag": "US 💥Goodbaye-48",
+            "tag": "US 💥Goodbaye-52",
             "server": "ipfast.kingmna.com",
             "server_port": 443,
             "password": "b4TkTkxFpVHgQa6QCfAkAg",
@@ -466,7 +482,7 @@
         },
         {
             "type": "trojan",
-            "tag": "US 💥Goodbaye-49",
+            "tag": "US 💥Goodbaye-53",
             "server": "sclass-c2.catcat321.com",
             "server_port": 20003,
             "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
@@ -476,8 +492,19 @@
             }
         },
         {
+            "type": "trojan",
+            "tag": "IR 💥Goodbaye-54",
+            "server": "272727-uwbsbshsusu-2880000000.kafsh-topakin.ir",
+            "server_port": 24538,
+            "password": "fYe9dNcbWi",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.techradar.com"
+            }
+        },
+        {
             "type": "vless",
-            "tag": "CH 💥Goodbaye-50",
+            "tag": "CH 💥Goodbaye-55",
             "server": "nl03.oasisv.su",
             "server_port": 8445,
             "uuid": "009fcd4d-05c7-4f3b-8ad3-9dd27cc80cdd",
@@ -494,7 +521,7 @@
         },
         {
             "type": "vless",
-            "tag": "RU 💥Goodbaye-51",
+            "tag": "RU 💥Goodbaye-56",
             "server": "45.132.179.81",
             "server_port": 443,
             "uuid": "04bceda2-98aa-4de4-bdf5-868773e552bb",
@@ -511,7 +538,7 @@
         },
         {
             "type": "vless",
-            "tag": "FI 💥Goodbaye-52",
+            "tag": "FI 💥Goodbaye-57",
             "server": "109.122.195.183",
             "server_port": 25565,
             "uuid": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939",
@@ -528,7 +555,27 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-53",
+            "tag": "IR 💥Goodbaye-58",
+            "server": "e6r2tebrkb.shopspeedy.ir",
+            "server_port": 230,
+            "uuid": "07c3028a-70b8-4d3c-8a37-d02d95fa5c2d",
+            "flow": null,
+            "tls": {
+                "enabled": true,
+                "server_name": "ggde.pasarguardspeed.ir",
+                "reality": null
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/",
+                "headers": {
+                    "Host": "ggde.pasarguardspeed.ir"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "US 💥Goodbaye-59",
             "server": "196.240.4.23",
             "server_port": 443,
             "uuid": "0a6d793d-c0a7-4085-ab1e-7a8273c6516e",
@@ -541,41 +588,40 @@
         },
         {
             "type": "vless",
-            "tag": "FR 💥Goodbaye-54",
-            "server": "82.24.142.18",
-            "server_port": 8443,
-            "uuid": "0debbafb-d40b-43ec-81e8-1d2566d714c1",
+            "tag": "AE 💥Goodbaye-60",
+            "server": "foriran.captain-na.com",
+            "server_port": 49448,
+            "uuid": "0aee6f21-b9cc-47e4-a447-c83d0976d57c",
             "flow": null,
             "tls": {
                 "enabled": true,
-                "server_name": "fr3.umarketvpn.pro",
+                "server_name": "www.cloudflare.com",
                 "reality": {
                     "enabled": true,
-                    "public_key": "8zhZgrZdtl38Gm0qXB8-8dQ8J3cpHNG1zzw1Yp0sfns",
-                    "short_id": "8b7248c446f496c5"
+                    "public_key": "NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY",
+                    "short_id": "896ca4"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "FR 💥Goodbaye-55",
-            "server": "213.199.57.127",
+            "tag": "TR 💥Goodbaye-61",
+            "server": "game.celvixo.ir",
             "server_port": 2087,
-            "uuid": "0f82d566-1273-43c5-a73c-229997b3b4b0",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "blog.api.www.cloudflare.com",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "Y8U3PhV0K8jT4PBHq-rhCA4eUtOXa1CNB9waCvZbZSc",
-                    "short_id": "42"
+            "uuid": "0bb6a793-df1d-4806-7e3c-2905b95987f5",
+            "flow": null,
+            "tls": null,
+            "transport": {
+                "type": "ws",
+                "path": "/",
+                "headers": {
+                    "Host": "cp.xelzano.ir"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "CY 💥Goodbaye-56",
+            "tag": "CY 💥Goodbaye-62",
             "server": "static.lotussec.com",
             "server_port": 443,
             "uuid": "14b48651-3738-4926-bc09-4c04e87ff80b",
@@ -588,23 +634,7 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-57",
-            "server": "3h-unitedstates1.09vpn.com",
-            "server_port": 80,
-            "uuid": "18cf8db1-9f86-43f7-baa0-382efb7f2dfa",
-            "flow": null,
-            "tls": null,
-            "transport": {
-                "type": "ws",
-                "path": "/vless/",
-                "headers": {
-                    "Host": "3h-unitedstates1.09vpn.com"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "US 💥Goodbaye-58",
+            "tag": "US 💥Goodbaye-63",
             "server": "195.211.98.43",
             "server_port": 443,
             "uuid": "1b4b11d5-4c2d-4533-9a55-636757cdee94",
@@ -621,7 +651,7 @@
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-59",
+            "tag": "DE 💥Goodbaye-64",
             "server": "5.222.1.72",
             "server_port": 443,
             "uuid": "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b",
@@ -638,43 +668,24 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-60",
-            "server": "172.64.67.206",
-            "server_port": 2083,
-            "uuid": "1cb47241-7a0b-4c21-85b6-b4833772487c",
-            "flow": null,
+            "tag": "US 💥Goodbaye-65",
+            "server": "usa3.mobileemdad.top",
+            "server_port": 443,
+            "uuid": "1f7e2bb8-74f4-4b20-914a-38ebfd66d4f5",
+            "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "io2.nnnr.me",
-                "reality": null
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/trade/bt/student/proxyip=proxyip.sg.cmliussss.net?ed=2560fp=chrome",
-                "headers": {
-                    "Host": "io2.nnnr.me"
+                "server_name": "nobitex.ir",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ",
+                    "short_id": "9ed2fa"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "FR 💥Goodbaye-61",
-            "server": "51.68.34.78",
-            "server_port": 20275,
-            "uuid": "1f6c7131-2910-4e5e-9703-e489c4da0031",
-            "flow": null,
-            "tls": null,
-            "transport": {
-                "type": "ws",
-                "path": "/vless-5",
-                "headers": {
-                    "Host": "51.68.34.78"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "FI 💥Goodbaye-62",
+            "tag": "FI 💥Goodbaye-66",
             "server": "77.83.247.149",
             "server_port": 443,
             "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -691,7 +702,7 @@
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-63",
+            "tag": "NL 💥Goodbaye-67",
             "server": "178.254.168.56",
             "server_port": 443,
             "uuid": "23330bd9-62f9-0001-b0a2-41c7951bb51b",
@@ -708,24 +719,24 @@
         },
         {
             "type": "vless",
-            "tag": "SG 💥Goodbaye-64",
-            "server": "66.90.116.78",
-            "server_port": 443,
-            "uuid": "29fa207c-e157-4aac-b0fb-1eda28031788",
-            "flow": "xtls-rprx-vision",
+            "tag": "IR 💥Goodbaye-68",
+            "server": "beta.altheora.ir",
+            "server_port": 42188,
+            "uuid": "255dbc5b-339c-4b8c-aa59-ffb65af344bd",
+            "flow": null,
             "tls": {
                 "enabled": true,
-                "server_name": "www.apple.com",
+                "server_name": "aparat.com",
                 "reality": {
                     "enabled": true,
-                    "public_key": "2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I",
-                    "short_id": "e148f71a25c7f167"
+                    "public_key": "wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI",
+                    "short_id": "c28e2cf08428af00"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-65",
+            "tag": "DE 💥Goodbaye-69",
             "server": "130.78.23.12",
             "server_port": 443,
             "uuid": "2b884bbc-5674-4360-a782-62189b5ec314",
@@ -742,7 +753,7 @@
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-66",
+            "tag": "NL 💥Goodbaye-70",
             "server": "72.57.78.170",
             "server_port": 443,
             "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
@@ -759,7 +770,7 @@
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-67",
+            "tag": "NL 💥Goodbaye-71",
             "server": "31.77.131.6",
             "server_port": 443,
             "uuid": "31bb50c4-06cf-43f0-a599-71cc3e76dc10",
@@ -779,58 +790,58 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-68",
-            "server": "148.135.86.162",
-            "server_port": 10000,
-            "uuid": "327b1113-049e-4256-8d72-8815643dbb65",
-            "flow": "xtls-rprx-vision",
+            "tag": "RU 💥Goodbaye-72",
+            "server": "78.159.246.83",
+            "server_port": 445,
+            "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
+            "flow": null,
             "tls": {
                 "enabled": true,
-                "server_name": "addons.mozilla.org",
+                "server_name": "passport.yandex.ru",
                 "reality": {
                     "enabled": true,
-                    "public_key": "DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU",
-                    "short_id": "a1b2c3d4"
+                    "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
+                    "short_id": null
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "GB 💥Goodbaye-69",
-            "server": "185.115.163.252",
+            "tag": "CH 💥Goodbaye-73",
+            "server": "45.90.59.15",
             "server_port": 443,
-            "uuid": "32c2f01f-72ee-4a76-a341-1d7f35216ba8",
+            "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "wavecove.net",
+                "server_name": "www.cloudflare.com",
                 "reality": {
                     "enabled": true,
-                    "public_key": "Ords51JNoMCICcXCPQZB1jFomc6F_NJOGaWlzwOQdSQ",
-                    "short_id": "e01dac1e58b01023"
+                    "public_key": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
+                    "short_id": "19253fae84102271"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "RU 💥Goodbaye-70",
-            "server": "81.163.21.33",
-            "server_port": 9443,
-            "uuid": "34c54270-9f99-4b87-9a84-6967430ea396",
+            "tag": "DE 💥Goodbaye-74",
+            "server": "se.shahankhan.ir",
+            "server_port": 443,
+            "uuid": "3a01987c-3c82-410f-aee8-73a839456dfe",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "wf9.sondore.com",
+                "server_name": "www.cloudflare.com",
                 "reality": {
                     "enabled": true,
-                    "public_key": "6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY",
-                    "short_id": "911debda80e7b51b"
+                    "public_key": "WIglzuPsw6FmC--NB7eQ-KcSvYEFSF-y_iMn7WxYMWQ",
+                    "short_id": "48f26c013f"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "IR 💥Goodbaye-71",
+            "tag": "IR 💥Goodbaye-75",
             "server": "sos.zompen.ir",
             "server_port": 2087,
             "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
@@ -843,7 +854,24 @@
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-72",
+            "tag": "DE 💥Goodbaye-76",
+            "server": "146.103.43.15",
+            "server_port": 9543,
+            "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "storage.yandexcloud.net",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+                    "short_id": "123abcdf"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "DE 💥Goodbaye-77",
             "server": "31.58.182.10",
             "server_port": 443,
             "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
@@ -860,7 +888,7 @@
         },
         {
             "type": "vless",
-            "tag": "AE 💥Goodbaye-73",
+            "tag": "AE 💥Goodbaye-78",
             "server": "31.59.169.173",
             "server_port": 443,
             "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
@@ -877,20 +905,23 @@
         },
         {
             "type": "vless",
-            "tag": "CH 💥Goodbaye-74",
-            "server": "143.246.202.102",
-            "server_port": 8010,
-            "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+            "tag": "NL 💥Goodbaye-79",
+            "server": "163.172.214.188",
+            "server_port": 80,
+            "uuid": "40cc9b52-25b8-4cd5-8b45-715ae26e6baf",
             "flow": null,
-            "tls": {
-                "enabled": true,
-                "server_name": "ch2.skskks.top",
-                "reality": null
+            "tls": null,
+            "transport": {
+                "type": "ws",
+                "path": "/vless/",
+                "headers": {
+                    "Host": "sc-thenetherlands1.09vpn.com"
+                }
             }
         },
         {
             "type": "vless",
-            "tag": "CH 💥Goodbaye-75",
+            "tag": "CH 💥Goodbaye-80",
             "server": "185.103.164.69",
             "server_port": 8443,
             "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
@@ -907,7 +938,40 @@
         },
         {
             "type": "vless",
-            "tag": "TR 💥Goodbaye-76",
+            "tag": "FI 💥Goodbaye-81",
+            "server": "31.76.30.224",
+            "server_port": 8010,
+            "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+            "flow": null,
+            "tls": {
+                "enabled": true,
+                "server_name": "fi1.detectivegame.world",
+                "reality": null
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "NL 💥Goodbaye-82",
+            "server": "167.17.70.66",
+            "server_port": 443,
+            "uuid": "43BCAE0A-10A6-4003-8615-BD510F4215BA",
+            "flow": null,
+            "tls": {
+                "enabled": true,
+                "server_name": "fr-free.fastestrelay.com",
+                "reality": null
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/700gvl-us-free",
+                "headers": {
+                    "Host": "fr-free.fastestrelay.com"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "TR 💥Goodbaye-83",
             "server": "188.132.174.106",
             "server_port": 443,
             "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -924,25 +988,50 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-77",
-            "server": "netplan.gostarmizban.com",
-            "server_port": 25565,
-            "uuid": "46a7df98-214e-4a62-b40c-f74f043777f3",
+            "tag": "IL 💥Goodbaye-84",
+            "server": "6eceedt.tr2.safetunn.shop",
+            "server_port": 443,
+            "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "6eceedt.tr2.safetunn.shop",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
+                    "short_id": "35743ad235e9b7aa"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "RU 💥Goodbaye-85",
+            "server": "92.243.66.100",
+            "server_port": 443,
+            "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "9a7c6ct.msk5.hopnode.icu",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
+                    "short_id": "2c88f347d4db6b6c"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "DE 💥Goodbaye-86",
+            "server": "185.179.153.122",
+            "server_port": 34862,
+            "uuid": "46c61efc-2f9e-44da-a1e8-695b47e36773",
             "flow": null,
             "tls": null
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-78",
-            "server": "wizard.arvanpc.shop",
-            "server_port": 25565,
-            "uuid": "46a7df98-214e-4a62-b40c-f74f043777f3",
-            "flow": null,
-            "tls": null
-        },
-        {
-            "type": "vless",
-            "tag": "GR 💥Goodbaye-79",
+            "tag": "GR 💥Goodbaye-87",
             "server": "94.241.172.107",
             "server_port": 443,
             "uuid": "4777d90d-265b-4927-a0d1-63f36ed1421c",
@@ -955,7 +1044,7 @@
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-80",
+            "tag": "NL 💥Goodbaye-88",
             "server": "144.31.207.112",
             "server_port": 443,
             "uuid": "489ba1e0-086a-4b3c-8e00-e4c84587205d",
@@ -972,7 +1061,7 @@
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-81",
+            "tag": "NL 💥Goodbaye-89",
             "server": "51.158.206.26",
             "server_port": 23576,
             "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
@@ -989,7 +1078,41 @@
         },
         {
             "type": "vless",
-            "tag": "FR 💥Goodbaye-82",
+            "tag": "NL 💥Goodbaye-90",
+            "server": "51.158.206.34",
+            "server_port": 23576,
+            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "fuck.rkn",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+                    "short_id": "01"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "FR 💥Goodbaye-91",
+            "server": "62.210.91.10",
+            "server_port": 23576,
+            "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "fuck.rkn",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+                    "short_id": "01"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "FR 💥Goodbaye-92",
             "server": "62.210.91.2",
             "server_port": 23576,
             "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
@@ -1006,7 +1129,7 @@
         },
         {
             "type": "vless",
-            "tag": "CH 💥Goodbaye-83",
+            "tag": "CH 💥Goodbaye-93",
             "server": "132.243.174.128",
             "server_port": 443,
             "uuid": "4917cc12-f947-4f2b-b250-a76893c056be",
@@ -1023,16 +1146,27 @@
         },
         {
             "type": "vless",
-            "tag": "FR 💥Goodbaye-84",
-            "server": "195.216.168.74",
-            "server_port": 8080,
-            "uuid": "49c8cbe7-52d0-4f82-b013-9fe5d0ffe504",
+            "tag": "US 💥Goodbaye-94",
+            "server": "ip13.shabkhosh.sbs",
+            "server_port": 443,
+            "uuid": "49e72868-abfd-4557-b474-6777853a9c8d",
             "flow": null,
-            "tls": null
+            "tls": {
+                "enabled": true,
+                "server_name": "wallwebb33p08.wallwebvycxcl.workers.dev",
+                "reality": null
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/",
+                "headers": {
+                    "Host": "wallwebb33p08.wallwebvycxcl.workers.dev"
+                }
+            }
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-85",
+            "tag": "DE 💥Goodbaye-95",
             "server": "de1.0a0.uk",
             "server_port": 443,
             "uuid": "4b1f802a-1004-4ab1-8f8a-a44c0cb70f87",
@@ -1049,24 +1183,24 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-86",
-            "server": "177.202.79.39",
+            "tag": "US 💥Goodbaye-96",
+            "server": "177.202.74.227",
             "server_port": 443,
             "uuid": "4bb44798-b7a3-4f82-92ad-8ac811dc7f7e",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "hshdb.pashalloh.org",
+                "server_name": "qwert.pashalloh.org",
                 "reality": {
                     "enabled": true,
-                    "public_key": "TuehOJjWdODQ0h3rFi7h1MHENl2SeiswlauIQIkNIgg",
+                    "public_key": "sQf2ZDIfDlHdWgcmnw6Xbc5jolvhfM1eTsrgpWXaG10",
                     "short_id": "da4d87fa"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-87",
+            "tag": "US 💥Goodbaye-97",
             "server": "hozix.ge.takrah.xyz",
             "server_port": 22,
             "uuid": "4bc774b9-d313-4db1-badf-8c11fca077ac",
@@ -1075,7 +1209,7 @@
         },
         {
             "type": "vless",
-            "tag": "TR 💥Goodbaye-88",
+            "tag": "TR 💥Goodbaye-98",
             "server": "144.31.130.96",
             "server_port": 443,
             "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -1092,7 +1226,7 @@
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-89",
+            "tag": "NL 💥Goodbaye-99",
             "server": "216.57.105.110",
             "server_port": 443,
             "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -1109,16 +1243,27 @@
         },
         {
             "type": "vless",
-            "tag": "CZ 💥Goodbaye-90",
-            "server": "46.8.103.211",
-            "server_port": 21297,
-            "uuid": "52dd1ff8-85c8-4a0c-ab5c-9801236a0006",
+            "tag": "US 💥Goodbaye-100",
+            "server": "8.6.112.0",
+            "server_port": 443,
+            "uuid": "4f5deb9f-3354-45ec-8f55-b2c6b4cb149a",
             "flow": null,
-            "tls": null
+            "tls": {
+                "enabled": true,
+                "server_name": "worker3.tixid15058.workers.dev",
+                "reality": null
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/",
+                "headers": {
+                    "Host": "worker3.tixid15058.workers.dev"
+                }
+            }
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-91",
+            "tag": "NL 💥Goodbaye-101",
             "server": "165.231.104.218",
             "server_port": 8443,
             "uuid": "5524a128-0265-49bb-9e9f-98d2b226b7bb",
@@ -1131,67 +1276,79 @@
         },
         {
             "type": "vless",
-            "tag": "IR 💥Goodbaye-92",
-            "server": "86.54.42.183",
-            "server_port": 49345,
-            "uuid": "553479fc-6eef-463c-af8d-fb988324c4b7",
+            "tag": "US 💥Goodbaye-102",
+            "server": "172.67.118.45",
+            "server_port": 2052,
+            "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
+            "flow": null,
+            "tls": null,
+            "transport": {
+                "type": "ws",
+                "path": "/rain1226",
+                "headers": {
+                    "Host": "eu02.123450908.xyz"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "HK 💥Goodbaye-103",
+            "server": "136.148.86.170",
+            "server_port": 443,
+            "uuid": "5cbc49cc-b18a-414c-8491-5aed339a0223",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "nl2b.manulconnect.org",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "nwx6T8kh95ooU72LBbBE70wu5u99ZJ7_aA4tLPkrOFw",
+                    "short_id": "4d22dda1f98fd072"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "US 💥Goodbaye-104",
+            "server": "hostelers-vocatives.freevideochats.org",
+            "server_port": 443,
+            "uuid": "5ea00b3d-3281-4278-8119-42ac19c37756",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "cdn2.worldoftanks.com",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4",
+                    "short_id": null
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "US 💥Goodbaye-105",
+            "server": "raaz.vsida.ir",
+            "server_port": 22,
+            "uuid": "609d0ec2-8a51-00ff-aef3-c6a7ed7be273",
             "flow": null,
             "tls": null
         },
         {
             "type": "vless",
-            "tag": "FR 💥Goodbaye-93",
-            "server": "frq2.sublinkplas.ir",
-            "server_port": 64361,
-            "uuid": "5e4b186f-e3fb-479c-bd44-e49ff27b6297",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "play.google.com",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
-                    "short_id": "8101b9ba16eb77c7"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "NL 💥Goodbaye-94",
-            "server": "nlq1.sublinkplas.ir",
-            "server_port": 12190,
-            "uuid": "5e4b186f-e3fb-479c-bd44-e49ff27b6297",
-            "flow": null,
-            "tls": {
-                "enabled": true,
-                "server_name": "delivery.mp.microsoft.com",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
-                    "short_id": "8101b9ba16eb77c7"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "IL 💥Goodbaye-95",
-            "server": "79.182.72.1",
+            "tag": "DE 💥Goodbaye-106",
+            "server": "static.16.190.233.167.clients.your-server.de",
             "server_port": 443,
-            "uuid": "63752397-93b6-4508-960e-d02af372e220",
+            "uuid": "609d0ec2-8a51-43b4-aef3-c6a7ed7be273",
             "flow": null,
             "tls": {
                 "enabled": true,
-                "server_name": "4d4f0et.ee5.safetunn.shop",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI",
-                    "short_id": "e8295d03424ff37a"
-                }
+                "server_name": "static.16.190.233.167.clients.your-server.de",
+                "reality": null
             }
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-96",
+            "tag": "US 💥Goodbaye-107",
             "server": "185.121.179.122",
             "server_port": 443,
             "uuid": "63c5f8b3-3d3d-46a9-ae1f-58635cdaf891",
@@ -1208,7 +1365,7 @@
         },
         {
             "type": "vless",
-            "tag": "SE 💥Goodbaye-97",
+            "tag": "SE 💥Goodbaye-108",
             "server": "62.93.166.155",
             "server_port": 52014,
             "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -1225,7 +1382,7 @@
         },
         {
             "type": "vless",
-            "tag": "SE 💥Goodbaye-98",
+            "tag": "SE 💥Goodbaye-109",
             "server": "62.93.166.168",
             "server_port": 52014,
             "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -1242,7 +1399,23 @@
         },
         {
             "type": "vless",
-            "tag": "JP 💥Goodbaye-99",
+            "tag": "IN 💥Goodbaye-110",
+            "server": "13.140.56.100",
+            "server_port": 14430,
+            "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
+            "flow": null,
+            "tls": null,
+            "transport": {
+                "type": "ws",
+                "path": "/vless",
+                "headers": {
+                    "Host": "13.140.56.100"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "JP 💥Goodbaye-111",
             "server": "116.206.93.33",
             "server_port": 443,
             "uuid": "6860a77e-bade-46f9-a014-07a9d5403e1f",
@@ -1259,42 +1432,33 @@
         },
         {
             "type": "vless",
-            "tag": "RU 💥Goodbaye-100",
-            "server": "rsvnor.jz0ntuaiib.h1cloud.lol",
+            "tag": "IN 💥Goodbaye-112",
+            "server": "in.smrtai.top",
             "server_port": 443,
-            "uuid": "687393f3-e3fb-4f25-a4d8-325697bf3d5f",
+            "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
             "flow": null,
             "tls": {
                 "enabled": true,
-                "server_name": "rsvnor.jz0ntuaiib.h1cloud.lol",
-                "reality": null
+                "server_name": "www.cloudflare.com",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
+                    "short_id": "6bdc8320"
+                }
             }
         },
         {
             "type": "vless",
-            "tag": "RU 💥Goodbaye-101",
-            "server": "nd2.efv.me",
-            "server_port": 443,
-            "uuid": "6b6611f8-dab3-4c06-957e-3a40527ae3e3",
-            "flow": null,
-            "tls": {
-                "enabled": true,
-                "server_name": "nd2.efv.me",
-                "reality": null
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "DE 💥Goodbaye-102",
-            "server": "swe4.mlbaz.ir",
-            "server_port": 8880,
-            "uuid": "719b9ff5-1b25-47a1-8ff1-8d8109246c7c",
+            "tag": "HK 💥Goodbaye-113",
+            "server": "154.36.144.92",
+            "server_port": 29935,
+            "uuid": "6f68a935-9741-4c8a-a776-7552b5c44382",
             "flow": null,
             "tls": null
         },
         {
             "type": "vless",
-            "tag": "PL 💥Goodbaye-103",
+            "tag": "PL 💥Goodbaye-114",
             "server": "144.31.171.20",
             "server_port": 443,
             "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
@@ -1307,75 +1471,92 @@
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-104",
+            "tag": "US 💥Goodbaye-115",
+            "server": "hostelers-vocatives.freevideochats.org",
+            "server_port": 443,
+            "uuid": "77081ba2-ddd4-44af-98f6-69ea4c73a544",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.worldoftanks.asia",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4",
+                    "short_id": null
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "NL 💥Goodbaye-116",
             "server": "103.112.70.144",
-            "server_port": 42812,
+            "server_port": 31813,
             "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
             "flow": null,
             "tls": {
                 "enabled": true,
-                "server_name": "pl3.jetstoreapp.ru",
+                "server_name": "pl.jetstoreapp.ru",
                 "reality": {
                     "enabled": true,
-                    "public_key": "rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E",
-                    "short_id": "d43a51d6b0196f97"
+                    "public_key": "oO6y127P2jivtU9YEUR5GMnIRJEjShrv9S1RA_RNVTE",
+                    "short_id": "cd2615d39f14d919"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "SG 💥Goodbaye-105",
-            "server": "sg.075661.xyz",
-            "server_port": 47776,
-            "uuid": "7d4a8e01-a063-4745-a791-e24233a14a5d",
-            "flow": "xtls-rprx-vision",
+            "tag": "NL 💥Goodbaye-117",
+            "server": "103.112.70.144",
+            "server_port": 34812,
+            "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
+            "flow": null,
             "tls": {
                 "enabled": true,
-                "server_name": "yahoo.com",
+                "server_name": "cz2.jetstoreapp.ru",
                 "reality": {
                     "enabled": true,
-                    "public_key": "-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM",
-                    "short_id": "d819a4be9016"
+                    "public_key": "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU",
+                    "short_id": "8643513c64b7f35e"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "JP 💥Goodbaye-106",
-            "server": "103.137.215.121",
+            "tag": "ZA 💥Goodbaye-118",
+            "server": "102.130.126.38",
             "server_port": 443,
-            "uuid": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
+            "uuid": "7eade002-2405-43cd-8702-7c17e78ecbf7",
+            "flow": null,
+            "tls": {
+                "enabled": true,
+                "server_name": "free.modkit.site",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4",
+                    "short_id": null
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "US 💥Goodbaye-119",
+            "server": "67.220.73.204",
+            "server_port": 16016,
+            "uuid": "814bd064-544d-4255-a070-5705c03f6da9",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
                 "server_name": "www.apple.com",
                 "reality": {
                     "enabled": true,
-                    "public_key": "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA",
-                    "short_id": "9de0781494911ff3"
+                    "public_key": "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0",
+                    "short_id": "48050fab"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-107",
-            "server": "nl4.nfnpx.online",
-            "server_port": 443,
-            "uuid": "7e38bd8f-c4b6-49c4-8b53-4efb7055dce5",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "nl4.nfnpx.online",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
-                    "short_id": "76fcb5564b425e62"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "RU 💥Goodbaye-108",
+            "tag": "RU 💥Goodbaye-120",
             "server": "ntl.vmagnum.win",
             "server_port": 8443,
             "uuid": "842932c4-0abc-49b0-8110-9a0f5340f6dd",
@@ -1388,7 +1569,7 @@
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-109",
+            "tag": "DE 💥Goodbaye-121",
             "server": "159.195.207.238",
             "server_port": 49313,
             "uuid": "855c7aaa-e7d6-463e-971e-d36032744428",
@@ -1397,7 +1578,7 @@
         },
         {
             "type": "vless",
-            "tag": "RU 💥Goodbaye-110",
+            "tag": "RU 💥Goodbaye-122",
             "server": "145.249.109.248",
             "server_port": 443,
             "uuid": "85efb161-05b3-4329-a061-4a9acf11cd0c",
@@ -1414,7 +1595,41 @@
         },
         {
             "type": "vless",
-            "tag": "RU 💥Goodbaye-111",
+            "tag": "US 💥Goodbaye-123",
+            "server": "3.148.234.166",
+            "server_port": 443,
+            "uuid": "870484fa-adfd-44a0-a61e-06480bff3080",
+            "flow": null,
+            "tls": {
+                "enabled": true,
+                "server_name": "www.sony.ee",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "0JmZrp-TP0Xoqa90Ht8gmxnKEHrkl9CzU_Ds9f9hjS4",
+                    "short_id": "b41f"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "US 💥Goodbaye-124",
+            "server": "adminlj.technologybest.ir",
+            "server_port": 443,
+            "uuid": "870484fa-adfd-44a0-a61e-06480bff3080",
+            "flow": null,
+            "tls": {
+                "enabled": true,
+                "server_name": "www.sony.ee",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "0JmZrp-TP0Xoqa90Ht8gmxnKEHrkl9CzU_Ds9f9hjS4",
+                    "short_id": "b41f"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "RU 💥Goodbaye-125",
             "server": "ru-nltw1.wemakecode.ru",
             "server_port": 443,
             "uuid": "8b068a65-22c3-47bc-9adf-177cb7b96b8d",
@@ -1427,7 +1642,7 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-112",
+            "tag": "US 💥Goodbaye-126",
             "server": "191.44.19.47",
             "server_port": 443,
             "uuid": "8bd4f7e9-6354-4209-8fbf-b433795e24e7",
@@ -1444,7 +1659,7 @@
         },
         {
             "type": "vless",
-            "tag": "GR 💥Goodbaye-113",
+            "tag": "GR 💥Goodbaye-127",
             "server": "85.90.197.220",
             "server_port": 443,
             "uuid": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
@@ -1461,20 +1676,7 @@
         },
         {
             "type": "vless",
-            "tag": "GB 💥Goodbaye-114",
-            "server": "82.26.79.192",
-            "server_port": 20115,
-            "uuid": "92af69e0-1739-4149-a175-727276186064",
-            "flow": null,
-            "tls": {
-                "enabled": true,
-                "server_name": "multilocation.voskvpn.ru",
-                "reality": null
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "SE 💥Goodbaye-115",
+            "tag": "SE 💥Goodbaye-128",
             "server": "sashvedete.xinkali.site",
             "server_port": 443,
             "uuid": "9345b461-15bb-4df7-b838-39131b97c06c",
@@ -1491,7 +1693,7 @@
         },
         {
             "type": "vless",
-            "tag": "SE 💥Goodbaye-116",
+            "tag": "SE 💥Goodbaye-129",
             "server": "31.77.144.255",
             "server_port": 8444,
             "uuid": "95580a09-cce7-4b62-af74-a514083ba9e4",
@@ -1508,41 +1710,24 @@
         },
         {
             "type": "vless",
-            "tag": "RU 💥Goodbaye-117",
-            "server": "185.12.127.163",
-            "server_port": 443,
-            "uuid": "97d77144-5d92-41dd-994c-c4a3004fe4f0",
+            "tag": "DE 💥Goodbaye-130",
+            "server": "177.1.187.228",
+            "server_port": 8443,
+            "uuid": "9a97725d-12f6-4b67-9153-37d7130799f7",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "orbit884.quorven.org",
+                "server_name": "partners.gosuslugi.ru",
                 "reality": {
                     "enabled": true,
-                    "public_key": "1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI",
-                    "short_id": "e6ceaacce552a2fc"
+                    "public_key": "8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs",
+                    "short_id": null
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "RU 💥Goodbaye-118",
-            "server": "orbit884.quorven.org",
-            "server_port": 443,
-            "uuid": "97d77144-5d92-41dd-994c-c4a3004fe4f0",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "orbit884.quorven.org",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI",
-                    "short_id": "e6ceaacce552a2fc"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "PL 💥Goodbaye-119",
+            "tag": "PL 💥Goodbaye-131",
             "server": "144.31.171.12",
             "server_port": 443,
             "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
@@ -1555,7 +1740,7 @@
         },
         {
             "type": "vless",
-            "tag": "GB 💥Goodbaye-120",
+            "tag": "GB 💥Goodbaye-132",
             "server": "104.194.145.26",
             "server_port": 35546,
             "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f",
@@ -1564,41 +1749,24 @@
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-121",
-            "server": "152.53.182.222",
+            "tag": "CH 💥Goodbaye-133",
+            "server": "31.76.107.12",
             "server_port": 8443,
-            "uuid": "9e42c913-9d18-46ba-8017-93bcd6fce6c2",
+            "uuid": "9e986c7d-c112-45b0-85ee-a6ade7200e43",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "www.github.com",
+                "server_name": "www.ardmediathek.de",
                 "reality": {
                     "enabled": true,
-                    "public_key": "KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU",
-                    "short_id": "10e6b484e4ec"
+                    "public_key": "4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg",
+                    "short_id": "df130cd835587313"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "FI 💥Goodbaye-122",
-            "server": "109.172.54.170",
-            "server_port": 8443,
-            "uuid": "9f195b92-1122-51ce-84de-13f339786fed",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "fi.illusion-vpn.ru",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc",
-                    "short_id": "36a7c1d53916950c"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "ES 💥Goodbaye-123",
+            "tag": "ES 💥Goodbaye-134",
             "server": "83.147.18.3",
             "server_port": 443,
             "uuid": "9f61cdf4-810d-4052-bbc7-2da0c8e20104",
@@ -1615,54 +1783,41 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-124",
-            "server": "142.111.17.243",
-            "server_port": 443,
-            "uuid": "a0cbcae7-53b0-5972-a140-c896694207c2",
-            "flow": null,
-            "tls": {
-                "enabled": true,
-                "server_name": "www.microsoft.com",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw",
-                    "short_id": "85338d3f6157600a"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "DE 💥Goodbaye-125",
-            "server": "179.254.166.7",
-            "server_port": 443,
-            "uuid": "a5ab68e6-705d-4df6-af68-a6968d11f0bb",
-            "flow": null,
-            "tls": {
-                "enabled": true,
-                "server_name": "slotsecondary.cleanfoodshop.org",
-                "reality": null
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "DE 💥Goodbaye-126",
-            "server": "153.52.85.142",
-            "server_port": 8443,
+            "tag": "US 💥Goodbaye-135",
+            "server": "48.102.143.203",
+            "server_port": 2223,
             "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
-            "flow": "xtls-rprx-vision",
+            "flow": null,
             "tls": {
                 "enabled": true,
-                "server_name": "www.oxaeprivett.ru",
+                "server_name": "www.oxaeprivett.online",
                 "reality": {
                     "enabled": true,
-                    "public_key": "8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc",
-                    "short_id": "fbcbe39a1765a63d"
+                    "public_key": "nHfdUamQNwmHejyJvMyQvvqI2sBfkX_g4YfJfIOxGCU",
+                    "short_id": "a1b2c3d4e5f603"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "JP 💥Goodbaye-127",
+            "tag": "US 💥Goodbaye-136",
+            "server": "48.102.143.203",
+            "server_port": 4443,
+            "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
+            "flow": null,
+            "tls": {
+                "enabled": true,
+                "server_name": "www.oxaeprivett.online",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "DxSgM5rGPzP8KtabXCW6gh6TVZa6hwg3KVM_7UKoVVo",
+                    "short_id": "a1b2c3d4e5f602"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "JP 💥Goodbaye-137",
             "server": "23.175.24.78",
             "server_port": 443,
             "uuid": "a725456f-d38d-40f7-933b-eb477a25731e",
@@ -1679,28 +1834,8 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-128",
-            "server": "48.102.219.181",
-            "server_port": 443,
-            "uuid": "a8f26491-1297-40b8-bbec-8d2213fca049",
-            "flow": null,
-            "tls": {
-                "enabled": true,
-                "server_name": "de132.tcpnet.fun",
-                "reality": null
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/shop/checkout/merge",
-                "headers": {
-                    "Host": "de132.tcpnet.fun"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "DE 💥Goodbaye-129",
-            "server": "31.76.35.20",
+            "tag": "DE 💥Goodbaye-138",
+            "server": "de9.scalenot.com",
             "server_port": 443,
             "uuid": "a9326747-fcd9-466d-b451-9495457edfae",
             "flow": "xtls-rprx-vision",
@@ -1716,7 +1851,7 @@
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-130",
+            "tag": "DE 💥Goodbaye-139",
             "server": "ultrade9.scalenot.com",
             "server_port": 443,
             "uuid": "a9326747-fcd9-466d-b451-9495457edfae",
@@ -1733,7 +1868,7 @@
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-131",
+            "tag": "NL 💥Goodbaye-140",
             "server": "ultranl14.scalenot.com",
             "server_port": 443,
             "uuid": "a9326747-fcd9-466d-b451-9495457edfae",
@@ -1750,24 +1885,7 @@
         },
         {
             "type": "vless",
-            "tag": "TR 💥Goodbaye-132",
-            "server": "ultratr.scalenot.com",
-            "server_port": 443,
-            "uuid": "a9326747-fcd9-466d-b451-9495457edfae",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "ultratr.scalenot.com",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo",
-                    "short_id": "48900d5e744ad448"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "SE 💥Goodbaye-133",
+            "tag": "SE 💥Goodbaye-141",
             "server": "136.148.213.56",
             "server_port": 443,
             "uuid": "aa6585db-b3fc-471b-9bff-3edbf7d24151",
@@ -1784,25 +1902,8 @@
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-134",
-            "server": "82.118.19.153",
-            "server_port": 443,
-            "uuid": "adcaa148-7c66-4282-a81a-99ec8afa029d",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.cloudflare.com",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE",
-                    "short_id": "670ed9f350bd8ee0"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "KZ 💥Goodbaye-135",
-            "server": "196.198.111.250",
+            "tag": "KZ 💥Goodbaye-142",
+            "server": "196.198.111.212",
             "server_port": 8443,
             "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
             "flow": "xtls-rprx-vision",
@@ -1814,7 +1915,33 @@
         },
         {
             "type": "vless",
-            "tag": "RU 💥Goodbaye-136",
+            "tag": "KZ 💥Goodbaye-143",
+            "server": "196.198.111.222",
+            "server_port": 8443,
+            "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "6b128932-v4.cervantes.org.uk",
+                "reality": null
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "KZ 💥Goodbaye-144",
+            "server": "196.198.111.251",
+            "server_port": 8443,
+            "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "6b128932-v4.cervantes.org.uk",
+                "reality": null
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "RU 💥Goodbaye-145",
             "server": "193.233.199.233",
             "server_port": 8443,
             "uuid": "aefad5ba-0f2f-4ff9-bbb6-33c3c954efce",
@@ -1831,7 +1958,20 @@
         },
         {
             "type": "vless",
-            "tag": "CH 💥Goodbaye-137",
+            "tag": "IR 💥Goodbaye-146",
+            "server": "a6.lemvuno.ir",
+            "server_port": 2087,
+            "uuid": "b03462b1-2ea4-43da-1606-534dd672e62e",
+            "flow": null,
+            "tls": {
+                "enabled": true,
+                "server_name": "a6.lemvuno.ir",
+                "reality": null
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "CH 💥Goodbaye-147",
             "server": "138.124.86.230",
             "server_port": 48115,
             "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b",
@@ -1844,7 +1984,7 @@
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-138",
+            "tag": "DE 💥Goodbaye-148",
             "server": "mojigr.fusetea.ir",
             "server_port": 1102,
             "uuid": "b4d0f7dc-0820-41b9-bb72-c6877b9d20cf",
@@ -1861,7 +2001,24 @@
         },
         {
             "type": "vless",
-            "tag": "BY 💥Goodbaye-139",
+            "tag": "SG 💥Goodbaye-149",
+            "server": "vl.028.node-for-bigairport.com",
+            "server_port": 443,
+            "uuid": "b4f9985b-2809-4e20-89d0-9255107ee4a1",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "ap-southeast-1.console.aws.amazon.com",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "D3a_NnikQ-57lNkBoJfq1KriMbG_GHHZi6Vj_LXdYVA",
+                    "short_id": "d796e1154e"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "BY 💥Goodbaye-150",
             "server": "178.172.227.228",
             "server_port": 14430,
             "uuid": "b6e5dc56-836f-48c1-9163-b0b0b43b647d",
@@ -1877,24 +2034,24 @@
         },
         {
             "type": "vless",
-            "tag": "FR 💥Goodbaye-140",
-            "server": "161.97.160.224",
-            "server_port": 443,
-            "uuid": "b81b4d1b-7f20-48f1-82dc-d24bef898cab",
+            "tag": "GB 💥Goodbaye-151",
+            "server": "185.122.167.103",
+            "server_port": 59130,
+            "uuid": "b771804e-a62c-429f-a56c-9f0a452d8f6e",
             "flow": "xtls-rprx-vision",
             "tls": {
                 "enabled": true,
-                "server_name": "passport.yandex.ru",
+                "server_name": "nvplm.stg.nvidia.com",
                 "reality": {
                     "enabled": true,
-                    "public_key": "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0",
-                    "short_id": "e6"
+                    "public_key": "6Lh48ni3w8oe9QW3xVzNMIE5LU-p5VPHPMCUtVMOmgo",
+                    "short_id": "14"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-141",
+            "tag": "DE 💥Goodbaye-152",
             "server": "45.145.40.35",
             "server_port": 443,
             "uuid": "b8eeb3e8-0049-5247-e2d1-cc1f3bb81928",
@@ -1911,16 +2068,58 @@
         },
         {
             "type": "vless",
-            "tag": "SE 💥Goodbaye-142",
-            "server": "62.182.195.45",
-            "server_port": 8378,
-            "uuid": "bb6ce925-d8ca-4e5b-b6cd-deee7d661fc2",
-            "flow": null,
-            "tls": null
+            "tag": "SE 💥Goodbaye-153",
+            "server": "fngpya-se.happy-cozy.com",
+            "server_port": 443,
+            "uuid": "b8eeb3e8-0049-5247-e2d1-cc1f3bb81928",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "deepl.com",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "PDEDIOsSeIfbkcl_EE3wxkPIFWjMVZ3x3FZFNn7VKkU",
+                    "short_id": "f1953d9ab1b909"
+                }
+            }
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-143",
+            "tag": "HK 💥Goodbaye-154",
+            "server": "64.118.134.42",
+            "server_port": 443,
+            "uuid": "bc4f0c67-f53b-579f-b555-43fdcc192f00",
+            "flow": null,
+            "tls": {
+                "enabled": true,
+                "server_name": "hk01.nube.mirrorspeed.com",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI",
+                    "short_id": "644b6810b537edec"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "GB 💥Goodbaye-155",
+            "server": "82.148.230.250",
+            "server_port": 443,
+            "uuid": "bc912911-ebd1-4df7-85aa-8173ff03637c",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "www.apple.com",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg",
+                    "short_id": "34d522eb873ccc55"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "US 💥Goodbaye-156",
             "server": "104.16.117.43",
             "server_port": 2083,
             "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
@@ -1940,27 +2139,58 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-144",
-            "server": "104.17.145.43",
-            "server_port": 2083,
-            "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f",
+            "tag": "DE 💥Goodbaye-157",
+            "server": "grq3.sublinkplas.ir",
+            "server_port": 12190,
+            "uuid": "bde24357-f184-47cd-b06f-70f9c121b68d",
             "flow": null,
             "tls": {
                 "enabled": true,
-                "server_name": "site.check-looks.space",
-                "reality": null
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
-                "headers": {
-                    "Host": "site.check-looks.space"
+                "server_name": "delivery.mp.microsoft.com",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
+                    "short_id": "8101b9ba16eb77c7"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "SC 💥Goodbaye-145",
+            "tag": "NL 💥Goodbaye-158",
+            "server": "nlq1.sublinkplas.ir",
+            "server_port": 12190,
+            "uuid": "bde24357-f184-47cd-b06f-70f9c121b68d",
+            "flow": null,
+            "tls": {
+                "enabled": true,
+                "server_name": "delivery.mp.microsoft.com",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM",
+                    "short_id": "3e5cba1bd6eb6221"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "FI 💥Goodbaye-159",
+            "server": "92.242.165.83",
+            "server_port": 7823,
+            "uuid": "c0e3fd35-24cb-45c7-9526-868ec9916108",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "max.ru",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI",
+                    "short_id": "4326"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "SC 💥Goodbaye-160",
             "server": "45.145.56.45",
             "server_port": 443,
             "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
@@ -1973,7 +2203,7 @@
         },
         {
             "type": "vless",
-            "tag": "TR 💥Goodbaye-146",
+            "tag": "TR 💥Goodbaye-161",
             "server": "tr.subscriptionservice.ir",
             "server_port": 8443,
             "uuid": "c297349a-02e0-435e-99e9-d6364cba6afd",
@@ -1982,24 +2212,64 @@
         },
         {
             "type": "vless",
-            "tag": "AQ 💥Goodbaye-147",
-            "server": "2.27.26.148",
+            "tag": "US 💥Goodbaye-162",
+            "server": "18.66.102.11",
             "server_port": 443,
-            "uuid": "c46844ba-1ee9-4592-8a40-dd220390f597",
-            "flow": "xtls-rprx-vision",
+            "uuid": "c3a8fe3a-5203-44dd-b301-28815e71dcf6",
+            "flow": null,
             "tls": {
                 "enabled": true,
-                "server_name": "aq-1.global-cdn.org",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8",
-                    "short_id": "90f9d05bf95cb335"
+                "server_name": "d3rdybq91xwm03.cloudfront.net",
+                "reality": null
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/",
+                "headers": {
+                    "Host": "d3rdybq91xwm03.cloudfront.net"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-148",
+            "tag": "US 💥Goodbaye-163",
+            "server": "52.84.222.33",
+            "server_port": 443,
+            "uuid": "c3a8fe3a-5203-44dd-b301-28815e71dcf6",
+            "flow": null,
+            "tls": {
+                "enabled": true,
+                "server_name": "d2cm0e01u53o0i.cloudfront.net",
+                "reality": null
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/",
+                "headers": {
+                    "Host": "d2cm0e01u53o0i.cloudfront.net"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "DE 💥Goodbaye-164",
+            "server": "83.243.86.209",
+            "server_port": 8443,
+            "uuid": "c53ea5e9-ed8b-4990-805d-7f1d6451426c",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "durov.sky-vault.top",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI",
+                    "short_id": "3cbc3d737fb9c4af"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "DE 💥Goodbaye-165",
             "server": "83.243.86.217",
             "server_port": 8443,
             "uuid": "c53ea5e9-ed8b-4990-805d-7f1d6451426c",
@@ -2016,7 +2286,7 @@
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-149",
+            "tag": "DE 💥Goodbaye-166",
             "server": "durov.sky-vault.top",
             "server_port": 8443,
             "uuid": "c53ea5e9-ed8b-4990-805d-7f1d6451426c",
@@ -2033,58 +2303,24 @@
         },
         {
             "type": "vless",
-            "tag": "IR 💥Goodbaye-150",
-            "server": "login.arakphone.ir",
-            "server_port": 13323,
-            "uuid": "cacd1dcc-d209-458e-b548-73c8d26387b8",
+            "tag": "JP 💥Goodbaye-167",
+            "server": "82.41.50.104",
+            "server_port": 20057,
+            "uuid": "c597ad5d-e376-4681-9d5e-8210cdd0f59e",
             "flow": null,
             "tls": {
                 "enabled": true,
-                "server_name": "farsroid.ir",
+                "server_name": "aws.amazon.com",
                 "reality": {
                     "enabled": true,
-                    "public_key": "xYXiowxhfgwNogSMqKj_TsGB8xJ7mMcXqJPkWnxhj2o",
-                    "short_id": "f1702e9ba388719d"
+                    "public_key": "iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4",
+                    "short_id": "46e3b75cd192562a"
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "IR 💥Goodbaye-151",
-            "server": "login.arakphone.ir",
-            "server_port": 9420,
-            "uuid": "cacd1dcc-d209-458e-b548-73c8d26387b8",
-            "flow": null,
-            "tls": {
-                "enabled": true,
-                "server_name": "aparat.com",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "DTa5gT2IhPihuppmXCeEOjwJ9-rukvpZvL5ocj7b0Wg",
-                    "short_id": "7ae4a56aa135b02e"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "IR 💥Goodbaye-152",
-            "server": "login.arakphone.ir",
-            "server_port": 9742,
-            "uuid": "cacd1dcc-d209-458e-b548-73c8d26387b8",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "aparat.com",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "9vk1BvnZqHWrUlnzhW1YaVMXc1XJDnLYxvcyokwOUWU",
-                    "short_id": "be5d601ac81c8bfa"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "SE 💥Goodbaye-153",
+            "tag": "SE 💥Goodbaye-168",
             "server": "62.182.195.45",
             "server_port": 8378,
             "uuid": "cb81bd55-49ab-4951-8c15-8d182d677828",
@@ -2093,7 +2329,7 @@
         },
         {
             "type": "vless",
-            "tag": "BG 💥Goodbaye-154",
+            "tag": "BG 💥Goodbaye-169",
             "server": "170.168.43.28",
             "server_port": 443,
             "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -2110,7 +2346,7 @@
         },
         {
             "type": "vless",
-            "tag": "TR 💥Goodbaye-155",
+            "tag": "TR 💥Goodbaye-170",
             "server": "153.56.230.6",
             "server_port": 443,
             "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
@@ -2127,24 +2363,7 @@
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-156",
-            "server": "193.148.253.75",
-            "server_port": 443,
-            "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-            "flow": null,
-            "tls": {
-                "enabled": true,
-                "server_name": "f0d7aft.nl13.h1clayd.click",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI",
-                    "short_id": "8956c57cb4c4f8d2"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "US 💥Goodbaye-157",
+            "tag": "US 💥Goodbaye-171",
             "server": "195.206.235.74",
             "server_port": 443,
             "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
@@ -2161,61 +2380,7 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-158",
-            "server": "195.123.240.65",
-            "server_port": 443,
-            "uuid": "ce18d0eb-5c71-41f9-96e5-1632e22456e4",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.cloudflare.com",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE",
-                    "short_id": "19296c9f1bf9c7b1"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "IL 💥Goodbaye-159",
-            "server": "79.182.64.156",
-            "server_port": 4443,
-            "uuid": "ce43f090-5f37-4fce-a14b-aa2652514d6e",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "astrae.qaqulivp.xyz",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "tAb95Fv96DmlXGJNYWR77EdX3UdUEgQaYzGzkXq5hGo",
-                    "short_id": null
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "IR 💥Goodbaye-160",
-            "server": "web2.webbaz.pw",
-            "server_port": 2096,
-            "uuid": "ce8697fc-7075-46c8-ba52-52b4f5d75f5d",
-            "flow": null,
-            "tls": {
-                "enabled": true,
-                "server_name": "web2.webbaz.pw",
-                "reality": null
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/",
-                "headers": {
-                    "Host": "web2.webbaz.pw"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "LV 💥Goodbaye-161",
+            "tag": "LV 💥Goodbaye-172",
             "server": "45.38.143.210",
             "server_port": 30584,
             "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
@@ -2232,24 +2397,7 @@
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-162",
-            "server": "88.210.12.89",
-            "server_port": 443,
-            "uuid": "cfc856cf-f830-4f58-889c-11a7af76784e",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "n4k8s2u3p7.kaspers.icu",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "cJtOUwICAL-4Ktc_2r7jZBSSHtKJvP9xVLggSPAcXTc",
-                    "short_id": "2e7feb84"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "SE 💥Goodbaye-163",
+            "tag": "SE 💥Goodbaye-173",
             "server": "seq2.sublinkplas.ir",
             "server_port": 64361,
             "uuid": "d0f35bd0-51f6-46b1-8fc7-91b0dc64013b",
@@ -2266,33 +2414,7 @@
         },
         {
             "type": "vless",
-            "tag": "GB 💥Goodbaye-164",
-            "server": "2.31.216.133",
-            "server_port": 8080,
-            "uuid": "d10ea503-b527-4b00-8636-bdf5d44845af",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "direct.tkteam-shop.com",
-                "reality": null
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "GB 💥Goodbaye-165",
-            "server": "dr.lezzatflow.ir",
-            "server_port": 8080,
-            "uuid": "d10ea503-b527-4b00-8636-bdf5d44845af",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "direct.tkteam-shop.com",
-                "reality": null
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "SE 💥Goodbaye-166",
+            "tag": "SE 💥Goodbaye-174",
             "server": "136.148.219.215",
             "server_port": 443,
             "uuid": "d15522ca-4673-47a8-8b05-fdbb00cc2ab1",
@@ -2309,7 +2431,44 @@
         },
         {
             "type": "vless",
-            "tag": "DE 💥Goodbaye-167",
+            "tag": "DE 💥Goodbaye-175",
+            "server": "grq2.sublinkplas.ir",
+            "server_port": 64361,
+            "uuid": "d4a2cd69-f8e1-4f93-8af3-f57746ebe468",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "play.google.com",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
+                    "short_id": "aa74a7a98e86f2ed"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "DE 💥Goodbaye-176",
+            "server": "sos.v4.rnpteam.com",
+            "server_port": 443,
+            "uuid": "d4d4e5b8-de0b-4453-a75e-46d7f331ba7d",
+            "flow": null,
+            "tls": {
+                "enabled": true,
+                "server_name": "force-xn.xelfona.ir",
+                "reality": null
+            },
+            "transport": {
+                "type": "ws",
+                "path": "/",
+                "headers": {
+                    "Host": "force-xn.xelfona.ir"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "DE 💥Goodbaye-177",
             "server": "31.77.10.100",
             "server_port": 443,
             "uuid": "d611da94-47c1-48d5-941d-58b9d1718774",
@@ -2326,7 +2485,7 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-168",
+            "tag": "US 💥Goodbaye-178",
             "server": "45.144.112.55",
             "server_port": 443,
             "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
@@ -2343,27 +2502,24 @@
         },
         {
             "type": "vless",
-            "tag": "BZ 💥Goodbaye-169",
-            "server": "45.135.235.255",
+            "tag": "TR 💥Goodbaye-179",
+            "server": "homestead-walloping.sports-streams.org",
             "server_port": 443,
-            "uuid": "d9ce74bb-c0da-4865-80d3-32fedb7e2829",
+            "uuid": "d9cb0ea0-9c44-4e02-a5c0-376f805c16bd",
             "flow": null,
             "tls": {
                 "enabled": true,
-                "server_name": "worker3.mepepek404.workers.dev",
-                "reality": null
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/NxEvrDKOG7eWhZ20",
-                "headers": {
-                    "Host": "worker3.mepepek404.workers.dev"
+                "server_name": "eslfast.com",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM",
+                    "short_id": null
                 }
             }
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-170",
+            "tag": "US 💥Goodbaye-180",
             "server": "jjmamad.qevmar.ir",
             "server_port": 443,
             "uuid": "dba03ab6-b6d0-4872-b6a3-3ab136c15663",
@@ -2376,7 +2532,23 @@
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-171",
+            "tag": "US 💥Goodbaye-181",
+            "server": "log.bpminecraft.com",
+            "server_port": 8880,
+            "uuid": "df26029b-bffe-4ce2-9246-25b52ed2b1c7",
+            "flow": null,
+            "tls": null,
+            "transport": {
+                "type": "ws",
+                "path": "/pyip=ProxyIP.KR.CMLiussss.net��",
+                "headers": {
+                    "Host": "polished-field-4448.186-705.workers.dev"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "NL 💥Goodbaye-182",
             "server": "45.86.61.133",
             "server_port": 443,
             "uuid": "e2f3ddd0-10f1-421f-b684-4c943986da65",
@@ -2393,7 +2565,24 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-172",
+            "tag": "TR 💥Goodbaye-183",
+            "server": "153.56.229.45",
+            "server_port": 443,
+            "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+            "flow": null,
+            "tls": {
+                "enabled": true,
+                "server_name": "fcbda2g.ch1.h1clayd.click",
+                "reality": {
+                    "enabled": true,
+                    "public_key": "4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk",
+                    "short_id": "382b3627f689eb99"
+                }
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "US 💥Goodbaye-184",
             "server": "195.206.235.114",
             "server_port": 443,
             "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
@@ -2410,7 +2599,7 @@
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-173",
+            "tag": "NL 💥Goodbaye-185",
             "server": "163.172.213.174",
             "server_port": 80,
             "uuid": "e73df646-1f62-41bf-8c50-653497d603d0",
@@ -2426,7 +2615,7 @@
         },
         {
             "type": "vless",
-            "tag": "NL 💥Goodbaye-174",
+            "tag": "NL 💥Goodbaye-186",
             "server": "dankje-up.mycarservhpdd10.ir",
             "server_port": 57589,
             "uuid": "e82fb509-5254-438d-a724-cbc2c8e79adc",
@@ -2443,7 +2632,20 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-175",
+            "tag": "IR 💥Goodbaye-187",
+            "server": "fi1.preghost.ir",
+            "server_port": 443,
+            "uuid": "eb88de0e-3cbc-402b-b192-9c0eadb3fe1a",
+            "flow": "xtls-rprx-vision",
+            "tls": {
+                "enabled": true,
+                "server_name": "fi.darkvpn.info",
+                "reality": null
+            }
+        },
+        {
+            "type": "vless",
+            "tag": "US 💥Goodbaye-188",
             "server": "179.253.160.59",
             "server_port": 8443,
             "uuid": "eba1353a-e926-476d-b92b-5370f85467be",
@@ -2460,37 +2662,7 @@
         },
         {
             "type": "vless",
-            "tag": "US 💥Goodbaye-176",
-            "server": "pl.ascl.cc",
-            "server_port": 443,
-            "uuid": "ebcf70aa-8662-4ea0-9db3-2503abde5337",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "188.114.97.2",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "bBsWu06ScTr3tLH4C_UI79JoMd-WV4-XRIL-fZUcjG4",
-                    "short_id": "3fca1964759edc55"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "US 💥Goodbaye-177",
-            "server": "aaaaa.02o.ccwu.cc",
-            "server_port": 443,
-            "uuid": "ec7b8366-7003-4363-802a-9a08494ffc40",
-            "flow": null,
-            "tls": {
-                "enabled": true,
-                "server_name": "aaaaa.02o.ccwu.cc",
-                "reality": null
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "JP 💥Goodbaye-178",
+            "tag": "JP 💥Goodbaye-189",
             "server": "23.175.24.62",
             "server_port": 443,
             "uuid": "f0c9d84f-f740-4652-9ebb-d9dcca00c69f",
@@ -2507,24 +2679,7 @@
         },
         {
             "type": "vless",
-            "tag": "CY 💥Goodbaye-179",
-            "server": "45.15.165.61",
-            "server_port": 443,
-            "uuid": "fab71197-5598-4a76-bbae-2fa987aee399",
-            "flow": "xtls-rprx-vision",
-            "tls": {
-                "enabled": true,
-                "server_name": "fi.nepulsed.org",
-                "reality": {
-                    "enabled": true,
-                    "public_key": "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0",
-                    "short_id": "2d68a3ea032368b8"
-                }
-            }
-        },
-        {
-            "type": "vless",
-            "tag": "US 💥Goodbaye-180",
+            "tag": "US 💥Goodbaye-190",
             "server": "191.217.215.228",
             "server_port": 2096,
             "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
@@ -2544,7 +2699,7 @@
         },
         {
             "type": "vmess",
-            "tag": "US 💥Goodbaye-181",
+            "tag": "US 💥Goodbaye-191",
             "server": "172.245.106.236",
             "server_port": 52080,
             "uuid": "069b590d-895b-4707-bf71-7c204c3f6e77",
@@ -2554,7 +2709,7 @@
         },
         {
             "type": "vmess",
-            "tag": "GB 💥Goodbaye-182",
+            "tag": "GB 💥Goodbaye-192",
             "server": "uk01a.anyco.vip",
             "server_port": 443,
             "uuid": "9242ddb3-4b5c-451e-890a-7d7294a28f8f",
@@ -2574,8 +2729,8 @@
         },
         {
             "type": "vmess",
-            "tag": "AT 💥Goodbaye-183",
-            "server": "leviko-at5939.shopingggg.ir",
+            "tag": "AT 💥Goodbaye-193",
+            "server": "154.47.19.225",
             "server_port": 1270,
             "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
             "alter_id": 0,
@@ -2587,20 +2742,33 @@
         },
         {
             "type": "vmess",
-            "tag": "JP 💥Goodbaye-184",
-            "server": "usexku1-g01.jp01-nn-vm0.entry.fr0528.art",
-            "server_port": 21581,
-            "uuid": "1b8cfa28-ff20-330a-8ed9-4da72d4c72ac",
-            "alter_id": 1,
+            "tag": "AT 💥Goodbaye-194",
+            "server": "leviko-at5939.shopingggg.ir",
+            "server_port": 1270,
+            "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+            "alter_id": 0,
             "security": "auto",
             "tls": {
                 "enabled": true,
-                "server_name": "usexku1-g01.jp01-nn-vm0.entry.fr0528.art"
+                "server_name": "xmfhlpy.com"
             }
         },
         {
             "type": "vmess",
-            "tag": "SG 💥Goodbaye-185",
+            "tag": "SG 💥Goodbaye-195",
+            "server": "149.88.107.51",
+            "server_port": 1270,
+            "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+            "alter_id": 0,
+            "security": "auto",
+            "tls": {
+                "enabled": true,
+                "server_name": "xmfhlpy.com"
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "SG 💥Goodbaye-196",
             "server": "8.222.172.146",
             "server_port": 54327,
             "uuid": "8a3d03bc-9b35-43b4-d901-c8531f2bbc6d",
@@ -2611,60 +2779,123 @@
                 "type": "ws",
                 "path": "/pages",
                 "headers": {
-                    "Host": ""
+                    "Host": "8.222.172.146"
                 }
             }
         },
         {
             "type": "vmess",
-            "tag": "US 💥Goodbaye-186",
-            "server": "188.114.96.2",
-            "server_port": 443,
-            "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b",
-            "alter_id": 0,
-            "security": "auto",
-            "tls": {
-                "enabled": true,
-                "server_name": ""
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/truth",
-                "headers": {
-                    "Host": "www.windowsmsidownloads.com"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "PL 💥Goodbaye-187",
-            "server": "s7.serv00.com",
-            "server_port": 31206,
-            "uuid": "d65d01ab-8021-4753-b77e-1c7c0f044e6f",
-            "alter_id": 0,
-            "security": "auto",
-            "tls": null,
-            "transport": {
-                "type": "ws",
-                "path": "/ws",
-                "headers": {
-                    "Host": ""
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "IR 💥Goodbaye-188",
-            "server": "62.60.217.179",
-            "server_port": 8888,
-            "uuid": "27848739-7e62-4138-9fd3-938a63964b6b",
+            "tag": "DE 💥Goodbaye-197",
+            "server": "91.107.169.224",
+            "server_port": 80,
+            "uuid": "014f8bf6-9221-4f99-838f-4c16ca90334f",
             "alter_id": 0,
             "security": "auto",
             "tls": null
         },
         {
             "type": "vmess",
-            "tag": "DE 💥Goodbaye-189",
+            "tag": "DE 💥Goodbaye-198",
+            "server": "x14.topspeedarash.com",
+            "server_port": 42188,
+            "uuid": "c2056c2e-692a-4d8b-8012-5b64fdd53692",
+            "alter_id": 0,
+            "security": "auto",
+            "tls": null
+        },
+        {
+            "type": "vmess",
+            "tag": "DE 💥Goodbaye-199",
+            "server": "x15.topspeedarash.com",
+            "server_port": 42188,
+            "uuid": "c2056c2e-692a-4d8b-8012-5b64fdd53692",
+            "alter_id": 0,
+            "security": "auto",
+            "tls": null
+        },
+        {
+            "type": "vmess",
+            "tag": "DE 💥Goodbaye-200",
+            "server": "x16.topspeedarash.com",
+            "server_port": 42188,
+            "uuid": "c2056c2e-692a-4d8b-8012-5b64fdd53692",
+            "alter_id": 0,
+            "security": "auto",
+            "tls": null
+        },
+        {
+            "type": "vmess",
+            "tag": "DE 💥Goodbaye-201",
+            "server": "x4.topspeedarash.com",
+            "server_port": 42188,
+            "uuid": "c2056c2e-692a-4d8b-8012-5b64fdd53692",
+            "alter_id": 0,
+            "security": "auto",
+            "tls": null
+        },
+        {
+            "type": "vmess",
+            "tag": "DE 💥Goodbaye-202",
+            "server": "x9.topspeedarash.com",
+            "server_port": 42188,
+            "uuid": "c2056c2e-692a-4d8b-8012-5b64fdd53692",
+            "alter_id": 0,
+            "security": "auto",
+            "tls": null
+        },
+        {
+            "type": "vmess",
+            "tag": "GB 💥Goodbaye-203",
+            "server": "57.129.132.223",
+            "server_port": 80,
+            "uuid": "a25cbf11-2908-4a1b-a3a8-9a571777dca3",
+            "alter_id": 0,
+            "security": "auto",
+            "tls": null,
+            "transport": {
+                "type": "ws",
+                "path": "/vmess/",
+                "headers": {
+                    "Host": "google.com"
+                }
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "SE 💥Goodbaye-204",
+            "server": "62.93.166.184",
+            "server_port": 1270,
+            "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+            "alter_id": 0,
+            "security": "auto",
+            "tls": {
+                "enabled": true,
+                "server_name": "xmfhlpy.com"
+            }
+        },
+        {
+            "type": "vmess",
+            "tag": "US 💥Goodbaye-205",
+            "server": "67.220.95.3",
+            "server_port": 18000,
+            "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+            "alter_id": 0,
+            "security": "auto",
+            "tls": null
+        },
+        {
+            "type": "vmess",
+            "tag": "US 💥Goodbaye-206",
+            "server": "84.17.41.2",
+            "server_port": 18000,
+            "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+            "alter_id": 0,
+            "security": "auto",
+            "tls": null
+        },
+        {
+            "type": "vmess",
+            "tag": "DE 💥Goodbaye-207",
             "server": "91.99.72.205",
             "server_port": 285,
             "uuid": "3622fa34-2468-4335-be66-5befc20ddee0",
@@ -2677,8 +2908,8 @@
         },
         {
             "type": "vmess",
-            "tag": "FR 💥Goodbaye-190",
-            "server": "91.134.35.72",
+            "tag": "BR 💥Goodbaye-208",
+            "server": "103.88.232.55",
             "server_port": 1270,
             "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
             "alter_id": 0,
@@ -2690,24 +2921,17 @@
         },
         {
             "type": "vmess",
-            "tag": "SG 💥Goodbaye-191",
-            "server": "13.140.68.94",
-            "server_port": 80,
-            "uuid": "32adde06-2036-416a-de77-2665d5205883",
+            "tag": "IT 💥Goodbaye-209",
+            "server": "104.105.80.64",
+            "server_port": 8082,
+            "uuid": "a04c3669-2855-1520-b327-d9c09b0c4784",
             "alter_id": 0,
             "security": "auto",
-            "tls": null,
-            "transport": {
-                "type": "ws",
-                "path": "/@nkka404",
-                "headers": {
-                    "Host": ""
-                }
-            }
+            "tls": null
         },
         {
             "type": "vmess",
-            "tag": "KR 💥Goodbaye-192",
+            "tag": "KR 💥Goodbaye-210",
             "server": "132.145.80.230",
             "server_port": 80,
             "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7",
@@ -2724,8 +2948,8 @@
         },
         {
             "type": "vmess",
-            "tag": "AT 💥Goodbaye-193",
-            "server": "154.47.19.225",
+            "tag": "US 💥Goodbaye-211",
+            "server": "167.88.63.47",
             "server_port": 1270,
             "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
             "alter_id": 0,
@@ -2737,47 +2961,7 @@
         },
         {
             "type": "vmess",
-            "tag": "TR 💥Goodbaye-194",
-            "server": "155.103.70.195",
-            "server_port": 26779,
-            "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
-            "alter_id": 0,
-            "security": "auto",
-            "tls": null
-        },
-        {
-            "type": "vmess",
-            "tag": "US 💥Goodbaye-195",
-            "server": "169.197.142.22",
-            "server_port": 18000,
-            "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-            "alter_id": 0,
-            "security": "auto",
-            "tls": null
-        },
-        {
-            "type": "vmess",
-            "tag": "US 💥Goodbaye-196",
-            "server": "172.67.156.121",
-            "server_port": 443,
-            "uuid": "e70a5b70-f63c-4450-af8b-94990cdf80c0",
-            "alter_id": 0,
-            "security": "auto",
-            "tls": {
-                "enabled": true,
-                "server_name": "www.gptcloudai.com"
-            },
-            "transport": {
-                "type": "ws",
-                "path": "/truth",
-                "headers": {
-                    "Host": "www.gptcloudai.com"
-                }
-            }
-        },
-        {
-            "type": "vmess",
-            "tag": "US 💥Goodbaye-197",
+            "tag": "US 💥Goodbaye-212",
             "server": "172.67.153.127",
             "server_port": 443,
             "uuid": "80be2deb-3b27-4775-9bd1-7f2a2b9c261b",
@@ -2797,17 +2981,7 @@
         },
         {
             "type": "vmess",
-            "tag": "CA 💥Goodbaye-198",
-            "server": "23.162.200.198",
-            "server_port": 18000,
-            "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-            "alter_id": 0,
-            "security": "auto",
-            "tls": null
-        },
-        {
-            "type": "vmess",
-            "tag": "US 💥Goodbaye-199",
+            "tag": "US 💥Goodbaye-213",
             "server": "38.91.107.49",
             "server_port": 18000,
             "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
@@ -2817,7 +2991,7 @@
         },
         {
             "type": "vmess",
-            "tag": "US 💥Goodbaye-200",
+            "tag": "US 💥Goodbaye-214",
             "server": "38.110.1.246",
             "server_port": 18000,
             "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
@@ -2827,7 +3001,7 @@
         },
         {
             "type": "vmess",
-            "tag": "US 💥Goodbaye-201",
+            "tag": "US 💥Goodbaye-215",
             "server": "www.windowssearchtools.com",
             "server_port": 443,
             "uuid": "ba1116e2-8c2f-4e3d-8e50-c954360cf970",
@@ -2847,23 +3021,20 @@
         },
         {
             "type": "vmess",
-            "tag": "DE 💥Goodbaye-202",
-            "server": "geforce-rtx.simproonline.biz.tr",
-            "server_port": 285,
-            "uuid": "3622fa34-2468-4335-be66-5befc20ddee0",
+            "tag": "DE 💥Goodbaye-216",
+            "server": "x18.topspeedarash.com",
+            "server_port": 42188,
+            "uuid": "c2056c2e-692a-4d8b-8012-5b64fdd53692",
             "alter_id": 0,
             "security": "auto",
-            "tls": {
-                "enabled": true,
-                "server_name": "asus-rogstrix.simproonline.biz.tr"
-            }
+            "tls": null
         },
         {
             "type": "vmess",
-            "tag": "TR 💥Goodbaye-203",
-            "server": "shieldheart.safezone.cv",
-            "server_port": 7030,
-            "uuid": "Telegram_MojiVPN",
+            "tag": "CY 💥Goodbaye-217",
+            "server": "riality-germany4-cc.gamelip.ir",
+            "server_port": 110,
+            "uuid": "4ee7fb31-f719-42ef-86c2-f482b701e53d",
             "alter_id": 0,
             "security": "auto",
             "tls": null
@@ -2873,17 +3044,17 @@
             "tag": "PROXY",
             "outbounds": [
                 "auto",
-                "US 💥Goodbaye-01",
-                "IE 💥Goodbaye-02",
-                "IE 💥Goodbaye-03",
-                "IE 💥Goodbaye-04",
-                "NL 💥Goodbaye-05",
-                "GB 💥Goodbaye-06",
-                "FR 💥Goodbaye-07",
-                "DE 💥Goodbaye-08",
-                "NL 💥Goodbaye-09",
+                "FR 💥Goodbaye-01",
+                "FR 💥Goodbaye-02",
+                "CA 💥Goodbaye-03",
+                "DE 💥Goodbaye-04",
+                "GB 💥Goodbaye-05",
+                "FR 💥Goodbaye-06",
+                "CY 💥Goodbaye-07",
+                "NL 💥Goodbaye-08",
+                "DE 💥Goodbaye-09",
                 "DE 💥Goodbaye-10",
-                "GB 💥Goodbaye-11",
+                "TR 💥Goodbaye-11",
                 "GB 💥Goodbaye-12",
                 "GB 💥Goodbaye-13",
                 "GB 💥Goodbaye-14",
@@ -2891,208 +3062,222 @@
                 "GB 💥Goodbaye-16",
                 "GB 💥Goodbaye-17",
                 "GB 💥Goodbaye-18",
-                "DE 💥Goodbaye-19",
-                "FR 💥Goodbaye-20",
-                "CH 💥Goodbaye-21",
+                "GB 💥Goodbaye-19",
+                "GB 💥Goodbaye-20",
+                "GB 💥Goodbaye-21",
                 "GB 💥Goodbaye-22",
                 "GB 💥Goodbaye-23",
                 "GB 💥Goodbaye-24",
-                "GB 💥Goodbaye-25",
-                "HK 💥Goodbaye-26",
-                "FR 💥Goodbaye-27",
-                "US 💥Goodbaye-28",
-                "US 💥Goodbaye-29",
-                "FR 💥Goodbaye-30",
-                "UA 💥Goodbaye-31",
-                "DE 💥Goodbaye-32",
-                "US 💥Goodbaye-33",
-                "US 💥Goodbaye-34",
+                "FR 💥Goodbaye-25",
+                "GB 💥Goodbaye-26",
+                "NL 💥Goodbaye-27",
+                "GB 💥Goodbaye-28",
+                "GB 💥Goodbaye-29",
+                "GB 💥Goodbaye-30",
+                "GB 💥Goodbaye-31",
+                "GB 💥Goodbaye-32",
+                "GB 💥Goodbaye-33",
+                "ZA 💥Goodbaye-34",
                 "GB 💥Goodbaye-35",
                 "GB 💥Goodbaye-36",
-                "CH 💥Goodbaye-37",
-                "CH 💥Goodbaye-38",
-                "CH 💥Goodbaye-39",
+                "IR 💥Goodbaye-37",
+                "SG 💥Goodbaye-38",
+                "US 💥Goodbaye-39",
                 "US 💥Goodbaye-40",
-                "US 💥Goodbaye-41",
-                "SG 💥Goodbaye-42",
-                "SG 💥Goodbaye-43",
-                "SE 💥Goodbaye-44",
-                "US 💥Goodbaye-45",
-                "US 💥Goodbaye-46",
-                "SG 💥Goodbaye-47",
-                "US 💥Goodbaye-48",
-                "US 💥Goodbaye-49",
-                "CH 💥Goodbaye-50",
-                "RU 💥Goodbaye-51",
-                "FI 💥Goodbaye-52",
+                "UA 💥Goodbaye-41",
+                "DE 💥Goodbaye-42",
+                "US 💥Goodbaye-43",
+                "GB 💥Goodbaye-44",
+                "CH 💥Goodbaye-45",
+                "CH 💥Goodbaye-46",
+                "IT 💥Goodbaye-47",
+                "SG 💥Goodbaye-48",
+                "FR 💥Goodbaye-49",
+                "US 💥Goodbaye-50",
+                "JP 💥Goodbaye-51",
+                "US 💥Goodbaye-52",
                 "US 💥Goodbaye-53",
-                "FR 💥Goodbaye-54",
-                "FR 💥Goodbaye-55",
-                "CY 💥Goodbaye-56",
-                "US 💥Goodbaye-57",
-                "US 💥Goodbaye-58",
-                "DE 💥Goodbaye-59",
-                "US 💥Goodbaye-60",
-                "FR 💥Goodbaye-61",
-                "FI 💥Goodbaye-62",
-                "NL 💥Goodbaye-63",
-                "SG 💥Goodbaye-64",
-                "DE 💥Goodbaye-65",
-                "NL 💥Goodbaye-66",
+                "IR 💥Goodbaye-54",
+                "CH 💥Goodbaye-55",
+                "RU 💥Goodbaye-56",
+                "FI 💥Goodbaye-57",
+                "IR 💥Goodbaye-58",
+                "US 💥Goodbaye-59",
+                "AE 💥Goodbaye-60",
+                "TR 💥Goodbaye-61",
+                "CY 💥Goodbaye-62",
+                "US 💥Goodbaye-63",
+                "DE 💥Goodbaye-64",
+                "US 💥Goodbaye-65",
+                "FI 💥Goodbaye-66",
                 "NL 💥Goodbaye-67",
-                "US 💥Goodbaye-68",
-                "GB 💥Goodbaye-69",
-                "RU 💥Goodbaye-70",
-                "IR 💥Goodbaye-71",
-                "DE 💥Goodbaye-72",
-                "AE 💥Goodbaye-73",
-                "CH 💥Goodbaye-74",
-                "CH 💥Goodbaye-75",
-                "TR 💥Goodbaye-76",
-                "US 💥Goodbaye-77",
-                "US 💥Goodbaye-78",
-                "GR 💥Goodbaye-79",
-                "NL 💥Goodbaye-80",
-                "NL 💥Goodbaye-81",
-                "FR 💥Goodbaye-82",
-                "CH 💥Goodbaye-83",
-                "FR 💥Goodbaye-84",
-                "DE 💥Goodbaye-85",
-                "US 💥Goodbaye-86",
-                "US 💥Goodbaye-87",
-                "TR 💥Goodbaye-88",
+                "IR 💥Goodbaye-68",
+                "DE 💥Goodbaye-69",
+                "NL 💥Goodbaye-70",
+                "NL 💥Goodbaye-71",
+                "RU 💥Goodbaye-72",
+                "CH 💥Goodbaye-73",
+                "DE 💥Goodbaye-74",
+                "IR 💥Goodbaye-75",
+                "DE 💥Goodbaye-76",
+                "DE 💥Goodbaye-77",
+                "AE 💥Goodbaye-78",
+                "NL 💥Goodbaye-79",
+                "CH 💥Goodbaye-80",
+                "FI 💥Goodbaye-81",
+                "NL 💥Goodbaye-82",
+                "TR 💥Goodbaye-83",
+                "IL 💥Goodbaye-84",
+                "RU 💥Goodbaye-85",
+                "DE 💥Goodbaye-86",
+                "GR 💥Goodbaye-87",
+                "NL 💥Goodbaye-88",
                 "NL 💥Goodbaye-89",
-                "CZ 💥Goodbaye-90",
-                "NL 💥Goodbaye-91",
-                "IR 💥Goodbaye-92",
-                "FR 💥Goodbaye-93",
-                "NL 💥Goodbaye-94",
-                "IL 💥Goodbaye-95",
+                "NL 💥Goodbaye-90",
+                "FR 💥Goodbaye-91",
+                "FR 💥Goodbaye-92",
+                "CH 💥Goodbaye-93",
+                "US 💥Goodbaye-94",
+                "DE 💥Goodbaye-95",
                 "US 💥Goodbaye-96",
-                "SE 💥Goodbaye-97",
-                "SE 💥Goodbaye-98",
-                "JP 💥Goodbaye-99",
-                "RU 💥Goodbaye-100",
-                "RU 💥Goodbaye-101",
-                "DE 💥Goodbaye-102",
-                "PL 💥Goodbaye-103",
-                "NL 💥Goodbaye-104",
-                "SG 💥Goodbaye-105",
-                "JP 💥Goodbaye-106",
-                "NL 💥Goodbaye-107",
-                "RU 💥Goodbaye-108",
-                "DE 💥Goodbaye-109",
-                "RU 💥Goodbaye-110",
-                "RU 💥Goodbaye-111",
-                "US 💥Goodbaye-112",
-                "GR 💥Goodbaye-113",
-                "GB 💥Goodbaye-114",
-                "SE 💥Goodbaye-115",
-                "SE 💥Goodbaye-116",
-                "RU 💥Goodbaye-117",
-                "RU 💥Goodbaye-118",
-                "PL 💥Goodbaye-119",
-                "GB 💥Goodbaye-120",
+                "US 💥Goodbaye-97",
+                "TR 💥Goodbaye-98",
+                "NL 💥Goodbaye-99",
+                "US 💥Goodbaye-100",
+                "NL 💥Goodbaye-101",
+                "US 💥Goodbaye-102",
+                "HK 💥Goodbaye-103",
+                "US 💥Goodbaye-104",
+                "US 💥Goodbaye-105",
+                "DE 💥Goodbaye-106",
+                "US 💥Goodbaye-107",
+                "SE 💥Goodbaye-108",
+                "SE 💥Goodbaye-109",
+                "IN 💥Goodbaye-110",
+                "JP 💥Goodbaye-111",
+                "IN 💥Goodbaye-112",
+                "HK 💥Goodbaye-113",
+                "PL 💥Goodbaye-114",
+                "US 💥Goodbaye-115",
+                "NL 💥Goodbaye-116",
+                "NL 💥Goodbaye-117",
+                "ZA 💥Goodbaye-118",
+                "US 💥Goodbaye-119",
+                "RU 💥Goodbaye-120",
                 "DE 💥Goodbaye-121",
-                "FI 💥Goodbaye-122",
-                "ES 💥Goodbaye-123",
+                "RU 💥Goodbaye-122",
+                "US 💥Goodbaye-123",
                 "US 💥Goodbaye-124",
-                "DE 💥Goodbaye-125",
-                "DE 💥Goodbaye-126",
-                "JP 💥Goodbaye-127",
-                "US 💥Goodbaye-128",
-                "DE 💥Goodbaye-129",
+                "RU 💥Goodbaye-125",
+                "US 💥Goodbaye-126",
+                "GR 💥Goodbaye-127",
+                "SE 💥Goodbaye-128",
+                "SE 💥Goodbaye-129",
                 "DE 💥Goodbaye-130",
-                "NL 💥Goodbaye-131",
-                "TR 💥Goodbaye-132",
-                "SE 💥Goodbaye-133",
-                "DE 💥Goodbaye-134",
-                "KZ 💥Goodbaye-135",
-                "RU 💥Goodbaye-136",
-                "CH 💥Goodbaye-137",
+                "PL 💥Goodbaye-131",
+                "GB 💥Goodbaye-132",
+                "CH 💥Goodbaye-133",
+                "ES 💥Goodbaye-134",
+                "US 💥Goodbaye-135",
+                "US 💥Goodbaye-136",
+                "JP 💥Goodbaye-137",
                 "DE 💥Goodbaye-138",
-                "BY 💥Goodbaye-139",
-                "FR 💥Goodbaye-140",
-                "DE 💥Goodbaye-141",
-                "SE 💥Goodbaye-142",
-                "US 💥Goodbaye-143",
-                "US 💥Goodbaye-144",
-                "SC 💥Goodbaye-145",
-                "TR 💥Goodbaye-146",
-                "AQ 💥Goodbaye-147",
+                "DE 💥Goodbaye-139",
+                "NL 💥Goodbaye-140",
+                "SE 💥Goodbaye-141",
+                "KZ 💥Goodbaye-142",
+                "KZ 💥Goodbaye-143",
+                "KZ 💥Goodbaye-144",
+                "RU 💥Goodbaye-145",
+                "IR 💥Goodbaye-146",
+                "CH 💥Goodbaye-147",
                 "DE 💥Goodbaye-148",
-                "DE 💥Goodbaye-149",
-                "IR 💥Goodbaye-150",
-                "IR 💥Goodbaye-151",
-                "IR 💥Goodbaye-152",
+                "SG 💥Goodbaye-149",
+                "BY 💥Goodbaye-150",
+                "GB 💥Goodbaye-151",
+                "DE 💥Goodbaye-152",
                 "SE 💥Goodbaye-153",
-                "BG 💥Goodbaye-154",
-                "TR 💥Goodbaye-155",
-                "DE 💥Goodbaye-156",
-                "US 💥Goodbaye-157",
-                "US 💥Goodbaye-158",
-                "IL 💥Goodbaye-159",
-                "IR 💥Goodbaye-160",
-                "LV 💥Goodbaye-161",
-                "NL 💥Goodbaye-162",
-                "SE 💥Goodbaye-163",
-                "GB 💥Goodbaye-164",
-                "GB 💥Goodbaye-165",
-                "SE 💥Goodbaye-166",
-                "DE 💥Goodbaye-167",
-                "US 💥Goodbaye-168",
-                "BZ 💥Goodbaye-169",
-                "US 💥Goodbaye-170",
-                "NL 💥Goodbaye-171",
-                "US 💥Goodbaye-172",
-                "NL 💥Goodbaye-173",
-                "NL 💥Goodbaye-174",
-                "US 💥Goodbaye-175",
-                "US 💥Goodbaye-176",
-                "US 💥Goodbaye-177",
-                "JP 💥Goodbaye-178",
-                "CY 💥Goodbaye-179",
+                "HK 💥Goodbaye-154",
+                "GB 💥Goodbaye-155",
+                "US 💥Goodbaye-156",
+                "DE 💥Goodbaye-157",
+                "NL 💥Goodbaye-158",
+                "FI 💥Goodbaye-159",
+                "SC 💥Goodbaye-160",
+                "TR 💥Goodbaye-161",
+                "US 💥Goodbaye-162",
+                "US 💥Goodbaye-163",
+                "DE 💥Goodbaye-164",
+                "DE 💥Goodbaye-165",
+                "DE 💥Goodbaye-166",
+                "JP 💥Goodbaye-167",
+                "SE 💥Goodbaye-168",
+                "BG 💥Goodbaye-169",
+                "TR 💥Goodbaye-170",
+                "US 💥Goodbaye-171",
+                "LV 💥Goodbaye-172",
+                "SE 💥Goodbaye-173",
+                "SE 💥Goodbaye-174",
+                "DE 💥Goodbaye-175",
+                "DE 💥Goodbaye-176",
+                "DE 💥Goodbaye-177",
+                "US 💥Goodbaye-178",
+                "TR 💥Goodbaye-179",
                 "US 💥Goodbaye-180",
                 "US 💥Goodbaye-181",
-                "GB 💥Goodbaye-182",
-                "AT 💥Goodbaye-183",
-                "JP 💥Goodbaye-184",
-                "SG 💥Goodbaye-185",
-                "US 💥Goodbaye-186",
-                "PL 💥Goodbaye-187",
-                "IR 💥Goodbaye-188",
-                "DE 💥Goodbaye-189",
-                "FR 💥Goodbaye-190",
-                "SG 💥Goodbaye-191",
-                "KR 💥Goodbaye-192",
+                "NL 💥Goodbaye-182",
+                "TR 💥Goodbaye-183",
+                "US 💥Goodbaye-184",
+                "NL 💥Goodbaye-185",
+                "NL 💥Goodbaye-186",
+                "IR 💥Goodbaye-187",
+                "US 💥Goodbaye-188",
+                "JP 💥Goodbaye-189",
+                "US 💥Goodbaye-190",
+                "US 💥Goodbaye-191",
+                "GB 💥Goodbaye-192",
                 "AT 💥Goodbaye-193",
-                "TR 💥Goodbaye-194",
-                "US 💥Goodbaye-195",
-                "US 💥Goodbaye-196",
-                "US 💥Goodbaye-197",
-                "CA 💥Goodbaye-198",
-                "US 💥Goodbaye-199",
-                "US 💥Goodbaye-200",
-                "US 💥Goodbaye-201",
+                "AT 💥Goodbaye-194",
+                "SG 💥Goodbaye-195",
+                "SG 💥Goodbaye-196",
+                "DE 💥Goodbaye-197",
+                "DE 💥Goodbaye-198",
+                "DE 💥Goodbaye-199",
+                "DE 💥Goodbaye-200",
+                "DE 💥Goodbaye-201",
                 "DE 💥Goodbaye-202",
-                "TR 💥Goodbaye-203"
+                "GB 💥Goodbaye-203",
+                "SE 💥Goodbaye-204",
+                "US 💥Goodbaye-205",
+                "US 💥Goodbaye-206",
+                "DE 💥Goodbaye-207",
+                "BR 💥Goodbaye-208",
+                "IT 💥Goodbaye-209",
+                "KR 💥Goodbaye-210",
+                "US 💥Goodbaye-211",
+                "US 💥Goodbaye-212",
+                "US 💥Goodbaye-213",
+                "US 💥Goodbaye-214",
+                "US 💥Goodbaye-215",
+                "DE 💥Goodbaye-216",
+                "CY 💥Goodbaye-217"
             ]
         },
         {
             "type": "urltest",
             "tag": "auto",
             "outbounds": [
-                "US 💥Goodbaye-01",
-                "IE 💥Goodbaye-02",
-                "IE 💥Goodbaye-03",
-                "IE 💥Goodbaye-04",
-                "NL 💥Goodbaye-05",
-                "GB 💥Goodbaye-06",
-                "FR 💥Goodbaye-07",
-                "DE 💥Goodbaye-08",
-                "NL 💥Goodbaye-09",
+                "FR 💥Goodbaye-01",
+                "FR 💥Goodbaye-02",
+                "CA 💥Goodbaye-03",
+                "DE 💥Goodbaye-04",
+                "GB 💥Goodbaye-05",
+                "FR 💥Goodbaye-06",
+                "CY 💥Goodbaye-07",
+                "NL 💥Goodbaye-08",
+                "DE 💥Goodbaye-09",
                 "DE 💥Goodbaye-10",
-                "GB 💥Goodbaye-11",
+                "TR 💥Goodbaye-11",
                 "GB 💥Goodbaye-12",
                 "GB 💥Goodbaye-13",
                 "GB 💥Goodbaye-14",
@@ -3100,191 +3285,205 @@
                 "GB 💥Goodbaye-16",
                 "GB 💥Goodbaye-17",
                 "GB 💥Goodbaye-18",
-                "DE 💥Goodbaye-19",
-                "FR 💥Goodbaye-20",
-                "CH 💥Goodbaye-21",
+                "GB 💥Goodbaye-19",
+                "GB 💥Goodbaye-20",
+                "GB 💥Goodbaye-21",
                 "GB 💥Goodbaye-22",
                 "GB 💥Goodbaye-23",
                 "GB 💥Goodbaye-24",
-                "GB 💥Goodbaye-25",
-                "HK 💥Goodbaye-26",
-                "FR 💥Goodbaye-27",
-                "US 💥Goodbaye-28",
-                "US 💥Goodbaye-29",
-                "FR 💥Goodbaye-30",
-                "UA 💥Goodbaye-31",
-                "DE 💥Goodbaye-32",
-                "US 💥Goodbaye-33",
-                "US 💥Goodbaye-34",
+                "FR 💥Goodbaye-25",
+                "GB 💥Goodbaye-26",
+                "NL 💥Goodbaye-27",
+                "GB 💥Goodbaye-28",
+                "GB 💥Goodbaye-29",
+                "GB 💥Goodbaye-30",
+                "GB 💥Goodbaye-31",
+                "GB 💥Goodbaye-32",
+                "GB 💥Goodbaye-33",
+                "ZA 💥Goodbaye-34",
                 "GB 💥Goodbaye-35",
                 "GB 💥Goodbaye-36",
-                "CH 💥Goodbaye-37",
-                "CH 💥Goodbaye-38",
-                "CH 💥Goodbaye-39",
+                "IR 💥Goodbaye-37",
+                "SG 💥Goodbaye-38",
+                "US 💥Goodbaye-39",
                 "US 💥Goodbaye-40",
-                "US 💥Goodbaye-41",
-                "SG 💥Goodbaye-42",
-                "SG 💥Goodbaye-43",
-                "SE 💥Goodbaye-44",
-                "US 💥Goodbaye-45",
-                "US 💥Goodbaye-46",
-                "SG 💥Goodbaye-47",
-                "US 💥Goodbaye-48",
-                "US 💥Goodbaye-49",
-                "CH 💥Goodbaye-50",
-                "RU 💥Goodbaye-51",
-                "FI 💥Goodbaye-52",
+                "UA 💥Goodbaye-41",
+                "DE 💥Goodbaye-42",
+                "US 💥Goodbaye-43",
+                "GB 💥Goodbaye-44",
+                "CH 💥Goodbaye-45",
+                "CH 💥Goodbaye-46",
+                "IT 💥Goodbaye-47",
+                "SG 💥Goodbaye-48",
+                "FR 💥Goodbaye-49",
+                "US 💥Goodbaye-50",
+                "JP 💥Goodbaye-51",
+                "US 💥Goodbaye-52",
                 "US 💥Goodbaye-53",
-                "FR 💥Goodbaye-54",
-                "FR 💥Goodbaye-55",
-                "CY 💥Goodbaye-56",
-                "US 💥Goodbaye-57",
-                "US 💥Goodbaye-58",
-                "DE 💥Goodbaye-59",
-                "US 💥Goodbaye-60",
-                "FR 💥Goodbaye-61",
-                "FI 💥Goodbaye-62",
-                "NL 💥Goodbaye-63",
-                "SG 💥Goodbaye-64",
-                "DE 💥Goodbaye-65",
-                "NL 💥Goodbaye-66",
+                "IR 💥Goodbaye-54",
+                "CH 💥Goodbaye-55",
+                "RU 💥Goodbaye-56",
+                "FI 💥Goodbaye-57",
+                "IR 💥Goodbaye-58",
+                "US 💥Goodbaye-59",
+                "AE 💥Goodbaye-60",
+                "TR 💥Goodbaye-61",
+                "CY 💥Goodbaye-62",
+                "US 💥Goodbaye-63",
+                "DE 💥Goodbaye-64",
+                "US 💥Goodbaye-65",
+                "FI 💥Goodbaye-66",
                 "NL 💥Goodbaye-67",
-                "US 💥Goodbaye-68",
-                "GB 💥Goodbaye-69",
-                "RU 💥Goodbaye-70",
-                "IR 💥Goodbaye-71",
-                "DE 💥Goodbaye-72",
-                "AE 💥Goodbaye-73",
-                "CH 💥Goodbaye-74",
-                "CH 💥Goodbaye-75",
-                "TR 💥Goodbaye-76",
-                "US 💥Goodbaye-77",
-                "US 💥Goodbaye-78",
-                "GR 💥Goodbaye-79",
-                "NL 💥Goodbaye-80",
-                "NL 💥Goodbaye-81",
-                "FR 💥Goodbaye-82",
-                "CH 💥Goodbaye-83",
-                "FR 💥Goodbaye-84",
-                "DE 💥Goodbaye-85",
-                "US 💥Goodbaye-86",
-                "US 💥Goodbaye-87",
-                "TR 💥Goodbaye-88",
+                "IR 💥Goodbaye-68",
+                "DE 💥Goodbaye-69",
+                "NL 💥Goodbaye-70",
+                "NL 💥Goodbaye-71",
+                "RU 💥Goodbaye-72",
+                "CH 💥Goodbaye-73",
+                "DE 💥Goodbaye-74",
+                "IR 💥Goodbaye-75",
+                "DE 💥Goodbaye-76",
+                "DE 💥Goodbaye-77",
+                "AE 💥Goodbaye-78",
+                "NL 💥Goodbaye-79",
+                "CH 💥Goodbaye-80",
+                "FI 💥Goodbaye-81",
+                "NL 💥Goodbaye-82",
+                "TR 💥Goodbaye-83",
+                "IL 💥Goodbaye-84",
+                "RU 💥Goodbaye-85",
+                "DE 💥Goodbaye-86",
+                "GR 💥Goodbaye-87",
+                "NL 💥Goodbaye-88",
                 "NL 💥Goodbaye-89",
-                "CZ 💥Goodbaye-90",
-                "NL 💥Goodbaye-91",
-                "IR 💥Goodbaye-92",
-                "FR 💥Goodbaye-93",
-                "NL 💥Goodbaye-94",
-                "IL 💥Goodbaye-95",
+                "NL 💥Goodbaye-90",
+                "FR 💥Goodbaye-91",
+                "FR 💥Goodbaye-92",
+                "CH 💥Goodbaye-93",
+                "US 💥Goodbaye-94",
+                "DE 💥Goodbaye-95",
                 "US 💥Goodbaye-96",
-                "SE 💥Goodbaye-97",
-                "SE 💥Goodbaye-98",
-                "JP 💥Goodbaye-99",
-                "RU 💥Goodbaye-100",
-                "RU 💥Goodbaye-101",
-                "DE 💥Goodbaye-102",
-                "PL 💥Goodbaye-103",
-                "NL 💥Goodbaye-104",
-                "SG 💥Goodbaye-105",
-                "JP 💥Goodbaye-106",
-                "NL 💥Goodbaye-107",
-                "RU 💥Goodbaye-108",
-                "DE 💥Goodbaye-109",
-                "RU 💥Goodbaye-110",
-                "RU 💥Goodbaye-111",
-                "US 💥Goodbaye-112",
-                "GR 💥Goodbaye-113",
-                "GB 💥Goodbaye-114",
-                "SE 💥Goodbaye-115",
-                "SE 💥Goodbaye-116",
-                "RU 💥Goodbaye-117",
-                "RU 💥Goodbaye-118",
-                "PL 💥Goodbaye-119",
-                "GB 💥Goodbaye-120",
+                "US 💥Goodbaye-97",
+                "TR 💥Goodbaye-98",
+                "NL 💥Goodbaye-99",
+                "US 💥Goodbaye-100",
+                "NL 💥Goodbaye-101",
+                "US 💥Goodbaye-102",
+                "HK 💥Goodbaye-103",
+                "US 💥Goodbaye-104",
+                "US 💥Goodbaye-105",
+                "DE 💥Goodbaye-106",
+                "US 💥Goodbaye-107",
+                "SE 💥Goodbaye-108",
+                "SE 💥Goodbaye-109",
+                "IN 💥Goodbaye-110",
+                "JP 💥Goodbaye-111",
+                "IN 💥Goodbaye-112",
+                "HK 💥Goodbaye-113",
+                "PL 💥Goodbaye-114",
+                "US 💥Goodbaye-115",
+                "NL 💥Goodbaye-116",
+                "NL 💥Goodbaye-117",
+                "ZA 💥Goodbaye-118",
+                "US 💥Goodbaye-119",
+                "RU 💥Goodbaye-120",
                 "DE 💥Goodbaye-121",
-                "FI 💥Goodbaye-122",
-                "ES 💥Goodbaye-123",
+                "RU 💥Goodbaye-122",
+                "US 💥Goodbaye-123",
                 "US 💥Goodbaye-124",
-                "DE 💥Goodbaye-125",
-                "DE 💥Goodbaye-126",
-                "JP 💥Goodbaye-127",
-                "US 💥Goodbaye-128",
-                "DE 💥Goodbaye-129",
+                "RU 💥Goodbaye-125",
+                "US 💥Goodbaye-126",
+                "GR 💥Goodbaye-127",
+                "SE 💥Goodbaye-128",
+                "SE 💥Goodbaye-129",
                 "DE 💥Goodbaye-130",
-                "NL 💥Goodbaye-131",
-                "TR 💥Goodbaye-132",
-                "SE 💥Goodbaye-133",
-                "DE 💥Goodbaye-134",
-                "KZ 💥Goodbaye-135",
-                "RU 💥Goodbaye-136",
-                "CH 💥Goodbaye-137",
+                "PL 💥Goodbaye-131",
+                "GB 💥Goodbaye-132",
+                "CH 💥Goodbaye-133",
+                "ES 💥Goodbaye-134",
+                "US 💥Goodbaye-135",
+                "US 💥Goodbaye-136",
+                "JP 💥Goodbaye-137",
                 "DE 💥Goodbaye-138",
-                "BY 💥Goodbaye-139",
-                "FR 💥Goodbaye-140",
-                "DE 💥Goodbaye-141",
-                "SE 💥Goodbaye-142",
-                "US 💥Goodbaye-143",
-                "US 💥Goodbaye-144",
-                "SC 💥Goodbaye-145",
-                "TR 💥Goodbaye-146",
-                "AQ 💥Goodbaye-147",
+                "DE 💥Goodbaye-139",
+                "NL 💥Goodbaye-140",
+                "SE 💥Goodbaye-141",
+                "KZ 💥Goodbaye-142",
+                "KZ 💥Goodbaye-143",
+                "KZ 💥Goodbaye-144",
+                "RU 💥Goodbaye-145",
+                "IR 💥Goodbaye-146",
+                "CH 💥Goodbaye-147",
                 "DE 💥Goodbaye-148",
-                "DE 💥Goodbaye-149",
-                "IR 💥Goodbaye-150",
-                "IR 💥Goodbaye-151",
-                "IR 💥Goodbaye-152",
+                "SG 💥Goodbaye-149",
+                "BY 💥Goodbaye-150",
+                "GB 💥Goodbaye-151",
+                "DE 💥Goodbaye-152",
                 "SE 💥Goodbaye-153",
-                "BG 💥Goodbaye-154",
-                "TR 💥Goodbaye-155",
-                "DE 💥Goodbaye-156",
-                "US 💥Goodbaye-157",
-                "US 💥Goodbaye-158",
-                "IL 💥Goodbaye-159",
-                "IR 💥Goodbaye-160",
-                "LV 💥Goodbaye-161",
-                "NL 💥Goodbaye-162",
-                "SE 💥Goodbaye-163",
-                "GB 💥Goodbaye-164",
-                "GB 💥Goodbaye-165",
-                "SE 💥Goodbaye-166",
-                "DE 💥Goodbaye-167",
-                "US 💥Goodbaye-168",
-                "BZ 💥Goodbaye-169",
-                "US 💥Goodbaye-170",
-                "NL 💥Goodbaye-171",
-                "US 💥Goodbaye-172",
-                "NL 💥Goodbaye-173",
-                "NL 💥Goodbaye-174",
-                "US 💥Goodbaye-175",
-                "US 💥Goodbaye-176",
-                "US 💥Goodbaye-177",
-                "JP 💥Goodbaye-178",
-                "CY 💥Goodbaye-179",
+                "HK 💥Goodbaye-154",
+                "GB 💥Goodbaye-155",
+                "US 💥Goodbaye-156",
+                "DE 💥Goodbaye-157",
+                "NL 💥Goodbaye-158",
+                "FI 💥Goodbaye-159",
+                "SC 💥Goodbaye-160",
+                "TR 💥Goodbaye-161",
+                "US 💥Goodbaye-162",
+                "US 💥Goodbaye-163",
+                "DE 💥Goodbaye-164",
+                "DE 💥Goodbaye-165",
+                "DE 💥Goodbaye-166",
+                "JP 💥Goodbaye-167",
+                "SE 💥Goodbaye-168",
+                "BG 💥Goodbaye-169",
+                "TR 💥Goodbaye-170",
+                "US 💥Goodbaye-171",
+                "LV 💥Goodbaye-172",
+                "SE 💥Goodbaye-173",
+                "SE 💥Goodbaye-174",
+                "DE 💥Goodbaye-175",
+                "DE 💥Goodbaye-176",
+                "DE 💥Goodbaye-177",
+                "US 💥Goodbaye-178",
+                "TR 💥Goodbaye-179",
                 "US 💥Goodbaye-180",
                 "US 💥Goodbaye-181",
-                "GB 💥Goodbaye-182",
-                "AT 💥Goodbaye-183",
-                "JP 💥Goodbaye-184",
-                "SG 💥Goodbaye-185",
-                "US 💥Goodbaye-186",
-                "PL 💥Goodbaye-187",
-                "IR 💥Goodbaye-188",
-                "DE 💥Goodbaye-189",
-                "FR 💥Goodbaye-190",
-                "SG 💥Goodbaye-191",
-                "KR 💥Goodbaye-192",
+                "NL 💥Goodbaye-182",
+                "TR 💥Goodbaye-183",
+                "US 💥Goodbaye-184",
+                "NL 💥Goodbaye-185",
+                "NL 💥Goodbaye-186",
+                "IR 💥Goodbaye-187",
+                "US 💥Goodbaye-188",
+                "JP 💥Goodbaye-189",
+                "US 💥Goodbaye-190",
+                "US 💥Goodbaye-191",
+                "GB 💥Goodbaye-192",
                 "AT 💥Goodbaye-193",
-                "TR 💥Goodbaye-194",
-                "US 💥Goodbaye-195",
-                "US 💥Goodbaye-196",
-                "US 💥Goodbaye-197",
-                "CA 💥Goodbaye-198",
-                "US 💥Goodbaye-199",
-                "US 💥Goodbaye-200",
-                "US 💥Goodbaye-201",
+                "AT 💥Goodbaye-194",
+                "SG 💥Goodbaye-195",
+                "SG 💥Goodbaye-196",
+                "DE 💥Goodbaye-197",
+                "DE 💥Goodbaye-198",
+                "DE 💥Goodbaye-199",
+                "DE 💥Goodbaye-200",
+                "DE 💥Goodbaye-201",
                 "DE 💥Goodbaye-202",
-                "TR 💥Goodbaye-203"
+                "GB 💥Goodbaye-203",
+                "SE 💥Goodbaye-204",
+                "US 💥Goodbaye-205",
+                "US 💥Goodbaye-206",
+                "DE 💥Goodbaye-207",
+                "BR 💥Goodbaye-208",
+                "IT 💥Goodbaye-209",
+                "KR 💥Goodbaye-210",
+                "US 💥Goodbaye-211",
+                "US 💥Goodbaye-212",
+                "US 💥Goodbaye-213",
+                "US 💥Goodbaye-214",
+                "US 💥Goodbaye-215",
+                "DE 💥Goodbaye-216",
+                "CY 💥Goodbaye-217"
             ],
             "url": "http://www.gstatic.com/generate_204",
             "interval": "5m"
